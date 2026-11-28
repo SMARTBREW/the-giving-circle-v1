@@ -51,32 +51,32 @@ const CAUSE_SEO: Record<
   { title: string; description: string; keywords: string }
 > = {
   "wings-of-hope": {
-    title: "Wings of Hope: ₹1,500 Helps One Girl Stay in Class",
+    title: "Wings of Hope | Donate for Girls' Menstrual Health Education",
     description:
-      "Give children the chance to learn, grow and look ahead with hope. Discover Wings of Hope and see how you can support children who need it most.",
+      "₹1,500 gives one girl reusable pads, health education and counselling for a year, so she stays in school. Run by JWP since 1977. 80G receipt.",
     keywords:
       "menstrual health India, period poverty Delhi, girls education NGO India, Wings of Hope JWP, 80G donation, reusable sanitary kits, school attendance girls India",
   },
   "pehli-class": {
-    title: "Help a Child Get Into School | Support PehliClass",
+    title: "Sponsor a Child's Education in India | PehliClass",
     description:
-      "A missing birth certificate or Aadhaar can shut the school gate on a child. PehliClass in Nithari fixes the papers, closes the gap and gets them enrolled",
+      "A missing birth certificate can shut the school gate. Sponsor a child's bridge year at PehliClass, Nithari: ₹1,600 a month. 80G receipt from JWP.",
     keywords:
-      "out-of-school children India, bridge school Nithari, JWP education NGO, first generation learner India, school enrolment Delhi NCR, 80G donation education, PehliClass",
+      "sponsor a child India, sponsor a child's education India, out-of-school children India, bridge school Nithari, JWP education NGO, first generation learner India, school enrolment Delhi NCR, 80G donation education, PehliClass",
   },
   "community-forest-governance": {
-    title: "Community Forest Governance | Support Forest Communities",
+    title: "Forest Rights and Tree Planting in Jharkhand | ICFG",
     description:
-      "Support local communities working on forest conservation, natural resource management and sustainable livelihoods through community-led forest governance.",
+      "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
     keywords:
-      "Guardians of the Green, community forest governance India, ICFG Jharkhand, native tree planting, Adivasi guardians, FRA 2006, 80G donation forest",
+      "Guardians of the Green, forest rights Jharkhand, Forest Rights Act 2006, community forest governance India, ICFG Jharkhand, native tree planting, Adivasi guardians, 80G donation forest",
   },
   "pawsitive-protectors": {
-    title: "Pawsitive Protectors | Support Animal Welfare in India",
+    title: "Pawsitive Protectors: Street Dog Welfare NGO in India",
     description:
-      "Help animals get food, medical care and protection through Pawsitive Protectors. Support animals facing neglect, injury or hardship and donate today.",
+      "₹1,000 vaccinates, deworms and collars one street dog. Animal Care's drives have given 12,344+ anti-rabies shots. 80G receipt provided.",
     keywords:
-      "street animal welfare India, rabies vaccination Mumbai, Animal Care NGO, stray dog care India, community animal welfare, 80G animal welfare donation, Zero Rabies India",
+      "street dog welfare NGO India, rabies vaccination India, Animal Care NGO, stray dog care India, reflective collar street dogs, 80G animal welfare donation, Pawsitive Protectors, Zero Rabies India",
   },
   "bowls-of-hope": {
     title: "Fill a Bowl. Speed a Recovery | Bowls of Hope",

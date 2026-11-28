@@ -150,12 +150,12 @@ export default function CausePageHero({
               {category}
             </p>
 
-            <h1 className="mt-2 w-full font-georgia text-[2.25rem] font-bold leading-[2.625rem] tracking-[0.01em] text-heading sm:mt-2.5 sm:text-[2.625rem] sm:leading-[3rem] md:text-[2.875rem] md:leading-[3.25rem] min-[56.25rem]:text-[2.25rem] min-[56.25rem]:leading-[2.625rem] lg:mt-2.5 lg:text-[clamp(2.25rem,4dvh,3.125rem)] lg:leading-[clamp(2.625rem,4.6dvh,3.5rem)] min-[90rem]:text-[3.375rem] min-[90rem]:leading-[3.75rem]">
+            <h1 className="mt-2.5 w-full font-georgia text-[2.125rem] font-bold leading-[2.75rem] tracking-[0.01em] text-heading sm:mt-3 sm:text-[2.5rem] sm:leading-[3.125rem] md:text-[2.75rem] md:leading-[3.375rem] min-[56.25rem]:text-[2.125rem] min-[56.25rem]:leading-[2.75rem] lg:mt-3 lg:text-[clamp(2.125rem,3.6dvh,2.875rem)] lg:leading-[clamp(2.75rem,4.6dvh,3.5rem)] min-[90rem]:text-[3.125rem] min-[90rem]:leading-[3.875rem]">
               {title}
             </h1>
 
             <p
-              className={`${SEGOE_UI_CLASS} mt-2 text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:mt-2.5 sm:text-[1rem] min-[56.25rem]:text-[0.9375rem] lg:mt-2.5 lg:text-[1rem]`}
+              className={`${SEGOE_UI_CLASS} mt-3 text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:mt-3.5 sm:text-[1rem] min-[56.25rem]:text-[0.9375rem] lg:mt-3.5 lg:text-[1rem]`}
             >
               {orgLine}{" "}
               <span className="font-bold text-heading">
@@ -163,15 +163,26 @@ export default function CausePageHero({
               </span>
             </p>
 
-            <p className="mt-2.5 font-georgia text-[1.25rem] font-normal leading-7 tracking-normal italic text-circle sm:mt-3 sm:text-[1.375rem] sm:leading-8 md:text-[1.5rem] md:leading-9 min-[56.25rem]:text-[1.1875rem] min-[56.25rem]:leading-7 lg:mt-3 lg:text-[clamp(1.25rem,2.4dvh,1.75rem)] lg:leading-[clamp(1.75rem,3dvh,2.25rem)]">
+            <p className="mt-3.5 font-georgia text-[1.25rem] font-normal leading-7 tracking-normal italic text-circle sm:mt-4 sm:text-[1.375rem] sm:leading-8 md:text-[1.5rem] md:leading-9 min-[56.25rem]:text-[1.1875rem] min-[56.25rem]:leading-7 lg:mt-4 lg:text-[clamp(1.25rem,2.4dvh,1.75rem)] lg:leading-[clamp(1.75rem,3dvh,2.25rem)]">
               {tagline}
             </p>
 
             <p
-              className={`${SEGOE_UI_CLASS} mt-2.5 w-full max-w-[36rem] text-[1rem] font-normal leading-6 tracking-normal text-subhead sm:mt-3 sm:text-[1.0625rem] sm:leading-7 md:text-[1.125rem] min-[56.25rem]:max-w-none min-[56.25rem]:text-[0.9375rem] min-[56.25rem]:leading-6 lg:mt-3 lg:text-[clamp(1rem,1.8dvh,1.125rem)] lg:leading-7`}
+              className={`${SEGOE_UI_CLASS} mt-3.5 w-full max-w-[36rem] text-[1rem] font-normal leading-6 tracking-normal text-subhead sm:mt-4 sm:text-[1.0625rem] sm:leading-7 md:text-[1.125rem] min-[56.25rem]:max-w-none min-[56.25rem]:text-[0.9375rem] min-[56.25rem]:leading-6 lg:mt-4 lg:text-[clamp(1rem,1.8dvh,1.125rem)] lg:leading-7`}
             >
               {pitch}
             </p>
+
+            <ul className="mt-4 flex flex-wrap gap-2 sm:mt-5 sm:gap-2.5">
+              {chips.map((chip) => (
+                <li
+                  key={chip}
+                  className={`${SEGOE_UI_CLASS} rounded-full border border-line bg-white px-3 py-1.5 text-[0.75rem] font-semibold leading-none text-heading sm:text-[0.8125rem]`}
+                >
+                  {chip}
+                </li>
+              ))}
+            </ul>
 
             <Link
               href={vetting.href}
@@ -192,17 +203,6 @@ export default function CausePageHero({
                 </span>
               </span>
             </Link>
-
-            <ul className="mt-4 flex flex-wrap gap-2 sm:mt-5 sm:gap-2.5">
-              {chips.map((chip) => (
-                <li
-                  key={chip}
-                  className={`${SEGOE_UI_CLASS} rounded-full border border-line bg-white px-3 py-1.5 text-[0.75rem] font-semibold leading-none text-heading sm:text-[0.8125rem]`}
-                >
-                  {chip}
-                </li>
-              ))}
-            </ul>
 
             <div className="mt-4 flex w-full flex-row gap-2 sm:mt-5 sm:gap-2.5 min-[56.25rem]:mt-4.5 lg:mt-5 lg:gap-3">
               <CtaButton

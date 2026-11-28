@@ -2,12 +2,13 @@
 
 export const PEHLI_CLASS_HERO = {
   category: "Education · Out-of-School Children",
-  title: "Pehli Class",
+  title: "Sponsor a Child's Education in India | PehliClass",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme (JWP)",
   tagline: "A first day of school is every child's right.",
+  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "At JWP's Mera Sahara centre in Noida, children who never started school, or fell out of it, catch up for up to a year, get their papers in order, and walk into a real classroom.",
+    "A missing birth certificate can shut the school gate. Sponsor a child's bridge year at PehliClass, Nithari: ₹1,600 a month. 80G receipt from JWP.",
   vetting: {
     title: "Verified NGO.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
@@ -20,7 +21,7 @@ export const PEHLI_CLASS_HERO = {
     "Noida, Uttar Pradesh",
   ] as const,
   primaryCta: {
-    label: "Donate to Pehli Class",
+    label: "Donate to PehliClass",
     href: "#support",
   },
   secondaryCta: {
@@ -41,7 +42,7 @@ export const PEHLI_CLASS_HERO = {
     caption: "Photo: Mera Sahara Centre, Noida",
   },
   stickyDonate: {
-    label: "Donate to Pehli Class",
+    label: "Donate to PehliClass",
     href: "#support",
   },
 } as const;
@@ -100,7 +101,7 @@ export const PEHLI_CLASS_THEORY = {
     },
     {
       label: "Then They Walk Into",
-      title: "Their Pehli Class, On Time",
+      title: "Their PehliClass, On Time",
       body: "A government or private school. For older girls, open schooling through NIOS and IGNOU.",
       outcome: true,
     },
@@ -184,8 +185,10 @@ export const PEHLI_CLASS_SUPPORT = {
   eyebrow: "What Your Support Funds",
   impactSuffix:
     "keeps one child in bridge classes for three months, on the way to their first real classroom.",
+  /** Audit: ₹1,600 / month, ₹19,000 / year; chips at 3 / 6 / 12 months. */
   amounts: [
     { amount: 4800, label: "3 months" },
+    { amount: 9600, label: "6 months" },
     { amount: 19000, label: "a full year" },
   ] as const,
   donateHref:
@@ -244,42 +247,42 @@ export const PEHLI_CLASS_VETTING = {
       title: "80G approval",
       number: "AAAAJ3629F25DL02",
       note: "valid AY 2027-28 to 2031-32 · 50% tax deduction",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/Renewed-80-G-Copy.pdf",
+      href: "/docs/jwp/jwp-80g.pdf",
     },
     {
       badge: "12AB",
       title: "12AB registration",
       number: "AAAAJ3629F25DL01",
       note: "valid AY 2027-28 to 2036-37",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/Renewed-12-AB-Copy.pdf",
+      href: "/docs/jwp/jwp-12ab.pdf",
     },
     {
       badge: "CSR-1",
       title: "CSR-1 registration",
       number: "CSR00001519",
       note: "can receive company CSR funds",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/Approval-Letter-for-form-CSR1.pdf",
+      href: "/docs/jwp/jwp-csr1.pdf",
     },
     {
       badge: "FCRA",
       title: "FCRA registration",
       number: "231661236",
       note: "renewed 18 Dec 2021, cleared for foreign contributions",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/JWP-FCRA-Current-Certificate.pdf",
+      href: "/docs/jwp/jwp-fcra.pdf",
     },
     {
       badge: "NGO Darpan",
       title: "NGO Darpan",
       number: "DL/2017/0167769",
       note: "NITI Aayog's national NGO registry",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/NGO-Darpan_JWP-Registration-Details-1.pdf",
+      href: "/docs/jwp/jwp-ngo-darpan.pdf",
     },
     {
       badge: "Reg.",
       title: "Society registration",
       number: "S-49003 of 2004",
       note: "Registrar of Societies, Delhi",
-      href: "https://jwpindia.org/wp-content/uploads/2026/08/Certified-Copy-of-Registration-Certificate.pdf",
+      href: "/docs/jwp/jwp-registration.pdf",
     },
   ] as const,
   goodToKnow:
@@ -419,7 +422,7 @@ export const PEHLI_CLASS_LEARN = {
 
 export const PEHLI_CLASS_CTA = {
   title: "Ready to Lead Your Circle?",
-  body: "Become a Cause Champion for Pehli Class, bring your circle together, and help one more child reach their first day of school.",
+  body: "Become a Cause Champion for PehliClass, bring your circle together, and help one more child reach their first day of school.",
   primary: {
     label: "Be a Cause Champion",
     href: "/become-a-cause-champion/",

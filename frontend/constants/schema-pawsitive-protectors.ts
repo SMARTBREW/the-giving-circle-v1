@@ -76,9 +76,9 @@ export const PAWSITIVE_PROTECTORS_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Pawsitive Protectors | Support Animal Welfare in India",
+  name: "Pawsitive Protectors: Street Dog Welfare NGO in India",
   description:
-    "Vaccinate, deworm and collar street dogs to stop rabies and road accidents. ₹1,000 protects one dog, and your donation goes directly to Animal Care.",
+    "₹1,000 vaccinates, deworms and collars one street dog. Animal Care's drives have given 12,344+ anti-rabies shots. 80G receipt provided.",
   inLanguage: "en-IN",
 } as const;
 

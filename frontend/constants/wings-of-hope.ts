@@ -23,13 +23,13 @@ export const WINGS_SECTION = CAUSE_SECTION;
 
 export const WINGS_OF_HOPE_HERO = {
   category: "Education & Health",
-  title: "Wings of Hope",
+  title: "Wings of Hope | Donate for Girls' Menstrual Health Education",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme",
   tagline: "So girls do not drop out of school",
-  /** Same pitch as homepage / cause card. */
+  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "No girl should leave school because she got her period. We give her pads, workshops and counselling, so she stays in class and keeps chasing her dreams.",
+    "₹1,500 gives one girl reusable pads, health education and counselling for a year, so she stays in school. Run by JWP since 1977. 80G receipt.",
   vetting: {
     title: "Verified NGO Partner.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
@@ -266,42 +266,42 @@ export const WINGS_OF_HOPE_VETTING = {
       title: "80G certificate",
       number: "",
       note: "your gift gets a 50% tax deduction",
-      href: "https://drive.google.com/file/d/1bk-Dwexazh__lGN96kcH4vvQeWNNG1cc/view?usp=sharing",
+      href: "/docs/jwp/jwp-80g.pdf",
     },
     {
       badge: "12AB",
       title: "12AB registration",
       number: "",
       note: "tax-exempt status under Income Tax Act",
-      href: "https://drive.google.com/file/d/1SLS7J1XSdNDjqq7faO8RSesIoPaYl-im/view?usp=sharing",
+      href: "/docs/jwp/jwp-12ab.pdf",
     },
     {
       badge: "CSR-1",
       title: "CSR-1 approval",
       number: "",
       note: "eligible for corporate CSR funding",
-      href: "https://drive.google.com/file/d/14Y_nyaN70VoPzhn8HeQ_I3kN1YXdwAjY/view?usp=sharing",
+      href: "/docs/jwp/jwp-csr1.pdf",
     },
     {
       badge: "FCRA",
       title: "FCRA certificate",
       number: "",
       note: "cleared to receive foreign contributions",
-      href: "https://drive.google.com/file/d/1xvrmInUuCjaHzZQh2f3cJLWP5IJP5l-o/view?usp=sharing",
+      href: "/docs/jwp/jwp-fcra.pdf",
     },
     {
       badge: "NGO Darpan",
       title: "NGO Darpan",
       number: "",
       note: "listed on the government NGO portal",
-      href: "https://drive.google.com/file/d/1nQv3hvwvHMWyAS9qEXMS_ubs5SgCHuv3/view?usp=sharing",
+      href: "/docs/jwp/jwp-ngo-darpan.pdf",
     },
     {
       badge: "Reg.",
       title: "Registration certificate",
       number: "",
       note: "certified copy of registration on file",
-      href: "https://drive.google.com/file/d/1bMP7lLq5uLAv7pTh7F8-aZBerVUn9ioi/view?usp=sharing",
+      href: "/docs/jwp/jwp-registration.pdf",
     },
   ] as const,
   goodToKnow:

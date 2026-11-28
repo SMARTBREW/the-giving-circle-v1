@@ -327,6 +327,11 @@ export const FOOTER_LEGAL_LINKS = [
 
 export const FOOTER_SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/the.giving.circle/" },
+  { label: "X", href: "https://x.com/givingcircle_26" },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/people/The-Giving-Circle/61596488626911/",
+  },
 ] as const;
 
 export const CHAMPION_PHOTO = "/images/cta images/24cd8db82cca8c8ff709461cd6a0ce14e96b9b3e.png";

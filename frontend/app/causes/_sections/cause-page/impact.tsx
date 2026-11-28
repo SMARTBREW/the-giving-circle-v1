@@ -249,8 +249,8 @@ export default function CausePageImpact({
                 className="aspect-[16/10] h-full w-full sm:aspect-[2/1] lg:aspect-auto"
               />
             </li>
-            {gallery.items.map((item) => (
-              <li key={item.label} className="min-w-0">
+            {gallery.items.map((item, index) => (
+              <li key={item.src ?? `${item.label}-${index}`} className="min-w-0">
                 <GalleryCell
                   label={item.label}
                   src={item.src}
@@ -270,8 +270,8 @@ export default function CausePageImpact({
               className="aspect-[4/5] w-full lg:aspect-auto lg:h-full lg:min-h-[26rem]"
             />
             <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:gap-4">
-              {gallery.items.map((item) => (
-                <li key={item.label} className="min-w-0">
+              {gallery.items.map((item, index) => (
+                <li key={item.src ?? `${item.label}-${index}`} className="min-w-0">
                   <GalleryCell
                     label={item.label}
                     src={item.src}

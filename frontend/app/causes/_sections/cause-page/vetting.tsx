@@ -148,14 +148,22 @@ export default function CausePageVetting({
                     </p>
                   </div>
 
-                  <a
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`${SEGOE_UI_CLASS} shrink-0 text-[0.8125rem] font-semibold leading-4 tracking-normal text-circle transition-opacity hover:opacity-80`}
-                  >
-                    View document
-                  </a>
+                  {href && href !== "#" ? (
+                    <a
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`${SEGOE_UI_CLASS} shrink-0 text-[0.8125rem] font-semibold leading-4 tracking-normal text-circle transition-opacity hover:opacity-80`}
+                    >
+                      View document
+                    </a>
+                  ) : (
+                    <span
+                      className={`${SEGOE_UI_CLASS} shrink-0 text-[0.8125rem] font-semibold leading-4 tracking-normal text-subhead`}
+                    >
+                      On file
+                    </span>
+                  )}
                 </li>
               );
             })}

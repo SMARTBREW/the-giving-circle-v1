@@ -2,12 +2,13 @@
 
 export const GUARDIANS_OF_THE_GREEN_HERO = {
   category: "Forest Protection · Tree Planting · Education",
-  title: "Guardians of the Green",
+  title: "Forest Rights and Tree Planting in Jharkhand | ICFG",
   orgLine: "A campaign by",
   orgName: "Institute of Community Forest Governance (ICFG)",
   tagline: "One child. Twenty native trees. Three years.",
+  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "In Jharkhand, young Adivasi guardians plant native trees on their village's forest land and care for them for three years. Every ₹1,000 plants one tree and helps a child grow into its guardian.",
+    "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
   vetting: {
     title: "Verified NGO.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
@@ -277,7 +278,7 @@ export const GUARDIANS_OF_THE_GREEN_VETTING = {
       title: "Trust registration",
       number: "1084/128/2008",
       note: "registered 21 Jan 2008, Ranchi, under the Indian Trusts Act",
-      href: "#",
+      href: "/docs/icfg/icfg-trust-registration.pdf",
     },
     {
       badge: "PAN",
@@ -310,8 +311,8 @@ export const GUARDIANS_OF_THE_GREEN_IMPACT = {
   stats: [
     { value: "18,000+", label: "young people trained in Bal Akhras", confirm: false },
     { value: "2,000+", label: "village organisations", confirm: false },
-    { value: "10", label: "districts of Jharkhand", confirm: false },
-    { value: "[n]", label: "supporters here", confirm: false },
+    { value: "10,000+", label: "hectares", confirm: false },
+    { value: "50,000+", label: "saplings planted", confirm: false },
   ] as const,
   gallery: {
     featured: {

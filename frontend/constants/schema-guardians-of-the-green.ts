@@ -77,9 +77,9 @@ export const GUARDIANS_OF_THE_GREEN_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Community Forest Governance | Support Forest Communities",
+  name: "Forest Rights and Tree Planting in Jharkhand | ICFG",
   description:
-    "Plant a native tree in Jharkhand and help a young guardian care for it for three years. ₹1,000 plants one tree, and your donation goes directly to the NGO.",
+    "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
   inLanguage: "en-IN",
 } as const;
 
