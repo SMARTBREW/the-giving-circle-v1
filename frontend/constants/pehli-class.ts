@@ -2,13 +2,12 @@
 
 export const PEHLI_CLASS_HERO = {
   category: "Education · Out-of-School Children",
-  title: "Sponsor a Child's Education in India | PehliClass",
+  title: "Sponsor a Child Education with PehliClass",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme (JWP)",
   tagline: "A first day of school is every child's right.",
-  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "A missing birth certificate can shut the school gate. Sponsor a child's bridge year at PehliClass, Nithari: ₹1,600 a month. 80G receipt from JWP.",
+    "At JWP's Mera Sahara centre in Noida, children who never started school, or fell out of it, catch up for up to a year, get their papers in order, and walk into a real classroom.",
   vetting: {
     title: "Verified NGO.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",

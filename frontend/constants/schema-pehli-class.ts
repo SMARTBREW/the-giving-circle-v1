@@ -83,9 +83,9 @@ export const PEHLI_CLASS_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Sponsor a Child's Education in India | PehliClass",
+  name: "Sponsor a Child's Education in India | The Giving Circle",
   description:
-    "A missing birth certificate can shut the school gate. Sponsor a child's bridge year at PehliClass, Nithari: ₹1,600 a month. 80G receipt from JWP.",
+    "Sponsor a child’s education through Pehli Class. Donate to support underprivileged children with learning, school admission & essential resources. Donate today",
   inLanguage: "en-IN",
 } as const;
 

@@ -2,13 +2,12 @@
 
 export const PAWSITIVE_PROTECTORS_HERO = {
   category: "Animal & Community Welfare",
-  title: "Pawsitive Protectors: Street Dog Welfare NGO in India",
+  title: "Support Street Animal Welfare Through Pawsitive Protectors",
   orgLine: "A campaign by",
   orgName: "Animal Care",
   tagline: "Building rabies-free neighbourhoods",
-  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "₹1,000 vaccinates, deworms and collars one street dog. Animal Care's drives have given 12,344+ anti-rabies shots. 80G receipt provided.",
+    "Street dogs share our streets, and our safety. We vaccinate them against rabies, deworm them and fit reflective collars, so animals and neighbourhoods stay safer together.",
   vetting: {
     title: "Verified NGO Partner.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",

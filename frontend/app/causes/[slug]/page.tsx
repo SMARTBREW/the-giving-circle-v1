@@ -45,38 +45,120 @@ export function generateStaticParams() {
   return getVisibleCauses().map((cause) => ({ slug: cause.id }));
 }
 
-/** Per-cause SEO metadata   title ≤60 chars, description ~155 chars, OG image from cause asset. */
-const CAUSE_SEO: Record<
-  string,
-  { title: string; description: string; keywords: string }
-> = {
+type CauseShareTags = {
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+};
+
+type CauseSeo = {
+  title: string;
+  description: string;
+  keywords: string;
+  openGraph: CauseShareTags;
+  twitter: CauseShareTags;
+};
+
+/** Per-cause SEO from Sachin’s sheet — meta ≠ H1 ≠ OG/Twitter where provided. */
+const CAUSE_SEO: Record<string, CauseSeo> = {
   "wings-of-hope": {
-    title: "Wings of Hope | Donate for Girls' Menstrual Health Education",
+    title: "Donate to Wings of Hope Girls Education | The Giving Circle",
     description:
-      "₹1,500 gives one girl reusable pads, health education and counselling for a year, so she stays in school. Run by JWP since 1977. 80G receipt.",
+      "Support the Wings of Hope girls' education drive by JWP. Help keep poor girls in school with reusable sanitary pads & health education. Donate Online Today",
     keywords:
       "menstrual health India, period poverty Delhi, girls education NGO India, Wings of Hope JWP, 80G donation, reusable sanitary kits, school attendance girls India",
+    openGraph: {
+      title: "Help Girls Stay in School | Support Wings of Hope",
+      description:
+        "Every girl deserves the chance to dream big, learn freely and build her own future. Your support can help break barriers to girls' education and bring new opportunities within reach. Be part of her journey.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
+      imageAlt: "Schoolgirls smiling in class helped by verified NGO JWP",
+    },
+    twitter: {
+      title: "Keep Her in Class. Give Her Wings of Hope",
+      description:
+        "Her dreams shouldn't be limited by the challenges she faces today. Stand behind girls' education and help create opportunities for a brighter, more confident tomorrow. Every contribution counts.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
+      imageAlt: "Schoolgirls smiling in class helped by verified NGO JWP",
+    },
   },
   "pehli-class": {
-    title: "Sponsor a Child's Education in India | PehliClass",
+    title: "Sponsor a Child's Education in India | The Giving Circle",
     description:
-      "A missing birth certificate can shut the school gate. Sponsor a child's bridge year at PehliClass, Nithari: ₹1,600 a month. 80G receipt from JWP.",
+      "Sponsor a child’s education through Pehli Class. Donate to support underprivileged children with learning, school admission & essential resources. Donate today",
     keywords:
       "sponsor a child India, sponsor a child's education India, out-of-school children India, bridge school Nithari, JWP education NGO, first generation learner India, school enrolment Delhi NCR, 80G donation education, PehliClass",
+    openGraph: {
+      title: "Every Child Deserves a First Day at School | Pehli Class",
+      description:
+        "A child's future can change with one opportunity to learn. Help children take their first steps towards education, discover their talents and build dreams that go beyond their circumstances. Be the reason a new journey begins.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791954946/tgc/causes/pehli-hero",
+      imageAlt:
+        "Children at Mera Sahara Centre in Noida holding their Ganesha drawings",
+    },
+    twitter: {
+      title: "Small Steps to School. Big Dreams for Life. | Pehli Class",
+      description:
+        "Behind every classroom door is a world of possibilities waiting to open. Help children access education, explore their creativity and take a confident step towards a brighter future. Make learning possible.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791954946/tgc/causes/pehli-hero",
+      imageAlt:
+        "Children at Mera Sahara Centre in Noida holding their Ganesha drawings",
+    },
   },
   "community-forest-governance": {
-    title: "Forest Rights and Tree Planting in Jharkhand | ICFG",
+    title: "Tree Plantation NGO in India with ICFG  | The Giving Circle",
     description:
-      "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
+      "Support a tree plantation NGO in Jharkhand. Donate ₹1,000 to plant a native tree, fund 3 years of care by young Adivasi guardians, and claim 80G tax benefits.",
     keywords:
-      "Guardians of the Green, forest rights Jharkhand, Forest Rights Act 2006, community forest governance India, ICFG Jharkhand, native tree planting, Adivasi guardians, 80G donation forest",
+      "Guardians of the Green, tree plantation NGO India, forest rights Jharkhand, ICFG Jharkhand, native tree planting, Adivasi guardians, 80G donation forest",
+    openGraph: {
+      title: "Plant a Tree. Help a Community Protect Its Forests.",
+      description:
+        "A sapling is just the beginning of a bigger change. Support Adivasi communities in Jharkhand as they grow native trees, care for young forests and protect the land for generations to come. Let your contribution take root.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791477372/tgc/causes/gotg-hero",
+      imageAlt:
+        "A young girl planting a native sapling on community forest land in Jharkhand",
+    },
+    twitter: {
+      title: "Let Her Plant Today. Let Forests Thrive Tomorrow.",
+      description:
+        "Real forest protection starts with the people who call it home. Help young Adivasi guardians nurture native trees and keep Jharkhand's community forests thriving. One contribution can help grow a lasting legacy.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791477372/tgc/causes/gotg-hero",
+      imageAlt:
+        "A young girl planting a native sapling on community forest land in Jharkhand",
+    },
   },
   "pawsitive-protectors": {
-    title: "Pawsitive Protectors: Street Dog Welfare NGO in India",
+    title: "Pawsitive Protectors: Animal Welfare NGO | The Giving Circle",
     description:
-      "₹1,000 vaccinates, deworms and collars one street dog. Animal Care's drives have given 12,344+ anti-rabies shots. 80G receipt provided.",
+      "Support Pawsitive Protectors, a dedicated animal welfare NGO working for street animal welfare and dog rescue. Donate to our animal shelter today.",
     keywords:
-      "street dog welfare NGO India, rabies vaccination India, Animal Care NGO, stray dog care India, reflective collar street dogs, 80G animal welfare donation, Pawsitive Protectors, Zero Rabies India",
+      "street dog welfare NGO India, animal welfare NGO, rabies vaccination India, Animal Care NGO, stray dog care India, 80G animal welfare donation, Pawsitive Protectors",
+    openGraph: {
+      title: "Pawsitive Protectors: Building Rabies-Free Neighbourhoods",
+      description:
+        "Help vaccinate, deworm and protect street dogs with reflective collars—so animals and neighbourhoods can live safer, together.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791894448/tgc/causes/pawsitive-hero",
+      imageAlt:
+        "A street dog resting outdoors, cared for through Animal Care’s Pawsitive Protectors work",
+    },
+    twitter: {
+      title: "Pawsitive Protectors: Building Rabies-Free Neighbourhoods",
+      description:
+        "Help vaccinate, deworm and protect street dogs with reflective collars—so animals and neighbourhoods can live safer, together.",
+      image:
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/v1791894448/tgc/causes/pawsitive-hero",
+      imageAlt:
+        "A street dog resting outdoors, cared for through Animal Care’s Pawsitive Protectors work",
+    },
   },
   "bowls-of-hope": {
     title: "Fill a Bowl. Speed a Recovery | Bowls of Hope",
@@ -84,6 +166,20 @@ const CAUSE_SEO: Record<
       "Animals healing at the Animal Care Shelter need nutritious food every day. Bowls of Hope keeps their bowls full. Donate or champion the cause.",
     keywords:
       "animal shelter feeding Delhi, Animal Care Bowls of Hope, recovery meals for street dogs, animal welfare NGO India, 80G animal donation, summer water bowls Delhi NCR",
+    openGraph: {
+      title: "Fill a Bowl. Speed a Recovery | Bowls of Hope",
+      description:
+        "Animals healing at the Animal Care Shelter need nutritious food every day. Bowls of Hope keeps their bowls full. Donate or champion the cause.",
+      image: "",
+      imageAlt: "",
+    },
+    twitter: {
+      title: "Fill a Bowl. Speed a Recovery | Bowls of Hope",
+      description:
+        "Animals healing at the Animal Care Shelter need nutritious food every day. Bowls of Hope keeps their bowls full. Donate or champion the cause.",
+      image: "",
+      imageAlt: "",
+    },
   },
   "brick-by-brick": {
     title: "Lay a Brick. Raise a Wall | Brick by Brick",
@@ -91,6 +187,20 @@ const CAUSE_SEO: Record<
       "Animal Care is building Shukrana in Gurugram — a shelter and hospital for street animals. Every ₹10 lays one brick in the boundary wall. Donate or champion the cause.",
     keywords:
       "Shukrana Animal Care Centre, animal shelter Gurugram, sponsor a brick India, Animal Care Sector 78, street animal hospital Gurgaon, 80G animal welfare donation",
+    openGraph: {
+      title: "Lay a Brick. Raise a Wall | Brick by Brick",
+      description:
+        "Animal Care is building Shukrana in Gurugram — a shelter and hospital for street animals. Every ₹10 lays one brick in the boundary wall. Donate or champion the cause.",
+      image: "",
+      imageAlt: "",
+    },
+    twitter: {
+      title: "Lay a Brick. Raise a Wall | Brick by Brick",
+      description:
+        "Animal Care is building Shukrana in Gurugram — a shelter and hospital for street animals. Every ₹10 lays one brick in the boundary wall. Donate or champion the cause.",
+      image: "",
+      imageAlt: "",
+    },
   },
   "flood-animal-rescue": {
     title: "Donate for Flood Animal Rescue in India | Rescue on Call",
@@ -98,6 +208,20 @@ const CAUSE_SEO: Record<
       "Donate for emergency animal rescue during floods in India. Animal Care's Rescue on Call pulls animals out of flood zones, treats them and shelters them.",
     keywords:
       "flood animal rescue India, Uttarakhand animal welfare, emergency pet rescue flood India, disaster animal relief NGO, Animal Care Uttarakhand Punjab, flood relief donation",
+    openGraph: {
+      title: "Donate for Flood Animal Rescue in India | Rescue on Call",
+      description:
+        "Donate for emergency animal rescue during floods in India. Animal Care's Rescue on Call pulls animals out of flood zones, treats them and shelters them.",
+      image: "",
+      imageAlt: "",
+    },
+    twitter: {
+      title: "Donate for Flood Animal Rescue in India | Rescue on Call",
+      description:
+        "Donate for emergency animal rescue during floods in India. Animal Care's Rescue on Call pulls animals out of flood zones, treats them and shelters them.",
+      image: "",
+      imageAlt: "",
+    },
   },
 };
 
@@ -116,13 +240,28 @@ export async function generateMetadata({
     return { title: "Live Cause | The Giving Circle" };
   }
 
+  const fallbackImage = causeOgImageUrl(cause.src);
   const seo = CAUSE_SEO[slug] ?? {
     title: `${cause.title} | The Giving Circle`,
     description: cause.summary,
     keywords: `${cause.category} NGO India, donate ${cause.category.toLowerCase()}, The Giving Circle`,
+    openGraph: {
+      title: `${cause.title} | The Giving Circle`,
+      description: cause.summary,
+      image: fallbackImage,
+      imageAlt: cause.alt,
+    },
+    twitter: {
+      title: `${cause.title} | The Giving Circle`,
+      description: cause.summary,
+      image: fallbackImage,
+      imageAlt: cause.alt,
+    },
   };
 
-  const ogImageUrl = causeOgImageUrl(cause.src);
+  const ogImage = seo.openGraph.image || fallbackImage;
+  const ogAlt = seo.openGraph.imageAlt || cause.alt;
+  const twImage = seo.twitter.image || fallbackImage;
 
   return {
     title: seo.title,
@@ -132,16 +271,16 @@ export async function generateMetadata({
       canonical: `https://www.thegivingcircle.in/causes/${slug}/`,
     },
     openGraph: {
-      title: seo.title,
-      description: seo.description,
+      title: seo.openGraph.title,
+      description: seo.openGraph.description,
       url: `https://www.thegivingcircle.in/causes/${slug}/`,
       siteName: "The Giving Circle",
       images: [
         {
-          url: ogImageUrl,
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: cause.alt,
+          alt: ogAlt,
         },
       ],
       type: "website",
@@ -149,9 +288,9 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: seo.title,
-      description: seo.description,
-      images: [ogImageUrl],
+      title: seo.twitter.title,
+      description: seo.twitter.description,
+      images: [twImage],
     },
     robots: {
       index: true,

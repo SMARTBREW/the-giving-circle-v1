@@ -2,13 +2,12 @@
 
 export const GUARDIANS_OF_THE_GREEN_HERO = {
   category: "Forest Protection · Tree Planting · Education",
-  title: "Forest Rights and Tree Planting in Jharkhand | ICFG",
+  title: "Tree Plantation NGO in India: Plant Native Trees with ICFG",
   orgLine: "A campaign by",
   orgName: "Institute of Community Forest Governance (ICFG)",
   tagline: "One child. Twenty native trees. Three years.",
-  /** Same copy as SEO meta description (cause audit). */
   pitch:
-    "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
+    "In Jharkhand, young Adivasi guardians plant native trees on their village's forest land and care for them for three years. Every ₹1,000 plants one tree and helps a child grow into its guardian.",
   vetting: {
     title: "Verified NGO.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",

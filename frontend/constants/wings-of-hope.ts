@@ -23,13 +23,13 @@ export const WINGS_SECTION = CAUSE_SECTION;
 
 export const WINGS_OF_HOPE_HERO = {
   category: "Education & Health",
-  title: "Wings of Hope | Donate for Girls' Menstrual Health Education",
+  title: "Donate to Wings of Hope Girls Education",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme",
   tagline: "So girls do not drop out of school",
-  /** Same copy as SEO meta description (cause audit). */
+  /** Same pitch as homepage / cause card. */
   pitch:
-    "₹1,500 gives one girl reusable pads, health education and counselling for a year, so she stays in school. Run by JWP since 1977. 80G receipt.",
+    "No girl should leave school because she got her period. We give her pads, workshops and counselling, so she stays in class and keeps chasing her dreams.",
   vetting: {
     title: "Verified NGO Partner.",
     body: "Vetted by The Giving Circle team: documents, office visit and leadership.",

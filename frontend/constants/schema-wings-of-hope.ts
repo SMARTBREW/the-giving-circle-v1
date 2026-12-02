@@ -83,9 +83,9 @@ export const WINGS_OF_HOPE_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Wings of Hope | Donate for Girls' Menstrual Health Education",
+  name: "Donate to Wings of Hope Girls Education | The Giving Circle",
   description:
-    "₹1,500 gives one girl reusable pads, health education and counselling for a year, so she stays in school. Run by JWP since 1977. 80G receipt.",
+    "Support the Wings of Hope girls' education drive by JWP. Help keep poor girls in school with reusable sanitary pads & health education. Donate Online Today",
   inLanguage: "en-IN",
 } as const;
 

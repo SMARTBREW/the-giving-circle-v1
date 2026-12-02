@@ -77,9 +77,9 @@ export const GUARDIANS_OF_THE_GREEN_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Forest Rights and Tree Planting in Jharkhand | ICFG",
+  name: "Tree Plantation NGO in India with ICFG  | The Giving Circle",
   description:
-    "Help forest communities in Jharkhand protect their land under the Forest Rights Act 2006. 2,000+ villages mobilised, 50,000+ saplings planted.",
+    "Support a tree plantation NGO in Jharkhand. Donate ₹1,000 to plant a native tree, fund 3 years of care by young Adivasi guardians, and claim 80G tax benefits.",
   inLanguage: "en-IN",
 } as const;
 
