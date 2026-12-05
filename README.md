@@ -10,7 +10,7 @@ This is not a generic donation portal. It is a movement for collective social im
 
 ## Voice
 
-Warm, transparent, community-driven. Prefer “we / our circle / together” over charity-portal language (“donate now”, “browse NGOs”, “checkout”).
+Warm, transparent, community-driven. Prefer “we / our circle / together” over charity-portal language (“donate now”, “checkout”).
 
 ## Product language
 
