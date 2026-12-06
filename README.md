@@ -18,8 +18,7 @@ Use these terms in copy, APIs, and UI we build from Figma:
 
 | Use | Avoid |
 |-----|--------|
-| Cause Champion | donor cart, fundraiser SKU |
-| Young Champion | student campaign widget |
+| Cause Champion | donor cart, fundraiser SKU | | student campaign widget |
 | verified NGO | vendor / listing |
 | cause | product / SKU |
 | giving circle | checkout / cart |
