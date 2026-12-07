@@ -34,8 +34,8 @@ UI and layout follow **Figma**. This repo holds the product story, engineering c
 
 ```
 frontend/          Next.js 15 (port 3000)
-backend/           FastAPI public API (port 3001, /api)
-```
+backend/           FastAPI public API (port 3001)
+
 
 ```bash
 cd frontend && npm run dev
