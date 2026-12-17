@@ -2,7 +2,7 @@ import MomentsSection from "@/app/(home)/_sections/moments-section";
 import type { CausePageContent } from "@/constants/cause-page";
 import CausePageAbout from "./about";
 import CausePageAddon from "./addon";
-import CausePageCtaExplore from "./cta-explore";
+import CausePageCtaExplore, { CausePageCtaBanner } from "./cta-explore";
 import CausePageFaqs from "./faqs";
 import CausePageHero from "./hero";
 import CausePageHow from "./how";
@@ -21,14 +21,30 @@ type CauseDetailTemplateProps = {
 /** Shared cause detail layout — hero through explore. Content is per-cause in constants. */
 export default function CauseDetailTemplate({ content }: CauseDetailTemplateProps) {
   const howMuted = Boolean(content.how.muted);
-  const voicesEarly = Boolean(content.moments) && content.voices.items.length > 0;
-  const voices =
-    content.voices.items.length > 0 ? (
-      <CausePageVoices
-        content={content.voices}
-        tone={howMuted ? "alternate" : voicesEarly ? "white" : "alternate"}
-      />
-    ) : null;
+  const hasVoices = content.voices.items.length > 0;
+  const voicesEarly =
+    hasVoices && Boolean(content.moments) && !content.voicesAfterImpact;
+  const voicesAfterImpact = hasVoices && Boolean(content.voicesAfterImpact);
+  const voicesLate = hasVoices && !voicesEarly && !voicesAfterImpact;
+  /**
+   * Pehli (voicesAfterImpact): Success Stories is alternate, then CTA+FAQ share white.
+   * Flip the howMuted chain above so neighbours still alternate.
+   */
+  const pehliBand = voicesAfterImpact;
+  const voices = hasVoices ? (
+    <CausePageVoices
+      content={content.voices}
+      tone={
+        pehliBand
+          ? "alternate"
+          : howMuted
+            ? "alternate"
+            : voicesEarly
+              ? "white"
+              : "alternate"
+      }
+    />
+  ) : null;
 
   return (
     <>
@@ -36,35 +52,47 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
       {content.addon ? (
         <CausePageAddon
           content={content.addon}
-          tone={howMuted ? "white" : "alternate"}
+          tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
         />
       ) : null}
       <CausePageAbout
         content={content.about}
-        tone={howMuted ? "alternate" : "white"}
+        tone={pehliBand ? "white" : howMuted ? "alternate" : "white"}
       />
       <CausePageTheory
         content={content.theory}
-        tone={howMuted ? "white" : "alternate"}
+        tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
       />
       <CausePageSupport
         content={content.support}
-        tone={howMuted ? "alternate" : "white"}
+        tone={pehliBand ? "white" : howMuted ? "alternate" : "white"}
       />
       {content.partnerAbout ? (
         <CausePagePartnerAbout
           content={content.partnerAbout}
-          tone={howMuted ? "white" : "alternate"}
+          tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
         />
       ) : null}
       <CausePageVetting
         content={content.vetting}
-        tone={howMuted || !content.moments ? "alternate" : "white"}
+        tone={
+          pehliBand
+            ? "white"
+            : howMuted || !content.moments
+              ? "alternate"
+              : "white"
+        }
       />
       {content.moments ? (
         <MomentsSection
           id="special-moments"
-          className={howMuted ? "bg-white" : "bg-alternate"}
+          className={
+            pehliBand
+              ? "bg-alternate"
+              : howMuted
+                ? "bg-white"
+                : "bg-alternate"
+          }
           eyebrow={content.moments.eyebrow}
           title={content.moments.title}
           subtitle={content.moments.subtitle}
@@ -73,8 +101,18 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
       {voicesEarly ? voices : null}
       <CausePageImpact
         content={content.impact}
-        tone={howMuted || !voicesEarly ? "white" : "alternate"}
+        tone={
+          pehliBand
+            ? "white"
+            : howMuted || !voicesEarly
+              ? "white"
+              : "alternate"
+        }
       />
+      {voicesAfterImpact ? voices : null}
+      {content.ctaAfterVoices ? (
+        <CausePageCtaBanner cta={content.cta} tone="white" />
+      ) : null}
       {content.learn.videos.length > 0 ? (
         <CausePageLearn
           content={content.learn}
@@ -84,12 +122,13 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
       {howMuted ? null : (
         <CausePageHow content={content.how} tone="white" />
       )}
-      {voicesEarly ? null : voices}
+      {voicesLate ? voices : null}
       <CausePageFaqs content={content.faqs} tone="white" />
       <CausePageCtaExplore
         cta={content.cta}
         explore={content.explore}
         tone="alternate"
+        showCta={!content.ctaAfterVoices}
       />
     </>
   );

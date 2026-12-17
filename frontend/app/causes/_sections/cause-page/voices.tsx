@@ -100,7 +100,15 @@ export default function CausePageVoices({
   content: CausePageVoicesContent;
   tone?: "white" | "alternate";
 }) {
-  const { eyebrow, title, body, footer, items } = content;
+  const {
+    eyebrow,
+    title,
+    body,
+    secondaryTitle,
+    secondaryBody,
+    footer,
+    items,
+  } = content;
   const videoCtaLabel = content.videoCtaLabel ?? "Watch her story";
   const scrollerRef = useRef<HTMLUListElement>(null);
 
@@ -116,9 +124,21 @@ export default function CausePageVoices({
     <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
       <div className="flex w-full flex-col gap-4 sm:gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
         <div className="min-w-0 flex-1">
-          <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>
-          <h2 className={CAUSE_SECTION.title}>{title}</h2>
-          <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body}`}>{body}</p>
+          {eyebrow ? (
+            <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>
+              {eyebrow}
+            </p>
+          ) : null}
+          <h2
+            className={`${CAUSE_SECTION.title} !max-w-none ${eyebrow ? "" : "!mt-0"}`}
+          >
+            {title}
+          </h2>
+          <p
+            className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body} !max-w-none`}
+          >
+            {body}
+          </p>
         </div>
 
         <div className="hidden shrink-0 gap-2 lg:flex">
@@ -134,6 +154,25 @@ export default function CausePageVoices({
           />
         </div>
       </div>
+
+      {secondaryTitle || secondaryBody ? (
+        <div className="mt-6 w-full sm:mt-7">
+          {secondaryTitle ? (
+            <h3
+              className={`${SEGOE_UI_CLASS} max-w-none text-[1.125rem] font-bold leading-7 tracking-normal text-heading sm:text-[1.25rem] sm:leading-7 lg:text-[1.375rem] lg:leading-8`}
+            >
+              {secondaryTitle}
+            </h3>
+          ) : null}
+          {secondaryBody ? (
+            <p
+              className={`${SEGOE_UI_CLASS} ${secondaryTitle ? "mt-2 sm:mt-2.5" : ""} max-w-none text-[0.875rem] font-normal leading-6 tracking-normal text-subhead sm:text-[0.9375rem] sm:leading-7 md:text-[1rem] md:leading-7`}
+            >
+              {secondaryBody}
+            </p>
+          ) : null}
+        </div>
+      ) : null}
 
       <ul
         ref={scrollerRef}

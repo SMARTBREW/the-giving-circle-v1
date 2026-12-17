@@ -76,9 +76,11 @@ export default function CausePageVetting({
     body,
     lastReviewed,
     layout,
+    checksHeading,
     introChecks,
     checks,
     documents,
+    goodToKnowTitle = "Good to know",
     goodToKnow,
     certificatesHref,
     certificatesLabel = "View all certificates",
@@ -87,6 +89,7 @@ export default function CausePageVetting({
     ? sanitizeUrl(certificatesHref)
     : null;
   const iconLayout = layout === "icons";
+  const footerAsHeading = Boolean(content.goodToKnowTitle);
 
   return (
     <PageSection
@@ -122,7 +125,12 @@ export default function CausePageVetting({
                 <p
                   className={`${SEGOE_UI_CLASS} mt-2 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.875rem] sm:leading-5`}
                 >
-                  {body}
+                  {body.split("\n").map((line, index) => (
+                    <span key={`${line.slice(0, 24)}-${index}`}>
+                      {index > 0 ? <br /> : null}
+                      {line}
+                    </span>
+                  ))}
                 </p>
               ) : null}
 
@@ -151,30 +159,41 @@ export default function CausePageVetting({
             </div>
 
             {iconLayout ? (
-              <ul className="mt-6 border-t border-line sm:mt-8 lg:grid lg:grid-cols-5 lg:border-t-0">
-                {checks.map((check) => (
-                  <li
-                    key={check.title}
-                    className="flex items-start gap-3.5 border-b border-line py-4 last:border-b-0 lg:flex-col lg:gap-0 lg:border-b-0 lg:border-l lg:px-5 lg:py-0 lg:first:border-l-0 lg:first:pl-0 lg:last:pr-0"
+              <div className="mt-6 sm:mt-8">
+                {checksHeading ? (
+                  <p
+                    className={`${SEGOE_UI_CLASS} mb-4 text-[0.9375rem] font-bold leading-5 tracking-normal text-heading sm:mb-5 sm:text-[1rem] sm:leading-6`}
                   >
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-tint text-circle lg:mb-3">
-                      <VettingGlyph icon={check.icon} />
-                    </span>
-                    <div className="min-w-0">
-                      <p
-                        className={`${SEGOE_UI_CLASS} text-balance text-[0.9375rem] font-bold leading-5 tracking-[-0.01em] text-heading`}
-                      >
-                        {check.title}
-                      </p>
-                      <p
-                        className={`${SEGOE_UI_CLASS} mt-1 text-balance text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead`}
-                      >
-                        {check.body}
-                      </p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
+                    {checksHeading}
+                  </p>
+                ) : null}
+                <ul
+                  className={`${checksHeading ? "" : "border-t border-line lg:border-t-0"} lg:grid lg:grid-cols-5`}
+                >
+                  {checks.map((check) => (
+                    <li
+                      key={check.title}
+                      className="flex items-start gap-3.5 border-b border-line py-4 last:border-b-0 lg:flex-col lg:gap-0 lg:border-b-0 lg:border-l lg:px-5 lg:py-0 lg:first:border-l-0 lg:first:pl-0 lg:last:pr-0"
+                    >
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-tint text-circle lg:mb-3">
+                        <VettingGlyph icon={check.icon} />
+                      </span>
+                      <div className="min-w-0">
+                        <p
+                          className={`${SEGOE_UI_CLASS} text-balance text-[0.9375rem] font-bold leading-5 tracking-[-0.01em] text-heading`}
+                        >
+                          {check.title}
+                        </p>
+                        <p
+                          className={`${SEGOE_UI_CLASS} mt-1 text-balance text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead`}
+                        >
+                          {check.body}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ) : (
               <ul
                 className={`flex min-w-0 flex-col gap-2.5 sm:gap-3 ${introChecks?.length ? "lg:self-end" : ""}`}
@@ -261,12 +280,27 @@ export default function CausePageVetting({
         </div>
 
         <div className="bg-[rgba(2,147,140,0.08)] px-4 py-3 sm:px-5 sm:py-3.5 md:px-6 lg:px-7">
-          <p
-            className={`${SEGOE_UI_CLASS} text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
-          >
-            <span className="font-bold text-heading">Good to know:</span>{" "}
-            {goodToKnow}
-          </p>
+          {footerAsHeading ? (
+            <div>
+              <p
+                className={`${SEGOE_UI_CLASS} text-[0.875rem] font-bold leading-5 tracking-normal text-heading sm:text-[0.9375rem] sm:leading-5`}
+              >
+                {goodToKnowTitle}
+              </p>
+              <p
+                className={`${SEGOE_UI_CLASS} mt-1.5 text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:mt-2 sm:text-[0.8125rem] sm:leading-5`}
+              >
+                {goodToKnow}
+              </p>
+            </div>
+          ) : (
+            <p
+              className={`${SEGOE_UI_CLASS} text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
+            >
+              <span className="font-bold text-heading">{goodToKnowTitle}:</span>{" "}
+              {goodToKnow}
+            </p>
+          )}
         </div>
       </div>
 

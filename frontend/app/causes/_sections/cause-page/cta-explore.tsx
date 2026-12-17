@@ -62,49 +62,123 @@ function ExploreCard({
   );
 }
 
+function CtaCard({ cta }: { cta: CausePageCtaContent }) {
+  const primaryExternal = /^https?:\/\//i.test(cta.primary.href);
+  const secondaryExternal = cta.secondary
+    ? /^https?:\/\//i.test(cta.secondary.href)
+    : false;
+  const stacked = cta.layout === "stack";
+
+  const primaryLink = (
+    <Link
+      href={cta.primary.href}
+      {...(primaryExternal
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
+      className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center gap-2 rounded-full bg-giving-red px-5 text-center text-[0.875rem] font-bold leading-none text-white transition-opacity hover:opacity-90 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
+    >
+      <Star className="h-3.5 w-3.5 shrink-0 fill-current" aria-hidden />
+      {cta.primary.label}
+    </Link>
+  );
+
+  const secondaryLink = cta.secondary ? (
+    <Link
+      href={cta.secondary.href}
+      {...(secondaryExternal
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
+      className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center rounded-full border border-[#FFFFFF] bg-transparent px-5 text-[0.875rem] font-bold leading-none text-white transition-colors hover:bg-white/10 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
+    >
+      {cta.secondary.label}
+    </Link>
+  ) : null;
+
+  const titleLines = cta.title.split("\n");
+
+  if (stacked) {
+    return (
+      <div className="flex w-full flex-col items-stretch rounded-[1.25rem] bg-circle px-5 py-7 sm:rounded-[1.5rem] sm:px-7 sm:py-8 md:px-8 md:py-9 lg:rounded-[2rem] lg:px-10 lg:py-10 min-[90rem]:px-12 min-[90rem]:py-12">
+        <h2 className="w-full font-georgia text-[1.5rem] font-bold leading-8 tracking-normal text-white sm:text-[1.75rem] sm:leading-9 md:text-[1.875rem] lg:text-[2.125rem] lg:leading-[2.5rem] min-[90rem]:text-[2.5rem] min-[90rem]:leading-[3rem]">
+          {titleLines.map((line, index) => (
+            <span key={`${line.slice(0, 24)}-${index}`}>
+              {index > 0 ? <br /> : null}
+              {line}
+            </span>
+          ))}
+        </h2>
+        <p
+          className={`${SEGOE_UI_CLASS} mt-2.5 w-full text-[0.875rem] font-normal leading-6 text-white sm:mt-3 sm:text-[0.9375rem] sm:leading-6 md:text-[1rem] md:leading-7`}
+        >
+          {cta.body}
+        </p>
+        <div className="mt-6 flex w-full flex-col items-center gap-2.5 sm:mt-7 sm:gap-3">
+          {primaryLink}
+          {secondaryLink}
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="flex w-full flex-col gap-6 rounded-[1.25rem] bg-circle px-5 py-7 sm:gap-7 sm:rounded-[1.5rem] sm:px-7 sm:py-8 md:flex-row md:items-center md:justify-between md:gap-10 md:px-8 md:py-9 lg:rounded-[2rem] lg:px-10 lg:py-10 min-[90rem]:px-12 min-[90rem]:py-12">
+      <div className="min-w-0 flex-1">
+        <h2 className="font-georgia text-[1.5rem] font-bold leading-8 tracking-normal text-white sm:text-[1.75rem] sm:leading-9 md:text-[1.875rem] lg:text-[2.125rem] lg:leading-[2.5rem] min-[90rem]:text-[2.5rem] min-[90rem]:leading-[3rem]">
+          {titleLines.map((line, index) => (
+            <span key={`${line.slice(0, 24)}-${index}`}>
+              {index > 0 ? <br /> : null}
+              {line}
+            </span>
+          ))}
+        </h2>
+        <p
+          className={`${SEGOE_UI_CLASS} mt-2.5 max-w-[42rem] text-[0.875rem] font-normal leading-6 text-white sm:mt-3 sm:text-[0.9375rem] sm:leading-6 md:text-[1rem] md:leading-7`}
+        >
+          {cta.body}
+        </p>
+      </div>
+
+      <div className="flex w-full shrink-0 flex-col gap-2.5 sm:w-auto sm:min-w-[14rem] sm:max-w-[22rem] sm:gap-3">
+        {primaryLink}
+        {secondaryLink}
+      </div>
+    </div>
+  );
+}
+
+/** Standalone green CTA band — used when the banner sits above FAQs. */
+export function CausePageCtaBanner({
+  cta,
+  tone = "alternate",
+}: {
+  cta: CausePageCtaContent;
+  tone?: "white" | "alternate";
+}) {
+  return (
+    <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
+      <CtaCard cta={cta} />
+    </PageSection>
+  );
+}
+
 export default function CausePageCtaExplore({
   cta,
   explore,
   tone = "alternate",
+  showCta = true,
 }: {
   cta: CausePageCtaContent;
   explore: CausePageExploreContent;
   tone?: "white" | "alternate";
+  /** Set false when the banner already rendered earlier on the page. */
+  showCta?: boolean;
 }) {
-
   return (
     <PageSection
       tone={tone}
-      innerClassName={`${CAUSE_SECTION.pad} gap-10 sm:gap-12 lg:gap-14`}
+      innerClassName={`${CAUSE_SECTION.pad} ${showCta ? "gap-10 sm:gap-12 lg:gap-14" : ""}`}
     >
-      <div className="flex w-full flex-col gap-6 rounded-[1.25rem] bg-circle px-5 py-7 sm:gap-7 sm:rounded-[1.5rem] sm:px-7 sm:py-8 md:flex-row md:items-center md:justify-between md:gap-10 md:px-8 md:py-9 lg:rounded-[2rem] lg:px-10 lg:py-10 min-[90rem]:px-12 min-[90rem]:py-12">
-        <div className="min-w-0 flex-1">
-          <h2 className="font-georgia text-[1.5rem] font-bold leading-8 tracking-normal text-white sm:text-[1.75rem] sm:leading-9 md:text-[1.875rem] lg:text-[2.125rem] lg:leading-[2.5rem] min-[90rem]:text-[2.5rem] min-[90rem]:leading-[3rem]">
-            {cta.title}
-          </h2>
-          <p
-            className={`${SEGOE_UI_CLASS} mt-2.5 max-w-[36rem] text-[0.875rem] font-normal leading-6 text-white sm:mt-3 sm:text-[0.9375rem] sm:leading-6 md:text-[1rem] md:leading-7`}
-          >
-            {cta.body}
-          </p>
-        </div>
-
-        <div className="flex w-full shrink-0 flex-col gap-2.5 sm:w-auto sm:min-w-[14rem] sm:gap-3">
-          <Link
-            href={cta.primary.href}
-            className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center gap-2 rounded-full bg-giving-red px-5 text-[0.875rem] font-bold leading-none text-white transition-opacity hover:opacity-90 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
-          >
-            <Star className="h-3.5 w-3.5 fill-current" aria-hidden />
-            {cta.primary.label}
-          </Link>
-          <Link
-            href={cta.secondary.href}
-            className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center rounded-full border border-[#FFFFFF] bg-transparent px-5 text-[0.875rem] font-bold leading-none text-white transition-colors hover:bg-white/10 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
-          >
-            {cta.secondary.label}
-          </Link>
-        </div>
-      </div>
+      {showCta ? <CtaCard cta={cta} /> : null}
 
       <div className="w-full">
         <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>

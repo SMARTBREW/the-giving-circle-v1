@@ -1,5 +1,6 @@
 import CldImage from "@/components/cld-image";
 import PageSection from "@/components/page-section";
+import SocialGlyph from "@/components/social-glyph";
 import type { CausePagePartnerAboutContent } from "@/constants/cause-page";
 import { CAUSE_SECTION, SEGOE_UI_CLASS } from "@/constants";
 
@@ -10,12 +11,56 @@ export default function CausePagePartnerAbout({
   content: CausePagePartnerAboutContent;
   tone?: "white" | "alternate";
 }) {
-  const { eyebrow, title, paragraphs, imageSrc, imageAlt, imageCaption } =
-    content;
+  const {
+    eyebrow,
+    title,
+    paragraphs,
+    imageSrc,
+    imageAlt,
+    imageCaption,
+    imageSide = "right",
+    quote,
+    name,
+    role,
+    social = [],
+  } = content;
+
+  const showPortrait = Boolean(imageSrc);
+  const imageFirst = showPortrait && imageSide === "left";
+  const showAttribution = Boolean(quote || name || role || social.length > 0);
+
+  const portrait = showPortrait ? (
+    <aside className="mx-auto w-full max-w-[16rem] shrink-0 sm:max-w-[18rem] lg:mx-0 lg:w-[min(100%,18rem)] min-[90rem]:w-[20rem]">
+      <div className="relative aspect-[1/1] w-full overflow-hidden rounded-[1rem] bg-soft-grey sm:rounded-[1.25rem]">
+        <CldImage
+          src={imageSrc!}
+          alt={imageAlt}
+          fill
+          sizes="(max-width: 1023px) 20rem, 24rem"
+          className="object-cover object-top"
+        />
+      </div>
+      {imageCaption ? (
+        <p
+          className={`${SEGOE_UI_CLASS} mt-2.5 text-center text-[0.8125rem] font-semibold leading-5 tracking-normal text-heading sm:mt-3 sm:text-[0.875rem]`}
+        >
+          {imageCaption}
+        </p>
+      ) : null}
+    </aside>
+  ) : null;
 
   return (
     <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
-      <div className="flex w-full flex-col gap-6 sm:gap-8 lg:flex-row lg:items-start lg:gap-12 min-[90rem]:gap-16">
+      <div
+        className={`flex w-full flex-col gap-6 sm:gap-8 ${
+          showPortrait
+            ? "lg:flex-row lg:items-start lg:gap-12 min-[90rem]:gap-16"
+            : ""
+        }`}
+      >
+        {imageFirst ? portrait : null}
+
         <div className="min-w-0 flex-1">
           {eyebrow ? (
             <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>
@@ -23,50 +68,80 @@ export default function CausePagePartnerAbout({
             </p>
           ) : null}
           {title ? (
-            <h2 className={`${CAUSE_SECTION.title} !max-w-none ${eyebrow ? "" : "!mt-0"}`}>
+            <h2
+              className={`${CAUSE_SECTION.title} !max-w-none ${eyebrow ? "" : "!mt-0"}`}
+            >
               {title}
             </h2>
           ) : null}
-          <div
-            className={`flex flex-col gap-4 ${title ? "mt-3 sm:mt-4" : "mt-3 sm:mt-3.5"}`}
-          >
-            {paragraphs.map((para) => (
-              <p
-                key={para.slice(0, 48)}
-                className={`${SEGOE_UI_CLASS} text-[0.875rem] font-normal leading-6 tracking-normal text-subhead sm:text-[0.9375rem] sm:leading-6 md:text-[1rem] md:leading-7`}
-              >
-                {para}
-              </p>
-            ))}
-          </div>
+          {paragraphs.length > 0 ? (
+            <div
+              className={`flex max-w-[48rem] flex-col gap-4 ${title ? "mt-3 sm:mt-4" : "mt-3 sm:mt-3.5"}`}
+            >
+              {paragraphs.map((para) => (
+                <p
+                  key={para.slice(0, 48)}
+                  className={`${SEGOE_UI_CLASS} text-[0.875rem] font-normal leading-6 tracking-normal text-subhead sm:text-[0.9375rem] sm:leading-6 md:text-[1rem] md:leading-7`}
+                >
+                  {para}
+                </p>
+              ))}
+            </div>
+          ) : null}
+
+          {showAttribution ? (
+            <blockquote
+              className={`max-w-[48rem] ${paragraphs.length > 0 || title ? "mt-5 sm:mt-6" : title ? "mt-3 sm:mt-4" : "mt-0"}`}
+            >
+              {quote ? (
+                <p className="font-georgia text-[1.0625rem] leading-7 font-normal tracking-normal italic text-heading sm:text-[1.1875rem] sm:leading-8 lg:text-[1.25rem] lg:leading-8">
+                  “{quote}”
+                </p>
+              ) : null}
+              {name || role || social.length > 0 ? (
+                <footer className={quote ? "mt-3 sm:mt-4" : ""}>
+                  {name ? (
+                    <p
+                      className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-bold leading-5 text-heading sm:text-[1rem]`}
+                    >
+                      {name}
+                    </p>
+                  ) : null}
+                  {role ? (
+                    <p
+                      className={`${SEGOE_UI_CLASS} mt-0.5 text-[0.8125rem] font-normal leading-5 text-subhead sm:text-[0.875rem]`}
+                    >
+                      {role}
+                    </p>
+                  ) : null}
+                  {social.length > 0 ? (
+                    <ul className="mt-3 flex flex-wrap items-center gap-2 sm:mt-3.5">
+                      {social.map((item) => (
+                        <li key={item.href}>
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`${name ?? "JWP"} on ${item.label}`}
+                            className={`${SEGOE_UI_CLASS} inline-flex h-9 items-center gap-2 rounded-full border border-line bg-white px-3 text-[0.8125rem] font-semibold leading-none text-heading transition-colors hover:border-subhead sm:h-10 sm:px-3.5 sm:text-[0.875rem]`}
+                          >
+                            <SocialGlyph
+                              label={item.label}
+                              className="h-3.5 w-3.5 shrink-0"
+                            />
+                            {item.handle}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </footer>
+              ) : null}
+            </blockquote>
+          ) : null}
         </div>
 
-        <aside className="mx-auto w-full max-w-[16rem] shrink-0 sm:max-w-[18rem] lg:mx-0 lg:w-[min(100%,18rem)] min-[90rem]:w-[20rem]">
-          <div className="relative aspect-[1/1] w-full overflow-hidden rounded-[1rem] bg-soft-grey sm:rounded-[1.25rem]">
-            {imageSrc ? (
-              <CldImage
-                src={imageSrc}
-                alt={imageAlt}
-                fill
-                sizes="(max-width: 1023px) 20rem, 24rem"
-                className="object-cover object-top"
-              />
-            ) : (
-              <span
-                className={`${SEGOE_UI_CLASS} absolute inset-0 flex items-center justify-center px-4 text-center text-[0.8125rem] font-semibold text-subhead`}
-              >
-                Portrait coming soon
-              </span>
-            )}
-          </div>
-          {imageCaption ? (
-            <p
-              className={`${SEGOE_UI_CLASS} mt-2.5 text-center text-[0.8125rem] font-semibold leading-5 tracking-normal text-heading sm:mt-3 sm:text-[0.875rem]`}
-            >
-              {imageCaption}
-            </p>
-          ) : null}
-        </aside>
+        {!imageFirst ? portrait : null}
       </div>
     </PageSection>
   );

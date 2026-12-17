@@ -181,6 +181,9 @@ export type CausePageVoicesContent = {
   eyebrow: string;
   title: string;
   body: string;
+  /** Optional second heading block under the intro, above the cards. */
+  secondaryTitle?: string;
+  secondaryBody?: string;
   footer: string;
   /** Video card CTA; defaults to “Watch her story” in the shared template. */
   videoCtaLabel?: string;
@@ -218,19 +221,30 @@ export type CausePageSupportIcon =
 export type CausePageSupportContent = {
   /** Section heading above the donation card. Omit to keep the eyebrow inside the card. */
   title?: string;
+  /** Heading rendered inside the donation card (full width above the columns). */
+  heading?: string;
+  /** Intro copy under `heading`, inside the card. */
+  intro?: string;
   eyebrow: string;
   impactSuffix: string;
   amounts: readonly { amount: number; label: string }[];
   donateHref: string;
+  /** Label on the primary donate CTA. Defaults to “Donate”. */
+  donateLabel?: string;
   benefits: readonly {
     icon: CausePageSupportIcon;
+    title: string;
+    body: string;
+  }[];
+  /** Optional notes under the benefits list (e.g. 80G / where money goes). */
+  notes?: readonly {
     title: string;
     body: string;
   }[];
   footer: string;
 };
 
-/** Optional NGO / founder intro — text left, portrait right. */
+/** Optional NGO / founder intro. Portrait defaults to the right; set `imageSide: "left"` to flip. */
 export type CausePagePartnerAboutContent = {
   eyebrow: string;
   title?: string;
@@ -238,6 +252,16 @@ export type CausePagePartnerAboutContent = {
   imageSrc: string | null;
   imageAlt: string;
   imageCaption?: string;
+  /** Portrait placement. Defaults to `"right"` (Wings). */
+  imageSide?: "left" | "right";
+  quote?: string;
+  name?: string;
+  role?: string;
+  social?: readonly {
+    label: string;
+    handle: string;
+    href: string;
+  }[];
 };
 
 export type CausePageVettingIcon = "file" | "users" | "pin" | "sprout" | "megaphone";
@@ -249,6 +273,8 @@ export type CausePageVettingContent = {
   lastReviewed: string;
   /** `icons` lays the checks out as a centered icon row. Default is the checklist. */
   layout?: "checklist" | "icons";
+  /** Optional heading above the verification checks (e.g. “What we verified.”). */
+  checksHeading?: string;
   /** Checks shown under the heading, in place of the body. */
   introChecks?: readonly { title: string; body: string }[];
   checks: readonly {
@@ -265,6 +291,8 @@ export type CausePageVettingContent = {
     /** Link label in the Check it column (e.g. Income Tax). */
     checkLabel?: string;
   }[];
+  /** Footer band title. Defaults to “Good to know”. */
+  goodToKnowTitle?: string;
   goodToKnow: string;
   /** Optional external certificates page linked below the card. */
   certificatesHref?: string;
@@ -272,7 +300,8 @@ export type CausePageVettingContent = {
 };
 
 export type CausePageImpactContent = {
-  founder: {
+  /** Optional — omit when Meet the Founder already lives in partnerAbout. */
+  founder?: {
     eyebrow: string;
     initials: string;
     portraitLabel: string;
@@ -287,10 +316,13 @@ export type CausePageImpactContent = {
       href: string;
     }[];
   };
-  eyebrow: string;
+  /** Omit or leave empty to hide the red eyebrow. */
+  eyebrow?: string;
   title: string;
   body: string;
   stats: readonly { value: string; label: string; confirm: boolean }[];
+  /** Optional copy shown under the stats strip, before the gallery. */
+  afterStats?: readonly string[];
   gallery: {
     /** Equal tall panels (same size). Default is the bento featured layout. */
     layout?: "bento" | "equal";
@@ -352,7 +384,9 @@ export type CausePageCtaContent = {
   title: string;
   body: string;
   primary: { label: string; href: string };
-  secondary: { label: string; href: string };
+  secondary?: { label: string; href: string };
+  /** `stack` = full-width copy with the primary button centered below. Default is side-by-side. */
+  layout?: "split" | "stack";
 };
 
 export type CausePageExploreContent = {
@@ -391,6 +425,10 @@ export type CausePageContent = {
   theory: CausePageTheoryContent;
   how: CausePageHowContent;
   voices: CausePageVoicesContent;
+  /** When true, voices render after impact instead of after moments. */
+  voicesAfterImpact?: boolean;
+  /** When true, the green CTA banner renders right after voices; explore stays at the end. */
+  ctaAfterVoices?: boolean;
   support: CausePageSupportContent;
   /** Optional; rendered after support when present. */
   partnerAbout?: CausePagePartnerAboutContent;
@@ -925,6 +963,8 @@ const PEHLI_PAGE: CausePageContent = {
   theory: PEHLI_CLASS_THEORY,
   how: PEHLI_CLASS_HOW,
   voices: PEHLI_CLASS_VOICES,
+  voicesAfterImpact: true,
+  ctaAfterVoices: true,
   support: PEHLI_CLASS_SUPPORT,
   partnerAbout: PEHLI_CLASS_PARTNER_ABOUT,
   vetting: PEHLI_CLASS_VETTING,

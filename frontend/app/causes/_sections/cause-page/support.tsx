@@ -53,8 +53,19 @@ export default function CausePageSupport({
   content: CausePageSupportContent;
   tone?: "white" | "alternate";
 }) {
-  const { title, eyebrow, impactSuffix, amounts, donateHref, benefits, footer } =
-    content;
+  const {
+    title,
+    heading,
+    intro,
+    eyebrow,
+    impactSuffix,
+    amounts,
+    donateHref,
+    donateLabel = "Donate",
+    benefits,
+    notes,
+    footer,
+  } = content;
   const [selected, setSelected] = useState<number | "other">(0);
   const [customAmount, setCustomAmount] = useState("");
 
@@ -86,15 +97,34 @@ export default function CausePageSupport({
       ) : null}
 
       <div className={`w-full rounded-[1.25rem] border border-line bg-white p-5 shadow-card sm:rounded-[1.5rem] sm:p-6 md:p-8 lg:p-10 ${title ? "mt-5 sm:mt-6 lg:mt-8" : ""}`}>
-        <div className="grid w-full grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10 xl:gap-14">
-          <div className="min-w-0 flex flex-col">
+        <div className="grid w-full grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-10 xl:gap-14">
+          <div className="flex min-w-0 flex-col">
+            {heading ? (
+              <div className="mb-5 sm:mb-6">
+                <h2 className={`${CAUSE_SECTION.title} !mt-0 !max-w-none`}>
+                  {heading}
+                </h2>
+                {intro ? (
+                  <p
+                    className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body} !max-w-none`}
+                  >
+                    {intro}
+                  </p>
+                ) : null}
+              </div>
+            ) : null}
+
             {eyebrow ? (
               <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>
                 {eyebrow}
               </p>
             ) : null}
 
-            <p className={`${SEGOE_UI_CLASS} ${eyebrow ? "mt-3 sm:mt-4" : ""} text-[2.5rem] font-bold leading-none tracking-normal text-circle sm:text-[3rem] lg:text-[3.5rem]`}>
+            <p
+              className={`${SEGOE_UI_CLASS} ${
+                eyebrow || heading ? "mt-3 sm:mt-4" : ""
+              } text-[2.5rem] font-bold leading-none tracking-normal text-circle sm:text-[3rem] lg:text-[3.5rem]`}
+            >
               {amountLabel}
             </p>
 
@@ -194,7 +224,7 @@ export default function CausePageSupport({
               {...(donateHref.startsWith("http")
                 ? { target: "_blank", rel: "noopener noreferrer" }
                 : {})}
-              className={`${SEGOE_UI_CLASS} mt-5 inline-flex h-12 w-full items-center justify-center rounded-full px-6 text-[0.9375rem] font-bold leading-none tracking-normal text-white transition-opacity sm:mt-6 sm:h-14 sm:text-[1rem] ${
+              className={`${SEGOE_UI_CLASS} mt-5 inline-flex h-12 w-full items-center justify-center rounded-full px-5 text-[0.875rem] font-bold leading-none tracking-normal text-white transition-opacity sm:mt-6 sm:h-14 sm:px-6 sm:text-[0.9375rem] ${
                 donateDisabled
                   ? "pointer-events-none bg-[#d9e1e2] text-subhead"
                   : "bg-circle hover:opacity-90"
@@ -203,11 +233,11 @@ export default function CausePageSupport({
                 if (donateDisabled) event.preventDefault();
               }}
             >
-              {donateDisabled ? "Enter an amount to donate" : "Donate"}
+              {donateDisabled ? "Enter an amount to donate" : donateLabel}
             </a>
           </div>
 
-          <div className="flex min-w-0 flex-col justify-between gap-6">
+          <div className="flex min-w-0 flex-col gap-6 sm:gap-7">
             <ul className="flex flex-col gap-5 sm:gap-6">
               {benefits.map((benefit) => (
                 <li key={benefit.title} className="flex items-start gap-3 sm:gap-3.5">
@@ -228,11 +258,37 @@ export default function CausePageSupport({
               ))}
             </ul>
 
-            <p
-              className={`${SEGOE_UI_CLASS} text-[0.75rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
-            >
-              {footer}
-            </p>
+            {notes && notes.length > 0 ? (
+              <div className="rounded-[0.875rem] border border-line bg-soft-grey p-4 sm:rounded-[1rem] sm:p-5">
+                {notes.map((item, index) => (
+                  <div
+                    key={item.title}
+                    className={
+                      index > 0 ? "mt-4 border-t border-line pt-4 sm:mt-5 sm:pt-5" : ""
+                    }
+                  >
+                    <p
+                      className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-bold leading-5 tracking-normal text-heading sm:text-[1rem] sm:leading-6`}
+                    >
+                      {item.title}
+                    </p>
+                    <p
+                      className={`${SEGOE_UI_CLASS} mt-1.5 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.875rem] sm:leading-6`}
+                    >
+                      {item.body}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+
+            {footer ? (
+              <p
+                className={`${SEGOE_UI_CLASS} text-[0.75rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
+              >
+                {footer}
+              </p>
+            ) : null}
           </div>
         </div>
       </div>
