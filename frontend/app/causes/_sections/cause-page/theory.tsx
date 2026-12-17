@@ -1,6 +1,7 @@
 import PageSection from "@/components/page-section";
 import type { CausePageTheoryContent } from "@/constants/cause-page";
 import { CAUSE_SECTION, SEGOE_UI_CLASS } from "@/constants";
+import TheoryBeats from "./theory-beats";
 
 const DOT_RED = "bg-giving-red";
 const DOT_SKY = "bg-[#7ec8e3]";
@@ -8,22 +9,34 @@ const LINE_RED = "bg-giving-red";
 
 export default function CausePageTheory({
   content,
+  tone = "alternate",
 }: {
   content: CausePageTheoryContent;
+  tone?: "white" | "alternate";
 }) {
+  if (content.layout === "beats") {
+    return <TheoryBeats content={content} tone={tone} />;
+  }
+
   const { eyebrow, titleLine1, titleLine2, body, steps, footer } = content;
 
   return (
-    <PageSection tone="alternate" innerClassName={CAUSE_SECTION.padTightY}>
+    <PageSection tone={tone} innerClassName={CAUSE_SECTION.padTightY}>
       <div className="w-full rounded-[1.25rem] bg-[#0A1E33] px-5 py-8 sm:rounded-[1.5rem] sm:px-8 sm:py-10 md:px-10 md:py-12 lg:rounded-[2rem] lg:px-12 lg:py-14 min-[90rem]:px-14 min-[90rem]:py-16">
-        <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrowOnDark}`}>{eyebrow}</p>
+        {eyebrow ? (
+          <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrowOnDark}`}>
+            {eyebrow}
+          </p>
+        ) : null}
 
-        <h2 className={CAUSE_SECTION.titleOnDark}>
+        <h2
+          className={`${CAUSE_SECTION.titleOnDark} ${eyebrow ? "" : "!mt-0"} !max-w-none`}
+        >
           <span className="block">{titleLine1}</span>
           {titleLine2 ? <span className="block">{titleLine2}</span> : null}
         </h2>
 
-        <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.bodyOnDark}`}>
+        <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.bodyOnDark} !max-w-none`}>
           {body}
         </p>
 
@@ -67,7 +80,11 @@ export default function CausePageTheory({
         </ol>
 
         {/* Desktop: horizontal timeline */}
-        <ol className="mt-10 hidden grid-cols-4 gap-5 lg:mt-12 lg:grid lg:gap-6 min-[90rem]:mt-14 min-[90rem]:gap-8">
+        <ol
+          className={`mt-10 hidden gap-5 lg:mt-12 lg:grid lg:gap-6 min-[90rem]:mt-14 min-[90rem]:gap-8 ${
+            steps.length <= 3 ? "grid-cols-3" : "grid-cols-4"
+          }`}
+        >
           {steps.map((step, index) => (
             <li key={step.label} className="relative flex min-w-0 flex-col">
               <div className="relative mb-4 h-2.5 w-full">

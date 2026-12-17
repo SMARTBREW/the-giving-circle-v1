@@ -1,8 +1,41 @@
-import { Check } from "lucide-react";
+import { Check, ExternalLink, FileText, MapPin, Megaphone, Sprout, Users } from "lucide-react";
 import PageSection from "@/components/page-section";
-import type { CausePageVettingContent } from "@/constants/cause-page";
+import type { CausePageVettingContent, CausePageVettingIcon } from "@/constants/cause-page";
 import { CAUSE_SECTION, SEGOE_UI_CLASS } from "@/constants";
 import { sanitizeUrl } from "@/lib/sanitize";
+
+function VettingGlyph({ icon }: { icon?: CausePageVettingIcon }) {
+  const className = "h-5 w-5";
+  if (icon === "users") return <Users className={className} strokeWidth={1.75} aria-hidden />;
+  if (icon === "pin") return <MapPin className={className} strokeWidth={1.75} aria-hidden />;
+  if (icon === "sprout") return <Sprout className={className} strokeWidth={1.75} aria-hidden />;
+  if (icon === "megaphone") return <Megaphone className={className} strokeWidth={1.75} aria-hidden />;
+  return <FileText className={className} strokeWidth={1.75} aria-hidden />;
+}
+
+function VettingCheck({ title, body }: { title: string; body: string }) {
+  return (
+    <li className="flex items-start gap-2">
+      <Check
+        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-circle"
+        strokeWidth={2.5}
+        aria-hidden
+      />
+      <div className="min-w-0">
+        <p
+          className={`${SEGOE_UI_CLASS} text-[0.8125rem] font-bold leading-4 tracking-normal text-heading sm:text-[0.875rem] sm:leading-5`}
+        >
+          {title}
+        </p>
+        <p
+          className={`${SEGOE_UI_CLASS} mt-0.5 text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
+        >
+          {body}
+        </p>
+      </div>
+    </li>
+  );
+}
 
 function SealCheck({ className = "" }: { className?: string }) {
   return (
@@ -32,29 +65,39 @@ function SealCheck({ className = "" }: { className?: string }) {
 
 export default function CausePageVetting({
   content,
+  tone = "alternate",
 }: {
   content: CausePageVettingContent;
+  tone?: "white" | "alternate";
 }) {
   const {
     eyebrow,
     title,
     body,
     lastReviewed,
+    layout,
+    introChecks,
     checks,
     documents,
     goodToKnow,
+    certificatesHref,
+    certificatesLabel = "View all certificates",
   } = content;
+  const certificatesUrl = certificatesHref
+    ? sanitizeUrl(certificatesHref)
+    : null;
+  const iconLayout = layout === "icons";
 
   return (
     <PageSection
       id="vetting"
-      tone="alternate"
+      tone={tone}
       className="scroll-mt-28"
       innerClassName={CAUSE_SECTION.pad}
     >
       <div className="tgc-card overflow-hidden sm:rounded-[1.25rem]">
-        <div className="p-4 sm:p-5 md:p-6 lg:p-7">
-          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2 lg:gap-8">
+        <div className={iconLayout ? "px-5 py-6 sm:px-8 sm:py-8 lg:px-10 lg:py-9" : "p-4 sm:p-5 md:p-6 lg:p-7"}>
+          <div className={iconLayout ? "" : "grid grid-cols-1 gap-5 lg:grid-cols-2 lg:gap-8"}>
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <SealCheck />
@@ -66,16 +109,34 @@ export default function CausePageVetting({
               </div>
 
               <h2
-                className={`${SEGOE_UI_CLASS} mt-2 text-[1.125rem] font-bold leading-6 tracking-normal text-heading sm:mt-2.5 sm:text-[1.25rem] sm:leading-7 lg:text-[1.375rem] lg:leading-7`}
+                className={`${SEGOE_UI_CLASS} mt-2 font-bold tracking-normal text-heading sm:mt-2.5 ${
+                  iconLayout
+                    ? "max-w-[40rem] text-balance text-[1.375rem] leading-7 tracking-[-0.015em] sm:text-[1.625rem] sm:leading-8 lg:max-w-none lg:text-[1.75rem] lg:leading-9"
+                    : "text-[1.125rem] leading-6 sm:text-[1.25rem] sm:leading-7 lg:text-[1.375rem] lg:leading-7"
+                }`}
               >
                 {title}
               </h2>
 
-              <p
-                className={`${SEGOE_UI_CLASS} mt-2 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.875rem] sm:leading-5`}
-              >
-                {body}
-              </p>
+              {body ? (
+                <p
+                  className={`${SEGOE_UI_CLASS} mt-2 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.875rem] sm:leading-5`}
+                >
+                  {body}
+                </p>
+              ) : null}
+
+              {!iconLayout && introChecks && introChecks.length > 0 ? (
+                <ul className="mt-3 flex flex-col gap-2.5 sm:mt-3.5 sm:gap-3">
+                  {introChecks.map((check) => (
+                    <VettingCheck
+                      key={check.title}
+                      title={check.title}
+                      body={check.body}
+                    />
+                  ))}
+                </ul>
+              ) : null}
 
               {lastReviewed ? (
                 <p
@@ -89,98 +150,142 @@ export default function CausePageVetting({
               ) : null}
             </div>
 
-            <ul className="flex min-w-0 flex-col gap-2.5 sm:gap-3">
-              {checks.map((check) => (
-                <li key={check.title} className="flex items-start gap-2">
-                  <Check
-                    className="mt-0.5 h-3.5 w-3.5 shrink-0 text-circle"
-                    strokeWidth={2.5}
-                    aria-hidden
+            {iconLayout ? (
+              <ul className="mt-6 border-t border-line sm:mt-8 lg:grid lg:grid-cols-5 lg:border-t-0">
+                {checks.map((check) => (
+                  <li
+                    key={check.title}
+                    className="flex items-start gap-3.5 border-b border-line py-4 last:border-b-0 lg:flex-col lg:gap-0 lg:border-b-0 lg:border-l lg:px-5 lg:py-0 lg:first:border-l-0 lg:first:pl-0 lg:last:pr-0"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-tint text-circle lg:mb-3">
+                      <VettingGlyph icon={check.icon} />
+                    </span>
+                    <div className="min-w-0">
+                      <p
+                        className={`${SEGOE_UI_CLASS} text-balance text-[0.9375rem] font-bold leading-5 tracking-[-0.01em] text-heading`}
+                      >
+                        {check.title}
+                      </p>
+                      <p
+                        className={`${SEGOE_UI_CLASS} mt-1 text-balance text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead`}
+                      >
+                        {check.body}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <ul
+                className={`flex min-w-0 flex-col gap-2.5 sm:gap-3 ${introChecks?.length ? "lg:self-end" : ""}`}
+              >
+                {checks.map((check) => (
+                  <VettingCheck
+                    key={check.title}
+                    title={check.title}
+                    body={check.body}
                   />
-                  <div className="min-w-0">
-                    <p
-                      className={`${SEGOE_UI_CLASS} text-[0.8125rem] font-bold leading-4 tracking-normal text-heading sm:text-[0.875rem] sm:leading-5`}
-                    >
-                      {check.title}
-                    </p>
-                    <p
-                      className={`${SEGOE_UI_CLASS} mt-0.5 text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
-                    >
-                      {check.body}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ul>
+                ))}
+              </ul>
+            )}
           </div>
 
-          <ul className="mt-5 border-t border-line sm:mt-6">
-            {documents.map((doc) => {
-              const href = sanitizeUrl(doc.href);
-
-              return (
-                <li
-                  key={doc.badge}
-                  className="flex flex-col gap-2 border-b border-line py-2.5 last:border-b-0 sm:flex-row sm:items-center sm:gap-3 sm:py-3"
-                >
-                  <span
-                    className={`${SEGOE_UI_CLASS} flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-circle px-1 text-center text-[0.5625rem] font-bold leading-tight tracking-tight text-circle sm:h-10 sm:w-10 sm:text-[0.625rem]`}
+          <div className={`${iconLayout ? "mt-8 sm:mt-10" : "mt-5 sm:mt-6"} overflow-x-auto rounded-[0.75rem] border border-line bg-soft-grey p-3 sm:rounded-[1rem] sm:p-4`}>
+            <table className="w-full min-w-[28rem] border-collapse text-left">
+              <thead>
+                <tr className="border-b border-line">
+                  <th
+                    className={`${SEGOE_UI_CLASS} pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
                   >
-                    {doc.badge}
-                  </span>
+                    Registration
+                  </th>
+                  <th
+                    className={`${SEGOE_UI_CLASS} pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
+                  >
+                    Number
+                  </th>
+                  <th
+                    className={`${SEGOE_UI_CLASS} pb-2 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:text-[0.8125rem]`}
+                  >
+                    Check it
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {documents.map((doc) => {
+                  const href = sanitizeUrl(doc.href);
+                  const label = doc.checkLabel || doc.note || "View document";
+                  const hasLink = Boolean(href && href !== "#");
 
-                  <div className="min-w-0 flex-1">
-                    <p
-                      className={`${SEGOE_UI_CLASS} text-[0.8125rem] font-bold leading-4 tracking-normal text-heading sm:text-[0.875rem] sm:leading-5`}
-                    >
-                      {doc.title}
-                    </p>
-                    <p
-                      className={`${SEGOE_UI_CLASS} mt-0.5 text-[0.75rem] font-normal leading-4 tracking-normal text-subhead`}
-                    >
-                      {doc.number && !doc.number.includes("[") ? (
-                        <>No. {doc.number} · </>
-                      ) : null}
-                      <span className="font-semibold text-circle">
-                        Checked
-                      </span>{" "}
-                      · {doc.note}
-                    </p>
-                  </div>
-
-                  {href && href !== "#" ? (
-                    <a
-                      href={href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`${SEGOE_UI_CLASS} shrink-0 text-[0.8125rem] font-semibold leading-4 tracking-normal text-circle transition-opacity hover:opacity-80`}
-                    >
-                      View document
-                    </a>
-                  ) : (
-                    <span
-                      className={`${SEGOE_UI_CLASS} shrink-0 text-[0.8125rem] font-semibold leading-4 tracking-normal text-subhead`}
-                    >
-                      On file
-                    </span>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+                  return (
+                    <tr key={doc.badge} className="border-b border-line last:border-b-0">
+                      <td
+                        className={`${SEGOE_UI_CLASS} py-2.5 pr-3 align-top text-[0.8125rem] font-semibold leading-5 tracking-normal text-heading sm:py-3 sm:pr-4 sm:text-[0.875rem]`}
+                      >
+                        {doc.title}
+                      </td>
+                      <td
+                        className={`${SEGOE_UI_CLASS} py-2.5 pr-3 align-top text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:py-3 sm:pr-4 sm:text-[0.875rem]`}
+                      >
+                        {doc.number && !doc.number.includes("[")
+                          ? doc.number
+                          : "—"}
+                      </td>
+                      <td className="py-2.5 align-top sm:py-3">
+                        {hasLink ? (
+                          <a
+                            href={href!}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`${SEGOE_UI_CLASS} inline-flex items-center gap-1 text-[0.8125rem] font-semibold leading-5 tracking-normal text-circle transition-opacity hover:opacity-80 sm:text-[0.875rem]`}
+                          >
+                            {label}
+                            {iconLayout ? (
+                              <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden />
+                            ) : null}
+                          </a>
+                        ) : (
+                          <span
+                            className={`${SEGOE_UI_CLASS} text-[0.8125rem] font-semibold leading-5 tracking-normal text-subhead sm:text-[0.875rem]`}
+                          >
+                            On file
+                          </span>
+                        )}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div className="bg-[rgba(2,147,140,0.08)] px-4 py-3 sm:px-5 sm:py-3.5 md:px-6 lg:px-7">
           <p
             className={`${SEGOE_UI_CLASS} text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:text-[0.8125rem] sm:leading-5`}
           >
-            <span className="font-bold text-heading">
-              Good to know:
-            </span>{" "}
+            <span className="font-bold text-heading">Good to know:</span>{" "}
             {goodToKnow}
           </p>
         </div>
       </div>
+
+      {certificatesUrl ? (
+        <div className="mt-4 flex justify-center sm:mt-5">
+          <a
+            href={certificatesUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="tgc-btn-outline min-h-11 px-5 py-2.5 sm:px-6"
+          >
+            <span
+              className={`${SEGOE_UI_CLASS} text-[0.875rem] font-semibold leading-none tracking-normal sm:text-[0.9375rem]`}
+            >
+              {certificatesLabel} →
+            </span>
+          </a>
+        </div>
+      ) : null}
     </PageSection>
   );
 }

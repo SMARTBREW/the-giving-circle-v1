@@ -5,13 +5,15 @@ import { CAUSE_SECTION, SEGOE_UI_CLASS } from "@/constants";
 
 export default function CausePageHow({
   content,
+  tone = "white",
 }: {
   content: CausePageHowContent;
+  tone?: "white" | "alternate";
 }) {
   const { eyebrow, title, body, cards } = content;
 
   return (
-    <PageSection tone="white" innerClassName={CAUSE_SECTION.pad}>
+    <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
       <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>
       <h2 className={CAUSE_SECTION.title}>{title}</h2>
       <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body}`}>{body}</p>

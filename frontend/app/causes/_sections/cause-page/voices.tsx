@@ -95,8 +95,10 @@ function PlayIcon({ className = "" }: { className?: string }) {
 
 export default function CausePageVoices({
   content,
+  tone = "alternate",
 }: {
   content: CausePageVoicesContent;
+  tone?: "white" | "alternate";
 }) {
   const { eyebrow, title, body, footer, items } = content;
   const videoCtaLabel = content.videoCtaLabel ?? "Watch her story";
@@ -111,7 +113,7 @@ export default function CausePageVoices({
   };
 
   return (
-    <PageSection tone="alternate" innerClassName={CAUSE_SECTION.pad}>
+    <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
       <div className="flex w-full flex-col gap-4 sm:gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
         <div className="min-w-0 flex-1">
           <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>

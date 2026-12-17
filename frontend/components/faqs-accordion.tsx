@@ -20,6 +20,7 @@ export default function FaqsAccordion({
   questionAs = "h4",
   fullWidth = false,
   compact = false,
+  stayOpen = false,
 }: {
   items?: readonly (FaqEntry | { question: string; answer: string; id?: string })[];
   questionAs?: "h3" | "h4";
@@ -27,6 +28,8 @@ export default function FaqsAccordion({
   fullWidth?: boolean;
   /** Tighter padding and type for sections that need to fit one viewport. */
   compact?: boolean;
+  /** Every card stays open. */
+  stayOpen?: boolean;
 }) {
   return (
     <ul
@@ -41,7 +44,8 @@ export default function FaqsAccordion({
           question={item.question}
           answer={item.answer}
           links={"links" in item ? item.links : undefined}
-          defaultOpen={index === 0}
+          defaultOpen={stayOpen || index === 0}
+          stayOpen={stayOpen}
           questionAs={questionAs}
           fullWidth={fullWidth}
           compact={compact}

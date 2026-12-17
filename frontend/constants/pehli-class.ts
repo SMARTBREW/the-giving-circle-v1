@@ -2,29 +2,20 @@
 
 export const PEHLI_CLASS_HERO = {
   category: "Education · Out-of-School Children",
-  title: "Sponsor a Child Education with PehliClass",
+  title: "Support a Child\nEducation in India\nWith PehliClass",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme (JWP)",
   tagline: "A first day of school is every child's right.",
   pitch:
-    "At JWP's Mera Sahara centre in Noida, children who never started school, or fell out of it, catch up for up to a year, get their papers in order, and walk into a real classroom.",
-  vetting: {
-    title: "Verified NGO.",
-    body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
-    ctaLabel: "See what we checked",
-    href: "#vetting",
-  },
-  chips: [
-    "Tax Benefits · 80G",
-    "Serving Since 1977",
-    "Noida, Uttar Pradesh",
-  ] as const,
+    "PehliClass, an initiative by Joint Women's Programme, helps out-of-school children in Noida get admission into regular schools. A monthly donation of ₹1,600 covers bridge classes at the Mera Sahara centre, school documents and admission support. In 2025-26, the initiative enrolled 147 children in school. Your donation also comes with 80G tax benefits.",
+  vetting: null,
+  chips: [] as const,
   primaryCta: {
-    label: "Donate to PehliClass",
+    label: "Put a child back in school.",
     href: "#support",
   },
   secondaryCta: {
-    label: "Be a Cause Champion",
+    label: "Become a Cause Champion",
     href: "/become-a-cause-champion/",
   },
   instagram: {
@@ -41,41 +32,93 @@ export const PEHLI_CLASS_HERO = {
     caption: "Photo: Mera Sahara Centre, Noida",
   },
   stickyDonate: {
-    label: "Donate to PehliClass",
+    label: "Put a child back in school.",
     href: "#support",
+  },
+  trustStrip: [
+    {
+      icon: "tax",
+      title: "80G approved",
+      href: "/docs/jwp/jwp-80g.pdf",
+    },
+    {
+      icon: "file",
+      title: "12AB",
+      href: "/docs/jwp/jwp-12ab.pdf",
+    },
+    {
+      icon: "csr",
+      title: "CSR-1",
+      href: "/docs/jwp/jwp-csr1.pdf",
+    },
+    {
+      icon: "fcra",
+      title: "FCRA",
+      href: "/docs/jwp/jwp-fcra.pdf",
+    },
+    {
+      icon: "darpan",
+      title: "NGO Darpan",
+      href: "/docs/jwp/jwp-ngo-darpan.pdf",
+    },
+    { icon: "secure", title: "Secure payment" },
+  ] as const,
+} as const;
+
+export const PEHLI_CLASS_ADDON = {
+  title: "Why Many Children in Noida Are Still Out of School",
+  body: "Every child deserves the chance to go to school, learn and grow in a safe environment. As a child education NGO in Noida, we work to make this possible for children who have limited access to education. Going to school also helps protect children from risks such as child labour, early marriage and abuse. However, for many children from low-income families in Noida, getting into a school is not always easy. Missing documents, financial problems and admission requirements can keep them away from the classroom.",
+  left: {
+    src: null as string | null,
+    alt: "Children kept out of school by missing documents and admission barriers",
+    caption: "The problem",
+  },
+  right: {
+    src: null as string | null,
+    alt: "Children supported into school through PehliClass bridge classes and admission help",
+    caption: "The solution",
   },
 } as const;
 
 export const PEHLI_CLASS_ABOUT = {
-  eyebrow: "About This Cause",
-  title: "When the School Gate Stays Shut",
-  body: "Every child in India has a right to go to school. For children from Noida's poorest homes, that right often stops at the gate. Their families want it for them, but the system asks for things they don't have.",
+  eyebrow: "",
+  title: "Why Should You Sponsor A Child?",
+  body: "Your contribution empowers underprivileged children to overcome these barriers. Through PehliClass by Joint Women's Programme (JWP), you can support school readiness, admission assistance and access to formal education.",
   cards: [
     {
-      label: "Papers",
-      title: "One Missing Document",
-      body: "No birth certificate, Aadhaar, transfer certificate or PEN, and the admission stops right there.",
+      imageSrc: "/images/causes/pehli-class/pehli-how-papers.jpg",
+      imageAlt: "A school admission letter handed over at the Mera Sahara centre",
+      imageCaption: "No Documents, No Admission",
+      title: "No Documents, No Admission.",
+      body: "Many children want to go to school, but getting admission is not always easy. Missing birth certificates, transfer records, or other required documents can make school admission difficult. Families need guidance and practical support to navigate the admission process.",
     },
     {
-      label: "Learning",
-      title: "Behind Before They Begin",
-      body: "First-generation learners, with no one at home who can help them catch up.",
+      imageSrc: "/images/causes/pehli-class/pehli-how-bridge.jpg",
+      imageAlt: "A teacher with children working in their notebooks on the floor of the Mera Sahara centre",
+      imageCaption: "Left Behind in the Classroom",
+      title: "Left Behind in the Classroom",
+      body: "For children whose parents have never been to school, homework can be hard to manage at home. There may be nobody at home to explain a difficult sum, help with homework or practise reading. Without additional learning support, keeping up with classroom lessons can become difficult.",
     },
     {
-      label: "Time",
-      title: "Told It's Too Late",
-      body: "A twelve-year-old who has never been to school is told the lost years cannot be made up.",
+      imageSrc: "/images/causes/pehli-class/pehli-impact-uniform.jpg",
+      imageAlt: "A child in a green school uniform, from behind",
+      imageCaption: "You're Too Old to Start",
+      title: "You're Too Old to Start",
+      body: "A child who is 12 years old and has never been to school may find it difficult to get admission at the right grade. But that doesn't mean it's too late to start learning. Bridge classes give children time to build basic skills and prepare for regular school at a pace they can manage.",
     },
     {
-      label: "Girls",
-      title: "Kept Home First",
-      body: "Adolescent girls are pulled out so that housework, or a younger brother's schooling, can come first.",
+      imageSrc: "/images/causes/pehli-class/pehli-how-families.jpg",
+      imageAlt: "Parents and children gathered at the Mera Sahara centre",
+      imageCaption: "Girls Are Often the First to Drop Out",
+      title: "Girls Are Often the First to Drop Out",
+      body: "When household expenses rise, or a low family income pays for a younger brother's school fees, girls often must leave school. Access to education gives them a chance to continue learning instead of having their schooling cut short.",
     },
   ] as const,
 } as const;
 
 export const PEHLI_CLASS_THEORY = {
-  eyebrow: "Our Theory of Change",
+  eyebrow: "",
+  layout: "beats",
   titleLine1: "Close the Gap.",
   titleLine2: "Open the Gate.",
   body: "A child who is behind, and has no papers, stays outside. Fix both within a year, and the gate opens.",
@@ -110,6 +153,7 @@ export const PEHLI_CLASS_THEORY = {
 } as const;
 
 export const PEHLI_CLASS_HOW = {
+  muted: true,
   eyebrow: "How This Cause Works",
   title: "Bridge. Prepare. Admit.",
   body: "Three things the Mera Sahara centre does for every child, in one year at most.",
@@ -181,7 +225,8 @@ export const PEHLI_CLASS_VOICES = {
 } as const;
 
 export const PEHLI_CLASS_SUPPORT = {
-  eyebrow: "What Your Support Funds",
+  title: "Sponsor a Child's Education with PehliClass",
+  eyebrow: "",
   impactSuffix:
     "keeps one child in bridge classes for three months, on the way to their first real classroom.",
   /** Audit: ₹1,600 / month, ₹19,000 / year; chips at 3 / 6 / 12 months. */
@@ -213,79 +258,112 @@ export const PEHLI_CLASS_SUPPORT = {
     "Every contribution goes directly to Joint Women's Programme, through its own payment gateway and into its own bank account. JWP sends your 80G receipt.",
 } as const;
 
+export const PEHLI_CLASS_PARTNER_ABOUT = {
+  title: "About Joint Women's Programme",
+  eyebrow: "",
+  paragraphs: [
+    "Founded in 1977 by Dr. Jyotsna Chatterji, former Professor at Calcutta University and Founder and Director of Joint Women's Programme (JWP). JWP works so every woman and child can thrive, regardless of class, caste, customs, religion, and gender.",
+    "PehliClass is JWP's campaign to bring out-of-school children in Noida into a real classroom. At the Mera Sahara centre, children who never started school, or fell out of it, catch up, get their papers in order, and walk into school.",
+  ] as const,
+  imageSrc: "/images/volunteer/jyotsna-chatterji-jwp.jpg" as string | null,
+  imageAlt: "Dr. Jyotsna Chatterji, Founder and Director of Joint Women's Programme",
+  imageCaption: "Dr. Jyotsna Chatterji · Founder & Director, JWP",
+} as const;
+
 export const PEHLI_CLASS_VETTING = {
-  eyebrow: "Verified NGO",
-  title: "Vetted by The Giving Circle",
-  body: "We only list NGOs our own team has checked, and not every organisation that applies makes it. Here is what we checked for Joint Women's Programme before this campaign went live.",
+  eyebrow: "Verified Partner",
+  title: "How Does The Giving Circle Verify Whether a JWP Is Genuine?",
+  body: "",
   lastReviewed: "",
+  layout: "icons",
   checks: [
     {
-      title: "Registration and tax documents checked, genuine and current",
-      body: "Listed below with numbers you can check yourself",
+      icon: "file" as const,
+      title: "Registration and tax documents checked",
+      body: "Listed below. We keep copies on file.",
     },
     {
-      title: "Office visited by our team",
-      body: "D-45, Press Enclave, Saket, New Delhi",
-    },
-    {
+      icon: "users" as const,
       title: "Leadership interviewed",
-      body: "The people who run the programme, in person",
+      body: "The people who run the programme, in person.",
     },
     {
+      icon: "pin" as const,
+      title: "Office visited by our team",
+      body: "D-45, Press Enclave, Saket, New Delhi.",
+    },
+    {
+      icon: "sprout" as const,
       title: "Field work seen",
-      body: "We see the work on the ground wherever we can",
+      body: "We see the work on the ground wherever we can.",
     },
     {
+      icon: "megaphone" as const,
       title: "Written commitment to share updates",
-      body: "Admissions and classroom photos, posted on this page",
+      body: "Admissions and classroom photos, posted on this page.",
     },
   ] as const,
   documents: [
     {
       badge: "80G",
-      title: "80G approval",
+      title: "80G",
       number: "AAAAJ3629F25DL02",
-      note: "valid AY 2027-28 to 2031-32 · 50% tax deduction",
+      note: "Income Tax",
+      checkLabel: "Income Tax",
       href: "/docs/jwp/jwp-80g.pdf",
     },
     {
       badge: "12AB",
-      title: "12AB registration",
+      title: "12AB",
       number: "AAAAJ3629F25DL01",
-      note: "valid AY 2027-28 to 2036-37",
+      note: "Income Tax",
+      checkLabel: "Income Tax",
       href: "/docs/jwp/jwp-12ab.pdf",
-    },
-    {
-      badge: "CSR-1",
-      title: "CSR-1 registration",
-      number: "CSR00001519",
-      note: "can receive company CSR funds",
-      href: "/docs/jwp/jwp-csr1.pdf",
-    },
-    {
-      badge: "FCRA",
-      title: "FCRA registration",
-      number: "231661236",
-      note: "renewed 18 Dec 2021, cleared for foreign contributions",
-      href: "/docs/jwp/jwp-fcra.pdf",
     },
     {
       badge: "NGO Darpan",
       title: "NGO Darpan",
       number: "DL/2017/0167769",
-      note: "NITI Aayog's national NGO registry",
+      note: "NGO Darpan",
+      checkLabel: "NGO Darpan",
       href: "/docs/jwp/jwp-ngo-darpan.pdf",
     },
     {
-      badge: "Reg.",
+      badge: "CSR-1",
+      title: "CSR-1",
+      number: "CSR00001519",
+      note: "MCA (CSR-1 only)",
+      checkLabel: "MCA (CSR-1 only)",
+      href: "/docs/jwp/jwp-csr1.pdf",
+    },
+    {
+      badge: "FCRA",
+      title: "FCRA",
+      number: "231661236",
+      note: "FCRA",
+      checkLabel: "FCRA",
+      href: "/docs/jwp/jwp-fcra.pdf",
+    },
+    {
+      badge: "Society",
       title: "Society registration",
       number: "S-49003 of 2004",
-      note: "Registrar of Societies, Delhi",
+      note: "JWP certificates",
+      checkLabel: "JWP certificates",
       href: "/docs/jwp/jwp-registration.pdf",
     },
   ] as const,
   goodToKnow:
-    "vetting is not a financial audit, and we don't examine the NGO's accounts. It confirms the organisation is real, legally compliant, and run by people we have met.",
+    "This is not a financial audit. It is our confirmation that Joint Women's Programme is a real, registered organisation, that we have met the people behind it, and that the documents they share with donors check out.",
+  certificatesHref: "https://jwpindia.org/certificates/",
+  certificatesLabel: "View all JWP certificates",
+} as const;
+
+export const PEHLI_CLASS_MOMENTS = {
+  eyebrow: "",
+  title: "Turn Special Moments Into Lasting Change",
+  subtitle:
+    "Celebrate a milestone, honour a memory, or mark a special day by making a difference that lasts.",
 } as const;
 
 export const PEHLI_CLASS_IMPACT = {
@@ -299,7 +377,18 @@ export const PEHLI_CLASS_IMPACT = {
     role: "Founder and Director, Joint Women's Programme · Former Professor, Calcutta University",
     photoSrc: "/images/volunteer/jyotsna-chatterji-jwp.jpg" as string | null,
     photoAlt: "Jyotsna Chatterji, Founder Director of Joint Women's Programme",
-    social: [] as const,
+    social: [
+      {
+        label: "X",
+        handle: "@JWP_India",
+        href: "https://x.com/jwp_india",
+      },
+      {
+        label: "Instagram",
+        handle: "@jwpindia",
+        href: "https://www.instagram.com/jwpindia/",
+      },
+    ] as const,
   },
   eyebrow: "Impact So Far",
   title: "Real Classrooms. Real First Days.",
@@ -315,8 +404,10 @@ export const PEHLI_CLASS_IMPACT = {
     { value: "58", label: "supporters here", confirm: false },
   ] as const,
   gallery: {
+    layout: "equal" as const,
     featured: {
       label: "Circle time · Mera Sahara Centre",
+      body: "Teacher and children in a circle on the floor at Mera Sahara Centre.",
       src: "/images/causes/pehli-class/pehli-impact-circle-time.png" as string | null,
       alt: "Teacher and children in a circle on the floor at Mera Sahara Centre",
       featured: true,
@@ -324,21 +415,25 @@ export const PEHLI_CLASS_IMPACT = {
     items: [
       {
         label: "“Be literate, stay strong”",
+        body: "A child in a green school uniform, from behind.",
         src: "/images/causes/pehli-class/pehli-impact-uniform.jpg" as string | null,
         alt: "A child in a green school uniform, from behind",
       },
       {
         label: "Admission day",
+        body: "Parents holding an admission letter at the Mera Sahara Project.",
         src: "/images/causes/pehli-class/pehli-impact-admission.png" as string | null,
         alt: "Parents holding an admission letter at the Mera Sahara Project",
       },
       {
         label: "Speaking up",
+        body: "Children holding handwritten signs during a values session.",
         src: "/images/causes/pehli-class/pehli-impact-speaking-up.png" as string | null,
         alt: "Children holding handwritten signs during a values session",
       },
       {
         label: "Pre-primary class",
+        body: "Teacher and young children seated on a mat in pre-primary class.",
         src: "/images/causes/pehli-class/pehli-impact-pre-primary.png" as string | null,
         alt: "Teacher and young children seated on a mat in pre-primary class",
       },
@@ -357,6 +452,17 @@ export const PEHLI_CLASS_FAQS = {
   eyebrow: "Questions About This Cause",
   title: "Frequently Asked Questions",
   body: "Clarity on where your gift goes, how the programme works, and how your circle can champion it.",
+  note: {
+    title: "Sponsor a child's education",
+    body: "Still unsure? Call or WhatsApp +91 98103 53603, or email hello@thegivingcircle.in",
+    links: [
+      { label: "+91 98103 53603", href: "tel:+919810353603" },
+      {
+        label: "hello@thegivingcircle.in",
+        href: "mailto:hello@thegivingcircle.in",
+      },
+    ],
+  },
   items: [
     {
       question: "How can I sponsor a child's education in India?",
@@ -417,6 +523,32 @@ export const PEHLI_CLASS_LEARN = {
   title: "Short Videos From The Field",
   body: "Free to watch, and to share with your circle.",
   videos: [] as const,
+} as const;
+
+export const PEHLI_CLASS_EXPLORE = {
+  eyebrow: "More Live Causes",
+  title: "Become a Champion for a Meaningful Cause and Make a Lasting Difference",
+  body: "Other verified campaigns your circle can champion next.",
+  causes: [
+    {
+      id: "wings-of-hope",
+      title: "Wings of Hope",
+      meta: "Girl menstrual hygiene & health education · By JWP",
+      photoLabel: "Wings of Hope photo",
+    },
+    {
+      id: "pawsitive-protectors",
+      title: "Pawsitive Protectors",
+      meta: "Animal Welfare · By Animal Care",
+      photoLabel: "Pawsitive Protectors photo",
+    },
+    {
+      id: "community-forest-governance",
+      title: "Guardians of the Green",
+      meta: "Forest Rights · By ICFG",
+      photoLabel: "Guardians of the Green photo",
+    },
+  ] as const,
 } as const;
 
 export const PEHLI_CLASS_CTA = {

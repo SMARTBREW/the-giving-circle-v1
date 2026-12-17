@@ -14,7 +14,7 @@ const SRCSET_WIDTHS = [96, 128, 160, 256, 384, 480, 640, 664, 750, 960, 1200, 14
 
 /**
  * Drop-in next/image wrapper: `/images/...` paths resolve to Cloudinary
- * with f_auto, q_auto, and a width transform. Non-mapped paths stay local.
+ * with f_webp, q_auto, and a width transform. Non-mapped paths stay local.
  * When `sizes` is set, a srcset lets phones skip the desktop file.
  */
 export default function CldImage({

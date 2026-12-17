@@ -40,6 +40,373 @@ export const BLOG_CTA = {
 
 export const BLOG_ARTICLES = [
   {
+    id: "80g-donation-tax-benefits-limits-how-to-claim-and-save",
+    category: "Giving Guide",
+    author: "The Giving Circle Team",
+    updated: "14 Mar 2026",
+    title: "80G Donation: Limits, How to Claim and What You Actually Save",
+    metaTitle: "80G Donation Limit 2026: What You Can Claim & Really Save",
+    metaDescription:
+      "Understand the 80G donation limit, 50% or 100% tax deductions, how to claim them, and how much you can save. Become a Cause Champion and make a difference.",
+    keywords:
+      "80G donation limit, tax deduction under 80g, 80g deduction under income tax, donation under 80g, section 80g of income tax act",
+    summary:
+      "How 80G works for the 2026-27 tax year: 50% vs 100% deductions, the 10% ceiling, the new-regime catch, and the mistakes that sink most claims.",
+    image: "/images/blog/80g-donation-limits-claim-save.png",
+    imageAlt:
+      "Soft watercolor desk by a window with notebook, plant, and schoolgirls reading outside, for an 80G giving guide",
+    sections: [
+      {
+        id: "section-1",
+        heading: "First, the name has changed (sort of)",
+        paragraphs: [
+          "Every year, as we approach the end of the financial year, between January and February, our CA and/or HR asks for our investment proofs, and the hunt for tax savings begins. Donations under 80G usually come up late in that conversation, often in a last minute call with your CA in the last week of March.",
+          "That is a pity, because 80G is the one deduction where the money does something besides sit in a fund. It is also the one people most often get wrong. Some donate expecting a full deduction and get half. Others donate the right way and then find they cannot claim anything at all, because of the tax regime they are in.",
+          "This article covers how 80G works for the 2026-27 tax year, what changed when the new Income-tax Act came in, and the handful of mistakes that sink most claims.",
+          "Please note that this is general information, not tax advice. Your situation is your own, so check with your CA before you file.",
+          "The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026. The donation deduction that everyone knows as 80G now lives in section 133 of the new Act.",
+          'Nobody calls it section 133. Your CA will say 80G, the NGO\'s receipt may say 80G, and so will this article. Just know that if you see "section 133" on a newer document, it is the same.',
+          "Who can use it? Individuals and HUFs who donate to an NGO with a valid 80G approval. Businesses can claim as well, but the rules for companies are different, so a company should run it past its CA.",
+        ],
+      },
+      {
+        id: "section-2",
+        heading: "How much do you actually get to deduct?",
+        paragraphs: [
+          "Here is the part that surprises people. For most NGOs, the Joint Women's Programme that runs the Wings of Hope campaign included, you deduct 50% of what you give, not the full amount. A small set of government funds get a 100% deduction. Almost every charity you know falls in the 50% group.",
+          "There is also a ceiling. The donations that count towards 80G are capped at 10% of your adjusted gross total income, which is broadly your income after your other deductions. Give more than that and the extra still helps the cause, but it will not reduce your tax.",
+        ],
+      },
+      {
+        id: "section-3",
+        heading: "What that looks like with real numbers",
+        paragraphs: [
+          "Take someone with a taxable income of ₹20 lakh, filing under the old regime, who gives ₹50,000 to Wings of Hope.",
+          "Their 10% ceiling is around ₹2 lakh, so the whole ₹50,000 qualifies. Half of it, ₹25,000, comes off their taxable income. At the 30% slab plus 4% cess, that is a tax saving of about ₹7,800.",
+          "So the gift really costs them about ₹42,200. The girls it supports still receive all ₹50,000.",
+        ],
+      },
+      {
+        id: "section-4",
+        heading: "The catch most articles bury: the new tax regime",
+        paragraphs: [
+          "If you file under the new tax regime, you cannot claim 80G at all. Section 202 of the new Act, which sets out the new regime, switches off the donation deduction along with most others.",
+          "The new regime is now the default. Plenty of salaried people are on it without ever having chosen it. So before you donate for tax reasons, check which regime you filed under last year and which one you plan to use this year. If the new regime works out better for you overall, that is fine. Give because you want to, and treat the tax side as not applicable.",
+        ],
+      },
+      {
+        id: "section-5",
+        heading: "Five other ways an 80G claim goes wrong",
+        paragraphs: [
+          "The same few mistakes come up again and again.",
+        ],
+        list: [
+          "Paying more than ₹2,000 in cash. A cash donation above ₹2,000 gets no deduction. Use UPI, a card, net banking or a cheque.",
+          "Leaving out your PAN. The NGO reports every donation to the Income Tax Department in a donation statement (Form 113, earlier called Form 10BD), against the donor's PAN. The department then matches your claim with that statement. If your PAN is not on it, there is nothing to match.",
+          "Not keeping the certificate. Once the NGO files its statement, it issues you a donation certificate: Form 114, earlier Form 10BE. It usually comes around May-June after the tax year ends. File it with your other tax papers.",
+          "Giving to an NGO whose approval has lapsed. 80G approvals are now generally valid for five tax years and then have to be renewed. It is fair to ask an NGO for its current approval before you give.",
+          "Donating things instead of money. Buying pads, books or blankets and handing them over is generous, but it does not qualify. 80G only covers donations of money.",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "One more practical note. Some employers will take your 80G donation into account when they calculate your TDS. Many will not, and then you simply claim it when you file your return.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-6",
+        heading: "When to give",
+        paragraphs: [
+          "For the 2026-27 tax year, the donation has to be made on or before 31 March 2027. Do not leave it until last week. Payments take a day or two to settle, PAN details get mistyped, and receipts need correcting. January or February gives you room to fix things.",
+        ],
+      },
+      {
+        id: "section-7",
+        heading: "Choosing where the money goes",
+        paragraphs: [
+          "The tax saving is the least interesting part of the decision. Where the money goes matters far more. A few questions worth asking any NGO:",
+        ],
+        list: [
+          'Is it properly registered? Look for 80G, 12A and NGO Darpan, plus CSR-1 if a company is giving.',
+          'Is the problem specific? "Helping the underprivileged" is hard to hold anyone to. "Keeping girls in school" is easy to check.',
+          "Does the help last? A one-time handout stops when the money does. Programmes that build skills or income keep going.",
+          "Will you hear back? A good NGO tells you what happened.",
+        ],
+      },
+      {
+        id: "section-8",
+        heading: "Why we point people to Wings of Hope",
+        paragraphs: [
+          "Dasra's Spot On! report found that close to one in four girls in India drops out of school when she reaches puberty. Often the reason is painfully simple. She has no safe way to manage her period at school, and nobody has explained to her what is happening to her body. Wings of Hope, an initiative of Joint Women's Programme (JWP), works on exactly that, across India. Girls get free biodegradable, reusable pads, so a period no longer means a week away from class. Schools and communities get sessions on menstrual and mental health, so myths give way to facts. And the pads are stitched by local women trained by the programme, which gives them a steady, respectable livelihood.",
+          "The logic is straightforward. A girl who stays in school goes on to a career, earns her own money and gets a say at home. Donations to Wings of Hope are eligible for 80G, and JWP is registered with NGO Darpan and under 12A, 80G and CSR-1. You can check the certificates on their website and in our verification section.",
+          "Your donation goes straight to the NGO, through its own payment gateway and into its own bank account.",
+        ],
+      },
+      {
+        id: "section-9",
+        heading: "If you are giving anyway, take a few people with you",
+        paragraphs: [
+          "Here is an idea that works well in January. Instead of just donating on your own, become a Cause Champion for Wings of Hope. You start a fundraiser on The Giving Circle, pledge an amount you would like to raise, and share it with friends, family and colleagues who are hunting for tax savings at the same time you are.",
+          "Each of them gets their own 80G receipt, so you are handing people a useful option that makes a real difference to lives. There is no financial liability on you if you fall short of your pledge. And when your fundraiser is complete, you receive a certificate issued jointly with the NGO.",
+        ],
+      },
+      {
+        id: "section-10",
+        heading: "Quick answers",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "How much tax does an 80G donation save?",
+            answer:
+              "For most NGOs, you deduct half your donation, within a ceiling of 10% of your adjusted gross total income. Multiply the deduction by your tax rate. At the 30% slab, ₹10,000 donated saves about ₹1,560.",
+          },
+          {
+            question: "Can I claim 80G under the new tax regime?",
+            answer: "No. It is only available under the old regime.",
+          },
+          {
+            question: "Can I donate in cash?",
+            answer:
+              "Up to ₹2,000, yes. Above that, a cash donation gets no deduction.",
+          },
+          {
+            question: "What is Form 114? I was told to collect Form 10BE.",
+            answer:
+              "They are the same document. The Income-tax Rules, 2026 renumbered the forms: the certificate you receive (10BE) is now Form 114, and the NGO's donation statement (10BD) is now Form 113.",
+          },
+          {
+            question: "What is the last date for this year?",
+            answer: "31 March 2027, for the 2026-27 tax year.",
+          },
+          {
+            question: "Does 80G still exist under the new Income-tax Act?",
+            answer:
+              "Yes. It continues as section 133 of the Income-tax Act, 2025, in force from 1 April 2026.",
+          },
+        ],
+      },
+      {
+        id: "section-11",
+        heading: "Sources",
+        paragraphs: [
+          "Sources: Income-tax Act, 2025 (sections 3, 133, 202 and 354); Income-tax Rules, 2026 (Forms 113 and 114); ICAI, The Chartered Accountant Journal, on deductions under section 202; Dasra, Spot On! Improving Menstrual Management in India.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      {
+        title: "Start a fundraiser for Wings of Hope →",
+        href: "/causes/wings-of-hope",
+      },
+      {
+        title: "Become a Cause Champion →",
+        href: "/champion/apply",
+      },
+      {
+        title:
+          "How to Donate for Child Education in India (Step-by-Step + 80G) →",
+        href: "/blog/how-to-donate-for-child-education-in-india-80g",
+      },
+      {
+        title: "National Girl Child Day 2027 →",
+        href: "/blog/national-girl-child-day",
+      },
+      {
+        title: "Browse Campaigns →",
+        href: "/causes",
+      },
+    ],
+  },
+  {
+    id: "national-girl-child-day",
+    category: "Giving Guide",
+    author: "The Giving Circle Team",
+    updated: "14 Mar 2026",
+    title:
+      "National Girl Child Day 2027: History, Significance and How to Mark It",
+    metaTitle:
+      "Happy National Girl Child Day : History, Importance & Ways to Celebrate",
+    metaDescription:
+      "Know why National Girl Child Day is celebrated on 24 January. Explore history, importance & ways to support girls' education and menstrual hygiene. Start Raise funds",
+    keywords:
+      "National Girl Child Day, National Girl Child Day 2027, girl child day India, menstrual hygiene girls education, Wings of Hope",
+    summary:
+      "Where National Girl Child Day comes from, why it still matters, and ways to mark 24 January that last longer than a post — including menstrual health and Wings of Hope.",
+    image: "/images/blog/national-girl-child-day-2027.png",
+    imageAlt:
+      "Indian schoolgirls learning together in a soft watercolor classroom scene for National Girl Child Day",
+    sections: [
+      {
+        id: "section-1",
+        heading: "When is National Girl Child Day?",
+        paragraphs: [
+          "Every year on 24 January, schools put up posters, offices share a quote or two and social media fills with pictures of smiling girls in uniform. By the next morning, most of it is forgotten.",
+          "The day deserves better than that, because the problems it was created to fix have not gone away. This guide covers where National Girl Child Day comes from, why it still matters, and some ways to mark it that last longer than a post.",
+          "National Girl Child Day is observed in India every year on 24 January. In 2027 it falls on a Sunday, so many schools and offices will mark it on Friday 22 or Monday 25 January.",
+        ],
+      },
+      {
+        id: "section-2",
+        heading: "History of National Girl Child Day",
+        paragraphs: [
+          "The Ministry of Women and Child Development started National Girl Child Day in 2008. The aim was simple: to get the country talking about the inequality girls face from birth, and to push for their rights to health, education, nutrition and safety.",
+          "It also sits close to another milestone. Beti Bachao Beti Padhao, the government's campaign to save and educate the girl child, was launched in January 2015, and the two are often observed together.",
+        ],
+      },
+      {
+        id: "section-3",
+        heading: "The theme for 2027",
+        paragraphs: [
+          "The Ministry usually announces a theme close to the day. We will add the 2027 theme here once it is official. Whatever the wording, past themes have come back to the same ideas: education, health, safety and equal opportunity for girls.",
+        ],
+      },
+      {
+        id: "section-4",
+        heading: "Why National Girl Child Day still matters",
+        paragraphs: [
+          "India has made real progress for girls. More are being born, more are going to school and more stay in school longer than a generation ago. But the gaps are still wide.",
+          "Fewer girls are born than nature would allow. The National Family Health Survey (NFHS-5, 2019-21) recorded a sex ratio at birth of 929 girls for every 1,000 boys. That is better than the 919 of five years earlier, but still short of the natural ratio.",
+          "Puberty is where many girls fall behind. This is the part of the story that gets talked about least. When a girl starts her periods, her schooling often starts to slip. Dasra's Spot On! report found that around 23% of girls in India drop out of school when they reach puberty, and that girls who stay can miss up to five days of school a month, about a fifth of the school year.",
+          "The reasons are practical and painfully ordinary:",
+        ],
+        list: [
+          "no pads, or no money to buy them,",
+          "no clean, private toilet at school,",
+          "fear of staining a uniform in front of the class,",
+          "and, most of all, silence. Many girls get their first period with no idea what is happening, and are then told to keep it hidden.",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "A girl who misses five days a month falls behind. A girl who falls behind is easier to pull out of school. And a girl who leaves school at 13 or 14 is far more likely to be married early, with fewer choices for the rest of her life.",
+              "That is why menstrual health belongs on National Girl Child Day. Nobody can talk seriously about educating girls without talking about what happens to them every month.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-5",
+        heading: "How to celebrate National Girl Child Day meaningfully",
+        paragraphs: [],
+        subsections: [
+          {
+            subheading: "In schools",
+            paragraphs: [
+              'Run a poster or drawing competition with a real question behind it. Instead of a generic slogan, ask students: "What stops a girl from coming to school?" The answers are often more honest than adults expect.',
+              "Hold a period talk for girls and boys. When boys understand periods, teasing drops and girls feel safer in class.",
+              "Check the basics. Does every girls' toilet have water, a lock and a bin? Is there a spare pad in the staff room for a girl who needs one? Small fixes keep girls in class. Invite a woman from the community who finished her education against the odds to speak to students.",
+            ],
+          },
+          {
+            subheading: "In offices and housing societies",
+            paragraphs: [
+              "Skip the generic post and share one real story of a girl whose life changed because she stayed in school.",
+              "Collect for a cause, not just for a day. A fundraiser that keeps running past 24 January does far more than a one-time drive.",
+              "Talk about it at home. The most powerful thing a parent can tell a daughter is that periods are normal and nothing to hide.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-6",
+        heading: "National Girl Child Day quotes and messages",
+        paragraphs: [
+          "If you want something to share, here are a few lines you are free to use:",
+        ],
+        list: [
+          '"Keep her in school today, and she will choose her own tomorrow."',
+          '"A girl who knows her body knows her worth."',
+          '"Periods are not a reason to miss school. Silence is."',
+          '"Educate a girl, and she will lift a whole family with her."',
+          '"She does not need protection from the world. She needs a fair chance in it."',
+        ],
+      },
+      {
+        id: "section-7",
+        heading: "One practical way to help: Wings of Hope",
+        paragraphs: [
+          "Wings of Hope is an initiative of Joint Women's Programme (JWP) that works on exactly this problem, across India.",
+          "It gives girls free reusable cloth pads, each of which lasts one to three years, so a girl's period no longer decides whether she goes to school. The pads are stitched by women from marginalised communities, who earn a respectable livelihood from the work. Alongside the pads, Wings of Hope runs menstrual and mental health sessions in schools and communities, so girls understand their bodies and stop feeling ashamed of them.",
+          "The aim is not just a pad. It is a girl who finishes school, goes on to a career, earns her own income and stands as an equal at home.",
+        ],
+      },
+      {
+        id: "section-8",
+        heading: "Become a Cause Champion this National Girl Child Day",
+        paragraphs: [
+          "The most useful thing you can do on 24 January is something that keeps going after it.",
+          "Start a fundraiser for Wings of Hope on The Giving Circle. Pledge an amount you would like to raise, then share your page with friends, family and colleagues. Every rupee helps put pads made by women into the hands of girls who need them. There is no financial liability on you if you do not reach your pledge.",
+          "Donations go directly to the partner NGO through the NGO's own payment gateway and into the NGO's own bank account, and because JWP is registered under 80G, donors can claim a tax deduction if they file under the old tax regime.",
+        ],
+      },
+      {
+        id: "section-9",
+        heading: "Quick answers",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "When is National Girl Child Day celebrated?",
+            answer: "Every year on 24 January.",
+          },
+          {
+            question: "Who started National Girl Child Day?",
+            answer:
+              "The Ministry of Women and Child Development, Government of India, in 2008.",
+          },
+          {
+            question: "What is the theme of National Girl Child Day 2027?",
+            answer:
+              "The Ministry announces it close to the day. This page will be updated once it is official.",
+          },
+          {
+            question:
+              "What is the difference between National Girl Child Day and International Day of the Girl Child?",
+            answer:
+              "National Girl Child Day is India's own observance on 24 January. International Day of the Girl Child is observed worldwide on 11 October, as declared by the United Nations.",
+          },
+          {
+            question: "Why is menstrual health linked to girls' education?",
+            answer:
+              "Without pads, clean toilets and accurate information, many girls miss days of school every month, and around 23% drop out when they reach puberty, according to Dasra's Spot On! report.",
+          },
+          {
+            question: "How can I help on National Girl Child Day?",
+            answer:
+              "Start a fundraiser for a cause that keeps girls in school, such as Wings of Hope, and talk openly about periods at home and at school.",
+          },
+        ],
+      },
+      {
+        id: "section-10",
+        heading: "Sources",
+        paragraphs: [
+          "Sources: Ministry of Women and Child Development and Press Information Bureau, National Girl Child Day; National Family Health Survey (NFHS-5, 2019-21), Ministry of Health and Family Welfare; Dasra, Spot On! Improving Menstrual Management in India; United Nations, International Day of the Girl Child.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      {
+        title: "Start a fundraiser for Wings of Hope →",
+        href: "/causes/wings-of-hope",
+      },
+      {
+        title: "Become a Cause Champion →",
+        href: "/champion/apply",
+      },
+      {
+        title:
+          "How to Donate for Child Education in India (Step-by-Step + 80G) →",
+        href: "/blog/how-to-donate-for-child-education-in-india-80g",
+      },
+      {
+        title: "Browse Campaigns →",
+        href: "/causes",
+      },
+    ],
+  },
+  {
     id: "meaningful-summer-projects-india",
     category: "Student & Family Guide",
     author: "The Giving Circle Team",

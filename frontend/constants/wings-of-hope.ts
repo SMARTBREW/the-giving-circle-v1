@@ -22,27 +22,18 @@ export const CAUSE_SECTION = {
 export const WINGS_SECTION = CAUSE_SECTION;
 
 export const WINGS_OF_HOPE_HERO = {
-  category: "Education & Health",
-  title: "Donate to Wings of Hope Girls Education",
+  category: "Girl menstrual hygiene & health education",
+  title: "Help Girls Manage Their Periods Through Wings\u00A0of\u00A0Hope",
   orgLine: "A campaign by",
   orgName: "Joint Women's Programme",
-  tagline: "So girls do not drop out of school",
+  tagline: "Sanitary pads and period education that keep girls in school",
   /** Same pitch as homepage / cause card. */
   pitch:
-    "No girl should leave school because she got her period. We give her pads, workshops and counselling, so she stays in class and keeps chasing her dreams.",
-  vetting: {
-    title: "Verified NGO Partner.",
-    body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
-    ctaLabel: "See what we checked",
-    href: "#vetting",
-  },
-  chips: [
-    "Tax Benefits · 80G",
-    "Serving Since 1977",
-    "3,079 Supporters",
-  ] as const,
+    "Every girl deserves to go to school without worrying about her period. Become a Cause Champion with Wings of Hope. Bring friends and family together to fund menstrual health education. Help provide sanitary pads to those who need them. Your sanitary pad donation of ₹1,500 helps one girl manage her period with confidence and dignity.",
+  vetting: null,
+  chips: [] as const,
   primaryCta: {
-    label: "Donate to Wings of Hope",
+    label: "Raise for Wings Of Hope",
     href: "#support",
   },
   secondaryCta: {
@@ -63,75 +54,90 @@ export const WINGS_OF_HOPE_HERO = {
     caption: "From a Wings of Hope drive",
   },
   stickyDonate: {
-    label: "Donate to Wings of Hope",
+    label: "Raise for Wings Of Hope",
     href: "#support",
   },
+  trustStrip: [
+    { icon: "verified", title: "Verified NGO Partner", href: "#vetting" },
+    { icon: "tax", title: "80G Tax Benefits", href: "/docs/jwp/jwp-80g.pdf" },
+    { icon: "supporters", title: "3,000+ Supporters" },
+    { icon: "secure", title: "Secure payment" },
+    {
+      icon: "urn",
+      title: "80G Certified",
+      href: "/docs/jwp/jwp-80g.pdf",
+    },
+  ] as const,
 } as const;
 
 export const WINGS_OF_HOPE_ABOUT = {
-  eyebrow: "About This Cause",
-  title: "When Periods Become Barriers",
-  body: "Every month, girls across India miss school when their periods begin. A few missed days turn into weeks, and too many never return. Together, we can change that.",
+  eyebrow: "What Challenges are faced by girls",
+  title: "Why Menstrual Hygiene and Health Education Matter to Girls ",
+  body: "Underprivileged girls are unable to afford sanitary pads and the lack of open discussion about periods causes many girls to miss school every month. Without proper supplies, menstrual awareness or support, they are forced to stay home. Regular pad donations and basic menstrual health lessons help solve this problem.  Wings of Hope give girls clean reusable pads, simple facts, and confidence to stay in school every day. ",
   cards: [
     {
-      label: "Access",
-      title: "Pads Are Out of Reach",
-      body: "For many families, pads cost more than they can spare each month, so girls stay home instead.",
+      imageSrc: "/images/causes/wings-of-hope/woh-about-pads.webp",
+      imageAlt: "A woman handing a cloth pad to schoolgirls in a classroom",
+      imageCaption: "When Pads Are Difficult to Afford",
+      title: "01. Limited Access to Sanitary Pads",
+      body: "For some low-income families, buying sanitary pads each month is difficult. Girls may struggle to manage their periods with comfort and confidence.",
     },
     {
-      label: "Awareness",
-      title: "No One Explains It",
-      body: "Many girls get their first period before anyone talks to them about it, and myths fill the gap.",
+      imageSrc: "/images/causes/wings-of-hope/woh-about-awareness.webp",
+      imageAlt: "Girls seated together during a menstrual health session",
+      imageCaption: "Growing Up Without the Right Information",
+      title: "02. Lack of Menstrual Health Awareness",
+      body: "Many girls get their first period without knowing what to expect. Without proper guidance, they may feel confused, scared or unsure about how to manage their periods.",
     },
     {
-      label: "Facilities",
-      title: "No Safe Place to Change",
-      body: "Without clean, private toilets at school, staying home feels like the only option.",
+      imageSrc: "/images/causes/wings-of-hope/woh-about-facilities.webp",
+      imageAlt: "A school toilet with worn walls and a water drum",
+      imageCaption: "A Private Space to Manage Periods",
+      title: "03. Unsafe and Unclean Facilities",
+      body: "Managing a period at school is hard without clean, private toilets. You also need water and proper disposal facilities. Without these basic facilities, girls may struggle to manage their periods at school. This can affect their comfort, confidence, and regular attendance.",
     },
     {
-      label: "Stigma",
-      title: "Silence at Home",
-      body: "When parents and teachers don't talk about periods, girls learn to stay quiet and stay away.",
+      imageSrc: "/images/causes/wings-of-hope/woh-about-confidence.webp",
+      imageAlt: "Schoolgirls holding pad kits in front of a Wings of Hope banner",
+      imageCaption: "Making It Easier to Talk About Periods",
+      title: "04. Building Confidence Without Period Shame",
+      body: "Many girls still feel shame about discussing periods. They may stay quiet about the pain or discomfort they experience because they don't want others to judge them. Creating an awareness where they can speak openly and ask questions without fear, girls gain confidence and feel proud of who they are.",
     },
   ] as const,
 } as const;
 
 export const WINGS_OF_HOPE_THEORY = {
-  eyebrow: "Our Theory of Change",
-  titleLine1: "Remove the Barriers.",
-  titleLine2: "Keep Her in Class.",
-  body: "Pads, knowledge and a supportive community work best together. Each step builds on the one before.",
+  eyebrow: "",
+  layout: "beats",
+  titleLine1: "How Does Wings of Hope Support Girls' Menstrual Health Education?",
+  titleLine2: "",
+  body: "A sanitary pad donation works best when girls also receive clear, respectful menstrual hygiene guidance. That is why every pad kit comes with an awareness session to answer questions and clear doubts. With free reusable pads, menstrual health education, and counseling, girls get the support they need. They can manage their periods with confidence and stay in school.",
   steps: [
     {
-      label: "When We Give Her",
-      title: "Free Reusable Pads",
-      body: "Cost is no longer the reason she stays home.",
+      label: "01",
+      title: "Providing Free Reusable Sanitary Pads to Girls",
+      body: "Girls receive reusable sanitary pads and napkins. They also get simple guidance on how to use, wash, and care for them. These drives make menstrual products more accessible, especially for girls whose families cannot afford to buy them regularly.",
       outcome: false,
     },
     {
-      label: "And Help Her Understand",
-      title: "Her Body and Her Health",
-      body: "In a safe space to ask what she can't ask at home.",
+      label: "02",
+      title: "Menstrual Hygiene Awareness Workshops in School",
+      body: "Our menstrual hygiene workshops teach girls about periods, healthy hygiene habits, and how to care for their bodies. These practical sessions offer a safe space. Girls can speak openly and ask questions they once felt shy to share. They can also feel more confident managing their periods.",
       outcome: false,
     },
     {
-      label: "And Bring Together",
-      title: "Parents, Teachers and Community",
-      body: "So the people around her support her, not silence her.",
+      label: "03",
+      title: "Supporting Girls Through Counselling and Community Awareness",
+      body: "A girl should never feel shy or alone during her period. Through local health camps and awareness programs, Wings of Hope helps mothers, parents, and neighbours talk about menstrual health.",
       outcome: false,
-    },
-    {
-      label: "Then She",
-      title: "Stays in Class and Keeps Chasing Her Dreams",
-      body: "With confidence and dignity, every month.",
-      outcome: true,
     },
   ] as const,
   footer:
-    "How we know it's working: girls still using their pads months later, and still in class through their periods.",
+    "It helps them speak openly about it. Girls can also meet privately with counsellors to ask questions and get caring support. They can replace old myths with simple facts, so every girl feels safe and confident.",
 } as const;
 
 export const WINGS_OF_HOPE_HOW = {
+  muted: true,
   eyebrow: "How This Cause Works",
   title: "Educate. Equip. Empower.",
   body: "Three programmes that work together in every community Wings of Hope reaches.",
@@ -203,7 +209,8 @@ export const WINGS_OF_HOPE_VOICES = {
 } as const;
 
 export const WINGS_OF_HOPE_SUPPORT = {
-  eyebrow: "What Your Support Funds",
+  title: "Support Our Sanitary Pad Donation Campaign",
+  eyebrow: "",
   impactSuffix: "helps one girl stay in class and keep chasing her dreams.",
   amounts: [
     { amount: 1500, label: "1 girl" },
@@ -233,79 +240,112 @@ export const WINGS_OF_HOPE_SUPPORT = {
     "Every contribution goes directly to Joint Women's Programme, through its own payment gateway and into its own bank account. JWP sends your 80G receipt.",
 } as const;
 
+export const WINGS_OF_HOPE_PARTNER_ABOUT = {
+  title: "About Joint Women's Programme",
+  eyebrow: "",
+  paragraphs: [
+    "Founded in 1977 by Dr. Jyotsna Chatterji, former Professor at Calcutta University and Founder and Director of Joint Women's Programme (JWP), this non-profit organisation is registered and dedicated to improving the lives of women and girls. JWP focuses on education, health awareness and community development to help girls build confidence, overcome challenges and access better opportunities.",
+    "Through its Wings of Hope campaign, JWP promotes menstrual health education and awareness, ensuring girls can manage menstruation with dignity and continue their studies without barriers. JWP has committed to creating equal learning opportunities for low-income families. JWP works towards a future where every girl has the knowledge, confidence and support to reach her full potential.",
+  ] as const,
+  imageSrc: "/images/volunteer/jyotsna-chatterji-jwp.jpg" as string | null,
+  imageAlt: "Dr. Jyotsna Chatterji, Founder and Director of Joint Women's Programme",
+  imageCaption: "Dr. Jyotsna Chatterji · Founder & Director, JWP",
+} as const;
+
 export const WINGS_OF_HOPE_VETTING = {
   eyebrow: "Verified Partner",
-  title: "Vetted by The Giving Circle",
-  body: "For almost five decades, JWP has worked with women and girls who were told their lives were already decided. Wings of Hope exists to prove otherwise. We don't stop at the school gate. We stay with each girl through her education, her skills and her first steps into work, until independence is hers. To everyone who joins us: You are giving a girl her wings.",
+  title: "How Does The Giving Circle Verify Whether a JWP Is Genuine?",
+  body: "",
   lastReviewed: "",
+  layout: "icons",
   checks: [
     {
+      icon: "file" as const,
       title: "Registration and tax documents checked",
       body: "Listed below. We keep copies on file.",
     },
     {
-      title: "Office visited by our team",
-      body: "Visited in person by The Giving Circle team.",
-    },
-    {
+      icon: "users" as const,
       title: "Leadership interviewed",
       body: "The people who run the work, not only a public face.",
     },
     {
+      icon: "pin" as const,
+      title: "Office visited by our team",
+      body: "Visited in person by The Giving Circle team.",
+    },
+    {
+      icon: "sprout" as const,
       title: "Field work seen",
       body: "Programme activity seen on the ground so the work matches what is promised.",
     },
     {
+      icon: "megaphone" as const,
       title: "Written commitment to share updates",
-      body: "Drive photos and progress notes after every distribution.",
+      body: "Drive photos and progress notes after every distribution, live video call and images.",
     },
   ] as const,
   documents: [
     {
       badge: "80G",
-      title: "80G certificate",
-      number: "",
-      note: "your gift gets a 50% tax deduction",
+      title: "80G",
+      number: "AAAAJ3629F25DL02",
+      note: "Income Tax",
+      checkLabel: "Income Tax",
       href: "/docs/jwp/jwp-80g.pdf",
     },
     {
       badge: "12AB",
-      title: "12AB registration",
-      number: "",
-      note: "tax-exempt status under Income Tax Act",
+      title: "12AB",
+      number: "AAAAJ3629F25DL01",
+      note: "Income Tax",
+      checkLabel: "Income Tax",
       href: "/docs/jwp/jwp-12ab.pdf",
-    },
-    {
-      badge: "CSR-1",
-      title: "CSR-1 approval",
-      number: "",
-      note: "eligible for corporate CSR funding",
-      href: "/docs/jwp/jwp-csr1.pdf",
-    },
-    {
-      badge: "FCRA",
-      title: "FCRA certificate",
-      number: "",
-      note: "cleared to receive foreign contributions",
-      href: "/docs/jwp/jwp-fcra.pdf",
     },
     {
       badge: "NGO Darpan",
       title: "NGO Darpan",
-      number: "",
-      note: "listed on the government NGO portal",
+      number: "DL/2017/0167769",
+      note: "NGO Darpan",
+      checkLabel: "NGO Darpan",
       href: "/docs/jwp/jwp-ngo-darpan.pdf",
     },
     {
-      badge: "Reg.",
-      title: "Registration certificate",
-      number: "",
-      note: "certified copy of registration on file",
+      badge: "CSR-1",
+      title: "CSR-1",
+      number: "CSR00001519",
+      note: "MCA (CSR-1 only)",
+      checkLabel: "MCA (CSR-1 only)",
+      href: "/docs/jwp/jwp-csr1.pdf",
+    },
+    {
+      badge: "FCRA",
+      title: "FCRA",
+      number: "231661236",
+      note: "FCRA",
+      checkLabel: "FCRA",
+      href: "/docs/jwp/jwp-fcra.pdf",
+    },
+    {
+      badge: "Society",
+      title: "Society registration",
+      number: "S-49003 of 2004",
+      note: "JWP certificates",
+      checkLabel: "JWP certificates",
       href: "/docs/jwp/jwp-registration.pdf",
     },
   ] as const,
   goodToKnow:
     "This is not a financial audit. It is our confirmation that Joint Women's Programme is a real, registered organisation, that we have met the people behind it, and that the documents they share with donors check out.",
+  certificatesHref: "https://jwpindia.org/certificates/",
+  certificatesLabel: "View all JWP certificates",
+} as const;
+
+export const WINGS_OF_HOPE_MOMENTS = {
+  eyebrow: "",
+  title: "Turn Special Moments Into Lasting Change",
+  subtitle:
+    "Celebrate a milestone, honour a memory, or mark a special day by making a difference that lasts.",
 } as const;
 
 export const WINGS_OF_HOPE_IMPACT = {
@@ -332,40 +372,51 @@ export const WINGS_OF_HOPE_IMPACT = {
       },
     ] as const,
   },
-  eyebrow: "Impact So Far",
-  title: "Real Drives. Real Change.",
-  body: "Updates from the field, shared with every circle.",
+  eyebrow: "Our Impact So Far",
+  title: "See the Impact of Your Donation Through Wings of Hope",
+  body: "See how Wings of Hope reaches girls, raises awareness, and creates positive change through menstrual health education.",
   stats: [
-    { value: "30,000+", label: "girls reached", confirm: false },
-    { value: "200+", label: "workshops", confirm: false },
-    { value: "3,079", label: "supporters here", confirm: false },
-    { value: "1977", label: "JWP at work since", confirm: false },
+    { value: "30,000+", label: "Girls reached", confirm: false },
+    { value: "200+", label: "Awareness workshops conducted", confirm: false },
+    { value: "3079", label: "Supporters", confirm: false },
+    { value: "1977", label: "Since", confirm: false },
   ] as const,
   gallery: {
+    layout: "equal" as const,
     featured: {
-      label: "School drive · Nithari",
+      label: "School Awareness Drive – Nithari",
+      date: "14 August 2025",
+      body: "Schoolgirls at B.S.M. Public School, Nithari, participating in a Wings of Hope awareness drive.",
       src: "/images/causes/wings-of-hope/woh-impact-school-drive.jpg",
       alt: "Schoolgirls at B.S.M. Public School Nithari after a Wings of Hope drive",
       featured: true,
     },
     items: [
       {
-        label: "Workshop",
+        label: "Community Training Workshop – Burmu",
+        date: "7 March 2025",
+        body: "Community members taking part in a training-of-trainers workshop to spread menstrual health awareness.",
         src: "/images/causes/wings-of-hope/woh-impact-workshop.jpg",
         alt: "Training-of-trainers workshop with community members in Burmu",
       },
       {
-        label: "Mothers' session",
+        label: "Supporting Mothers and Families",
+        date: "19 November 2024",
+        body: "Mothers attending an interactive session on menstrual health and how to support their daughters.",
         src: "/images/causes/wings-of-hope/woh-impact-mothers-session.jpg",
         alt: "Mothers seated for a community session led by Wings of Hope facilitators",
       },
       {
-        label: "Pad demo",
+        label: "Learning About Reusable Cloth Pads",
+        date: "11 January 2026",
+        body: "A facilitator demonstrating how reusable cloth pads can be used and cared for.",
         src: "/images/causes/wings-of-hope/woh-impact-pad-demo.jpg",
         alt: "Facilitator demonstrating a reusable cloth pad at a session",
       },
       {
-        label: "Pad kit drive",
+        label: "Reusable Pad Distribution Drive",
+        date: "3 September 2025",
+        body: "Schoolgirls receive reusable pad kits to help manage menstruation with confidence and dignity.",
         src: "/images/causes/wings-of-hope/woh-how-pad-distribute.jpg" as string | null,
         alt: "Schoolgirls holding reusable pad kits at a Wings of Hope distribution drive",
       },
@@ -380,25 +431,25 @@ export const WINGS_OF_HOPE_IMPACT = {
 } as const;
 
 export const WINGS_OF_HOPE_LEARN = {
-  eyebrow: "Learn With Us",
-  title: "Short Videos From Our Workshops",
-  body: "Free to watch, and to share with a daughter, a student or a friend.",
+  eyebrow: "",
+  title: "Practical Menstrual Health Videos",
+  body: "Watch simple educational videos created to help girls, parents and communities understand menstrual health and hygiene. These resources can also be shared with students, family members and friends.",
   videos: [
     {
-      title: "Using a Reusable Cloth Pad",
-      body: "Folding, fitting, how often to change.",
+      title: "How to Use a Reusable Cloth Pad",
+      body: "Learn about sanitary pad donation campaigns and how to fold, wear, change and care for reusable cloth pads safely.",
       src: "/images/causes/wings-of-hope/woh-learn-cloth-pad.mp4",
       poster: "/images/causes/wings-of-hope/woh-learn-cloth-pad-poster.jpg",
     },
     {
-      title: "A School Pad Drive",
-      body: "Kits shared with girls after the workshop.",
+      title: "Inside a School Pad Distribution Drive",
+      body: "See how Wings of Hope conducts school visits and distributes free reusable sanitary pad kits to girls.",
       src: "/images/causes/wings-of-hope/woh-learn-washing.mp4",
       poster: "/images/causes/wings-of-hope/woh-learn-washing-poster.jpg",
     },
     {
-      title: "A Mothers' Session",
-      body: "Parents learning how to support their daughters.",
+      title: "Creating Awareness Through Mothers' Sessions",
+      body: "Understand how mothers can support their daughters through menstrual health education, open conversations and guidance.",
       src: "/images/causes/wings-of-hope/woh-learn-talking.mp4",
       poster: "/images/causes/wings-of-hope/woh-learn-talking-poster.jpg",
     },
@@ -409,6 +460,17 @@ export const WINGS_OF_HOPE_FAQS = {
   eyebrow: "Questions About This Cause",
   title: "Frequently Asked Questions",
   body: "Clarity on where your gift goes, how the programme works, and how your circle can champion it.",
+  note: {
+    title: "Sanitary pad donation",
+    body: "Still Unsure? Call or WhatsApp +91 98103 53603, or email hello@thegivingcircle.in",
+    links: [
+      { label: "+91 98103 53603", href: "tel:+919810353603" },
+      {
+        label: "hello@thegivingcircle.in",
+        href: "mailto:hello@thegivingcircle.in",
+      },
+    ],
+  },
   items: [
     {
       question:
@@ -459,11 +521,6 @@ export const WINGS_OF_HOPE_FAQS = {
         "Donations go directly to the Joint Women's Programme through the NGO's own payment gateway and into the NGO's own bank account. The Giving Circle does not receive, hold or process donation funds at any stage. Donations are used for the Wings of Hope programme: reusable pads, menstrual health workshops and counselling for girls.",
     },
     {
-      question: "How many girls has Wings of Hope supported?",
-      answer:
-        "So far over 30,000 girls have been reached through Wings of Hope.",
-    },
-    {
       question: "Can I donate monthly?",
       answer:
         "Yes. You can set up a monthly donation on the Wings of Hope page and support a girl through the year.",
@@ -496,7 +553,7 @@ export const WINGS_OF_HOPE_CTA = {
 
 export const WINGS_OF_HOPE_EXPLORE = {
   eyebrow: "More Live Causes",
-  title: "Keep Exploring",
+  title: "Become a Champion for a Meaningful Cause and Make a Lasting Difference",
   body: "Other verified campaigns your circle can champion next.",
   causes: [
     {

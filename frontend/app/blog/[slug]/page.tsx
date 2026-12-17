@@ -51,16 +51,29 @@ export async function generateMetadata({
   const ogImageUrl = blogOgImageUrl(
     "image" in article ? article.image : undefined,
   );
+  const metaTitle =
+    "metaTitle" in article && typeof article.metaTitle === "string"
+      ? article.metaTitle
+      : `${article.title} | The Giving Circle`;
+  const metaDescription =
+    "metaDescription" in article && typeof article.metaDescription === "string"
+      ? article.metaDescription
+      : article.summary;
+  const metaKeywords =
+    "keywords" in article && typeof article.keywords === "string"
+      ? article.keywords
+      : undefined;
 
   return {
-    title: `${article.title} | The Giving Circle`,
-    description: article.summary,
+    title: metaTitle,
+    description: metaDescription,
+    ...(metaKeywords ? { keywords: metaKeywords } : {}),
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
-      title: `${article.title} | The Giving Circle`,
-      description: article.summary,
+      title: metaTitle,
+      description: metaDescription,
       url: canonicalUrl,
       siteName: "The Giving Circle",
       images: [
@@ -78,8 +91,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${article.title} | The Giving Circle`,
-      description: article.summary,
+      title: metaTitle,
+      description: metaDescription,
       images: [ogImageUrl],
     },
     robots: {
@@ -113,6 +126,10 @@ export default async function BlogArticlePage({
   const ogImageUrl = blogOgImageUrl(
     "image" in article ? article.image : undefined,
   );
+  const schemaDescription =
+    "metaDescription" in article && typeof article.metaDescription === "string"
+      ? article.metaDescription
+      : article.summary;
 
   // Collect any FAQs for JSON-LD
   const allFaqs: { question: string; answer: string }[] = [];
@@ -151,7 +168,7 @@ export default async function BlogArticlePage({
       {
         "@type": "BlogPosting",
         headline: article.title,
-        description: article.summary,
+        description: schemaDescription,
         url: canonicalUrl,
         image: ogImageUrl,
         dateModified: article.updated,
@@ -368,16 +385,18 @@ export default async function BlogArticlePage({
                   <h2 className="font-georgia text-[1.375rem] font-bold leading-8 tracking-normal text-heading sm:text-[1.5rem] sm:leading-9 md:text-[1.75rem] md:leading-10">
                     {section.heading}
                   </h2>
-                  <div className="mt-4 flex flex-col gap-4">
-                    {section.paragraphs.map((para) => (
-                      <p
-                        key={para.slice(0, 48)}
-                        className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7 lg:text-[1.0625rem] lg:leading-8`}
-                      >
-                        {para}
-                      </p>
-                    ))}
-                  </div>
+                  {section.paragraphs.length > 0 ? (
+                    <div className="mt-4 flex flex-col gap-4">
+                      {section.paragraphs.map((para) => (
+                        <p
+                          key={para.slice(0, 48)}
+                          className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7 lg:text-[1.0625rem] lg:leading-8`}
+                        >
+                          {para}
+                        </p>
+                      ))}
+                    </div>
+                  ) : null}
                   {list ? (
                     <ul className="mt-4 flex list-disc flex-col gap-2.5 pl-5">
                       {list.map((item) => (
@@ -393,7 +412,11 @@ export default async function BlogArticlePage({
 
                   {subsections ? (
                     <div className="mt-6 flex flex-col gap-6">
-                      {subsections.map((sub) => {
+                      {subsections.map((sub, subIndex) => {
+                        const subHeading =
+                          "subheading" in sub && typeof sub.subheading === "string"
+                            ? sub.subheading
+                            : "";
                         const subParas =
                           "paragraphs" in sub && Array.isArray(sub.paragraphs)
                             ? (sub.paragraphs as readonly string[])
@@ -404,12 +427,19 @@ export default async function BlogArticlePage({
                             : null;
 
                         return (
-                          <div key={sub.subheading} className="mt-2">
-                            <h3 className="font-georgia text-[1.125rem] font-bold leading-7 text-heading sm:text-[1.25rem]">
-                              {sub.subheading}
-                            </h3>
-                            {subParas ? (
-                              <div className="mt-3 flex flex-col gap-3">
+                          <div
+                            key={subHeading || `subsection-${subIndex}`}
+                            className={subHeading ? "mt-2" : "mt-4"}
+                          >
+                            {subHeading ? (
+                              <h3 className="font-georgia text-[1.125rem] font-bold leading-7 text-heading sm:text-[1.25rem]">
+                                {subHeading}
+                              </h3>
+                            ) : null}
+                            {subParas && subParas.length > 0 ? (
+                              <div
+                                className={`flex flex-col gap-3 ${subHeading ? "mt-3" : ""}`}
+                              >
                                 {subParas.map((p) => (
                                   <p
                                     key={p.slice(0, 48)}
@@ -421,7 +451,9 @@ export default async function BlogArticlePage({
                               </div>
                             ) : null}
                             {subList ? (
-                              <ul className="mt-3 flex list-disc flex-col gap-2 pl-5">
+                              <ul
+                                className={`flex list-disc flex-col gap-2 pl-5 ${subHeading || subParas?.length ? "mt-3" : ""}`}
+                              >
                                 {subList.map((item) => (
                                   <li
                                     key={item.slice(0, 48)}

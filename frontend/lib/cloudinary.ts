@@ -27,12 +27,13 @@ export type CloudinaryTransformOptions = {
   gravity?: "center" | "auto";
   /** Cloudinary quality. Omit for q_auto:eco. */
   quality?: number;
-  /** f_auto negotiates a format. f_webp forces WebP when auto still returns JPEG. */
+  /** Default delivery is WebP. Pass `auto` only when the browser should negotiate. */
   format?: "auto" | "webp";
 };
 
 /**
  * Build an optimized Cloudinary delivery URL for a local `/images/...` path.
+ * Delivers WebP unless `format: "auto"` is set.
  * Falls back to the local path when the asset is not in the upload map.
  * Includes asset version when known so overwrites bust CDN / Next image cache.
  */
@@ -46,7 +47,7 @@ export function cloudinarySrc(
   if (!publicId || !CLOUD_NAME) return src;
 
   const crop = options.crop ?? "limit";
-  const format = options.format === "webp" ? "f_webp" : "f_auto";
+  const format = options.format === "auto" ? "f_auto" : "f_webp";
   const quality =
     options.quality && options.quality > 0
       ? `q_${Math.round(options.quality)}`

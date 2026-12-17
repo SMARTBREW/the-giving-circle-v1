@@ -139,16 +139,26 @@ function VideoCard({
 
 export default function CausePageLearn({
   content,
+  tone = "alternate",
 }: {
   content: CausePageLearnContent;
+  tone?: "white" | "alternate";
 }) {
   const { eyebrow, title, body, videos } = content;
 
   return (
-    <PageSection tone="alternate" innerClassName={CAUSE_SECTION.pad}>
-      <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>
-      <h2 className={`${CAUSE_SECTION.title} max-w-[40rem]`}>{title}</h2>
-      <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body}`}>{body}</p>
+    <PageSection tone={tone} innerClassName={CAUSE_SECTION.pad}>
+      {eyebrow ? (
+        <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>
+      ) : null}
+      <h2
+        className={`${CAUSE_SECTION.title} !max-w-none ${eyebrow ? "" : "!mt-0"}`}
+      >
+        {title}
+      </h2>
+      <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body} !max-w-none`}>
+        {body}
+      </p>
 
       <ul className="mt-6 grid w-full grid-cols-1 gap-5 sm:mt-8 sm:gap-5 md:grid-cols-2 lg:mt-10 lg:grid-cols-3 lg:gap-6">
         {videos.map((video) => (

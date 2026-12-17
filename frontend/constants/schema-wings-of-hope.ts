@@ -20,7 +20,7 @@ export const WINGS_OF_HOPE_NGO_SCHEMA = {
     jobTitle: "Founder and Director",
     description: "Former Professor, Calcutta University",
     image:
-      "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_limit,w_240/tgc/volunteer/jyotsna-chatterji-jwp",
+      "https://res.cloudinary.com/dcdhhylin/image/upload/f_webp,q_auto:eco,c_limit,w_240/tgc/volunteer/jyotsna-chatterji-jwp",
   },
   sameAs: [
     "https://www.instagram.com/jwpindia/",
@@ -83,9 +83,9 @@ export const WINGS_OF_HOPE_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Donate to Wings of Hope Girls Education | The Giving Circle",
+  name: "Sanitary Pad Donation: Keep Girls in School | Wings of Hope",
   description:
-    "Support the Wings of Hope girls' education drive by JWP. Help keep poor girls in school with reusable sanitary pads & health education. Donate Online Today",
+    "Support a sanitary pad donation or become a Cause Champion with Wings of Hope. ₹1,500 gives a girl reusable pads & menstrual health workshops. 80G tax benefits.",
   inLanguage: "en-IN",
 } as const;
 
@@ -164,14 +164,6 @@ export const WINGS_OF_HOPE_FAQ_SCHEMA = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Donations go directly to the Joint Women's Programme through the NGO's own payment gateway and into the NGO's own bank account. The Giving Circle does not receive, hold or process donation funds at any stage. Donations are used for the Wings of Hope programme: reusable pads, menstrual health workshops and counselling for girls.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How many girls has Wings of Hope supported?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "So far over 30,000 girls have been reached through Wings of Hope.",
       },
     },
     {

@@ -48,10 +48,12 @@ function BenefitIcon({ icon }: { icon: CausePageSupportIcon }) {
 
 export default function CausePageSupport({
   content,
+  tone = "white",
 }: {
   content: CausePageSupportContent;
+  tone?: "white" | "alternate";
 }) {
-  const { eyebrow, impactSuffix, amounts, donateHref, benefits, footer } =
+  const { title, eyebrow, impactSuffix, amounts, donateHref, benefits, footer } =
     content;
   const [selected, setSelected] = useState<number | "other">(0);
   const [customAmount, setCustomAmount] = useState("");
@@ -75,18 +77,24 @@ export default function CausePageSupport({
   return (
     <PageSection
       id="support"
-      tone="white"
+      tone={tone}
       className="scroll-mt-28"
       innerClassName={CAUSE_SECTION.pad}
     >
-      <div className="w-full rounded-[1.25rem] border border-line bg-white p-5 shadow-card sm:rounded-[1.5rem] sm:p-6 md:p-8 lg:p-10">
+      {title ? (
+        <h2 className={`${CAUSE_SECTION.title} !mt-0 !max-w-none`}>{title}</h2>
+      ) : null}
+
+      <div className={`w-full rounded-[1.25rem] border border-line bg-white p-5 shadow-card sm:rounded-[1.5rem] sm:p-6 md:p-8 lg:p-10 ${title ? "mt-5 sm:mt-6 lg:mt-8" : ""}`}>
         <div className="grid w-full grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10 xl:gap-14">
           <div className="min-w-0 flex flex-col">
-            <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>
-              {eyebrow}
-            </p>
+            {eyebrow ? (
+              <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>
+                {eyebrow}
+              </p>
+            ) : null}
 
-            <p className={`${SEGOE_UI_CLASS} mt-3 text-[2.5rem] font-bold leading-none tracking-normal text-circle sm:mt-4 sm:text-[3rem] lg:text-[3.5rem]`}>
+            <p className={`${SEGOE_UI_CLASS} ${eyebrow ? "mt-3 sm:mt-4" : ""} text-[2.5rem] font-bold leading-none tracking-normal text-circle sm:text-[3rem] lg:text-[3.5rem]`}>
               {amountLabel}
             </p>
 

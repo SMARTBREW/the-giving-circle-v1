@@ -63,9 +63,9 @@ type CauseSeo = {
 /** Per-cause SEO from Sachin’s sheet — meta ≠ H1 ≠ OG/Twitter where provided. */
 const CAUSE_SEO: Record<string, CauseSeo> = {
   "wings-of-hope": {
-    title: "Donate to Wings of Hope Girls Education | The Giving Circle",
+    title: "Sanitary Pad Donation: Keep Girls in School | Wings of Hope",
     description:
-      "Support the Wings of Hope girls' education drive by JWP. Help keep poor girls in school with reusable sanitary pads & health education. Donate Online Today",
+      "Support a sanitary pad donation or become a Cause Champion with Wings of Hope. ₹1,500 gives a girl reusable pads & menstrual health workshops. 80G tax benefits.",
     keywords:
       "menstrual health India, period poverty Delhi, girls education NGO India, Wings of Hope JWP, 80G donation, reusable sanitary kits, school attendance girls India",
     openGraph: {
@@ -73,7 +73,7 @@ const CAUSE_SEO: Record<string, CauseSeo> = {
       description:
         "Every girl deserves the chance to dream big, learn freely and build her own future. Your support can help break barriers to girls' education and bring new opportunities within reach. Be part of her journey.",
       image:
-        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_webp,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
       imageAlt: "Schoolgirls smiling in class helped by verified NGO JWP",
     },
     twitter: {
@@ -81,14 +81,14 @@ const CAUSE_SEO: Record<string, CauseSeo> = {
       description:
         "Her dreams shouldn't be limited by the challenges she faces today. Stand behind girls' education and help create opportunities for a brighter, more confident tomorrow. Every contribution counts.",
       image:
-        "https://res.cloudinary.com/dcdhhylin/image/upload/f_auto,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
+        "https://res.cloudinary.com/dcdhhylin/image/upload/f_webp,q_auto:eco,c_fill,w_1200,h_630/tgc/causes/womens-health",
       imageAlt: "Schoolgirls smiling in class helped by verified NGO JWP",
     },
   },
   "pehli-class": {
-    title: "Sponsor a Child's Education in India | The Giving Circle",
+    title: "Sponsor a Child Education in India with Pehli Class By JWP",
     description:
-      "Sponsor a child’s education through Pehli Class. Donate to support underprivileged children with learning, school admission & essential resources. Donate today",
+      "Sponsor a child’s education with Pehli Class for just ₹1600. Help underprivileged children learn, enroll in school, and get essential resources. Donate Now",
     keywords:
       "sponsor a child India, sponsor a child's education India, out-of-school children India, bridge school Nithari, JWP education NGO, first generation learner India, school enrolment Delhi NCR, 80G donation education, PehliClass",
     openGraph: {

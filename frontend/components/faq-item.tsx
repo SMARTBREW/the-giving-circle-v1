@@ -8,6 +8,7 @@ export default function FaqItem({
   answer,
   links,
   defaultOpen = false,
+  stayOpen = false,
   questionAs: QuestionTag = "h4",
   fullWidth = false,
   compact = false,
@@ -17,6 +18,8 @@ export default function FaqItem({
   answer: string;
   links?: readonly FaqLink[];
   defaultOpen?: boolean;
+  /** Keep the answer visible. The card cannot be collapsed. */
+  stayOpen?: boolean;
   /** h4 under FaqsSection (h3); h3 when nested under a content h2 (e.g. blog). */
   questionAs?: "h3" | "h4";
   fullWidth?: boolean;
@@ -31,10 +34,12 @@ export default function FaqItem({
             ? "py-3 sm:py-3.5"
             : "py-5 sm:py-6 md:py-8"
         }`}
-        {...(defaultOpen ? { open: true } : {})}
+        {...(defaultOpen || stayOpen ? { open: true } : {})}
       >
         <summary
-          className={`flex w-full cursor-pointer list-none items-start justify-between text-left sm:items-center [&::-webkit-details-marker]:hidden ${
+          className={`flex w-full list-none items-start justify-between text-left sm:items-center [&::-webkit-details-marker]:hidden ${
+            stayOpen ? "pointer-events-none cursor-default" : "cursor-pointer"
+          } ${
             compact
               ? "gap-2.5 px-3.5 sm:gap-3 sm:px-4 md:px-5"
               : "gap-3 px-4 sm:gap-4 sm:px-6 md:gap-6 md:px-8 min-[90rem]:px-10"
@@ -49,6 +54,7 @@ export default function FaqItem({
           >
             {question}
           </QuestionTag>
+          {stayOpen ? null : (
           <span
             aria-hidden="true"
             className={`relative flex shrink-0 items-center justify-center rounded-full border border-circle bg-transparent ${
@@ -77,6 +83,7 @@ export default function FaqItem({
               }`}
             />
           </span>
+          )}
         </summary>
         {/* Always in the DOM so crawlers see full answers even when collapsed */}
         <FaqAnswerText

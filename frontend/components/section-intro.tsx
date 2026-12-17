@@ -32,17 +32,19 @@ export default function SectionIntro({
 
   return (
     <>
-      <p
-        className={`${SEGOE_UI_CLASS} text-[0.75rem] leading-[1.5rem] font-bold tracking-[0.08em] uppercase sm:text-[0.875rem] lg:text-[0.9375rem] min-[90rem]:h-[1.5rem] min-[90rem]:text-[1rem] min-[90rem]:whitespace-nowrap ${alignClass} ${
-          isOnDark
-            ? "text-[#FFFFFFCC]"
-            : "text-circle"
-        } ${eyebrowClassName}`}
-      >
-        {eyebrow}
-      </p>
+      {eyebrow ? (
+        <p
+          className={`${SEGOE_UI_CLASS} text-[0.75rem] leading-[1.5rem] font-bold tracking-[0.08em] uppercase sm:text-[0.875rem] lg:text-[0.9375rem] min-[90rem]:h-[1.5rem] min-[90rem]:text-[1rem] min-[90rem]:whitespace-nowrap ${alignClass} ${
+            isOnDark
+              ? "text-[#FFFFFFCC]"
+              : "text-circle"
+          } ${eyebrowClassName}`}
+        >
+          {eyebrow}
+        </p>
+      ) : null}
       <TitleTag
-        className={`mt-4 font-georgia text-[1.75rem] leading-[2.25rem] font-bold tracking-normal sm:text-[2rem] sm:leading-[2.75rem] md:text-[2.25rem] md:leading-[2.875rem] lg:text-[2.375rem] lg:leading-[3rem] min-[90rem]:text-[3rem] min-[90rem]:leading-[4rem] ${alignClass} ${
+        className={`${eyebrow ? "mt-4" : ""} font-georgia text-[1.75rem] leading-[2.25rem] font-bold tracking-normal sm:text-[2rem] sm:leading-[2.75rem] md:text-[2.25rem] md:leading-[2.875rem] lg:text-[2.375rem] lg:leading-[3rem] min-[90rem]:text-[3rem] min-[90rem]:leading-[4rem] ${alignClass} ${
           isOnDark ? "text-white" : "text-heading"
         } ${titleClassName}`}
       >

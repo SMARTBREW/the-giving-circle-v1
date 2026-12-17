@@ -53,12 +53,16 @@ import {
 } from "./brick-by-brick";
 import {
   PEHLI_CLASS_ABOUT,
+  PEHLI_CLASS_ADDON,
   PEHLI_CLASS_CTA,
+  PEHLI_CLASS_EXPLORE,
   PEHLI_CLASS_FAQS,
   PEHLI_CLASS_HERO,
   PEHLI_CLASS_HOW,
   PEHLI_CLASS_IMPACT,
   PEHLI_CLASS_LEARN,
+  PEHLI_CLASS_MOMENTS,
+  PEHLI_CLASS_PARTNER_ABOUT,
   PEHLI_CLASS_SUPPORT,
   PEHLI_CLASS_THEORY,
   PEHLI_CLASS_VETTING,
@@ -73,6 +77,8 @@ import {
   WINGS_OF_HOPE_HOW,
   WINGS_OF_HOPE_IMPACT,
   WINGS_OF_HOPE_LEARN,
+  WINGS_OF_HOPE_MOMENTS,
+  WINGS_OF_HOPE_PARTNER_ABOUT,
   WINGS_OF_HOPE_SUPPORT,
   WINGS_OF_HOPE_THEORY,
   WINGS_OF_HOPE_VETTING,
@@ -97,7 +103,7 @@ export type CausePageHeroContent = {
     body: string;
     ctaLabel: string;
     href: string;
-  };
+  } | null;
   chips: readonly string[];
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
@@ -106,21 +112,45 @@ export type CausePageHeroContent = {
   campaignLogo: { src: string | null; wide?: boolean };
   media: { src: string | null; alt: string; caption: string };
   stickyDonate: { label: string; href: string };
+  /** Optional trust strip under the hero (Impact-stats shape). */
+  trustStrip?: readonly {
+    icon:
+      | "verified"
+      | "tax"
+      | "supporters"
+      | "secure"
+      | "urn"
+      | "file"
+      | "csr"
+      | "fcra"
+      | "darpan";
+    title: string;
+    href?: string;
+  }[];
 };
 
 export type CausePageAboutContent = {
-  eyebrow: string;
+  /** Omit or leave empty to hide the red eyebrow. */
+  eyebrow?: string;
   title: string;
   body: string;
   cards: readonly {
-    label: string;
+    /** Small uppercase chip; omit when the numbered title stands alone. */
+    label?: string;
     title: string;
     body: string;
+    /** `null` reserves a photo slot; a path shows the image. Omit for text-only cards. */
+    imageSrc?: string | null;
+    imageAlt?: string;
+    imageCaption?: string;
   }[];
 };
 
 export type CausePageTheoryContent = {
-  eyebrow: string;
+  /** Omit or leave empty to hide the red eyebrow. */
+  eyebrow?: string;
+  /** `beats` is the short three-tile infographic. Default is the dark timeline. */
+  layout?: "timeline" | "beats";
   titleLine1: string;
   titleLine2: string;
   body: string;
@@ -134,6 +164,8 @@ export type CausePageTheoryContent = {
 };
 
 export type CausePageHowContent = {
+  /** Keep the copy, but do not render the section. */
+  muted?: boolean;
   eyebrow: string;
   title: string;
   body: string;
@@ -184,6 +216,8 @@ export type CausePageSupportIcon =
   | "file";
 
 export type CausePageSupportContent = {
+  /** Section heading above the donation card. Omit to keep the eyebrow inside the card. */
+  title?: string;
   eyebrow: string;
   impactSuffix: string;
   amounts: readonly { amount: number; label: string }[];
@@ -196,20 +230,45 @@ export type CausePageSupportContent = {
   footer: string;
 };
 
+/** Optional NGO / founder intro — text left, portrait right. */
+export type CausePagePartnerAboutContent = {
+  eyebrow: string;
+  title?: string;
+  paragraphs: readonly string[];
+  imageSrc: string | null;
+  imageAlt: string;
+  imageCaption?: string;
+};
+
+export type CausePageVettingIcon = "file" | "users" | "pin" | "sprout" | "megaphone";
+
 export type CausePageVettingContent = {
   eyebrow: string;
   title: string;
   body: string;
   lastReviewed: string;
-  checks: readonly { title: string; body: string }[];
+  /** `icons` lays the checks out as a centered icon row. Default is the checklist. */
+  layout?: "checklist" | "icons";
+  /** Checks shown under the heading, in place of the body. */
+  introChecks?: readonly { title: string; body: string }[];
+  checks: readonly {
+    title: string;
+    body: string;
+    icon?: CausePageVettingIcon;
+  }[];
   documents: readonly {
     badge: string;
     title: string;
     number: string;
     note: string;
     href: string;
+    /** Link label in the Check it column (e.g. Income Tax). */
+    checkLabel?: string;
   }[];
   goodToKnow: string;
+  /** Optional external certificates page linked below the card. */
+  certificatesHref?: string;
+  certificatesLabel?: string;
 };
 
 export type CausePageImpactContent = {
@@ -233,14 +292,20 @@ export type CausePageImpactContent = {
   body: string;
   stats: readonly { value: string; label: string; confirm: boolean }[];
   gallery: {
+    /** Equal tall panels (same size). Default is the bento featured layout. */
+    layout?: "bento" | "equal";
     featured: {
       label: string;
+      date?: string;
+      body?: string;
       src: string | null;
       alt: string;
       featured: boolean;
     };
     items: readonly {
       label: string;
+      date?: string;
+      body?: string;
       src: string | null;
       alt: string;
     }[];
@@ -257,7 +322,8 @@ export type CausePageImpactContent = {
 };
 
 export type CausePageLearnContent = {
-  eyebrow: string;
+  /** Omit or leave empty to hide the red eyebrow. */
+  eyebrow?: string;
   title: string;
   body: string;
   videos: readonly {
@@ -269,9 +335,16 @@ export type CausePageLearnContent = {
 };
 
 export type CausePageFaqsContent = {
-  eyebrow: string;
+  /** Omit or leave empty to hide the red eyebrow. */
+  eyebrow?: string;
   title: string;
   body: string;
+  /** Contact card under the questions. */
+  note?: {
+    title: string;
+    body: string;
+    links?: readonly { label: string; href: string }[];
+  };
   items: readonly { question: string; answer: string }[];
 };
 
@@ -294,15 +367,40 @@ export type CausePageExploreContent = {
   }[];
 };
 
+export type CausePageAddonContent = {
+  title: string;
+  body: string;
+  left: {
+    src: string | null;
+    alt: string;
+    caption?: string;
+  };
+  right: {
+    src: string | null;
+    alt: string;
+    caption?: string;
+  };
+};
+
 /** Full cause detail page — same section order for every live cause. */
 export type CausePageContent = {
   hero: CausePageHeroContent;
+  /** Optional band under the hero: problem image, copy, solution image. */
+  addon?: CausePageAddonContent;
   about: CausePageAboutContent;
   theory: CausePageTheoryContent;
   how: CausePageHowContent;
   voices: CausePageVoicesContent;
   support: CausePageSupportContent;
+  /** Optional; rendered after support when present. */
+  partnerAbout?: CausePagePartnerAboutContent;
   vetting: CausePageVettingContent;
+  /** Occasion cards shown above Meet the Founder when set. */
+  moments?: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+  };
   impact: CausePageImpactContent;
   learn: CausePageLearnContent;
   faqs: CausePageFaqsContent;
@@ -785,7 +883,9 @@ const WINGS_PAGE: CausePageContent = {
   how: WINGS_OF_HOPE_HOW,
   voices: WINGS_OF_HOPE_VOICES,
   support: WINGS_OF_HOPE_SUPPORT,
+  partnerAbout: WINGS_OF_HOPE_PARTNER_ABOUT,
   vetting: WINGS_OF_HOPE_VETTING,
+  moments: WINGS_OF_HOPE_MOMENTS,
   impact: {
     ...WINGS_OF_HOPE_IMPACT,
     instagram: {
@@ -814,8 +914,31 @@ const GUARDIANS_PAGE: CausePageContent = {
   explore: visibleExplore(GUARDIANS_OF_THE_GREEN_EXPLORE),
 };
 
+const PEHLI_PAGE: CausePageContent = {
+  hero: {
+    ...PEHLI_CLASS_HERO,
+    campaignLogo: { src: PEHLI_CLASS_HERO.campaignLogo.src },
+    media: { ...PEHLI_CLASS_HERO.media },
+  },
+  addon: PEHLI_CLASS_ADDON,
+  about: PEHLI_CLASS_ABOUT,
+  theory: PEHLI_CLASS_THEORY,
+  how: PEHLI_CLASS_HOW,
+  voices: PEHLI_CLASS_VOICES,
+  support: PEHLI_CLASS_SUPPORT,
+  partnerAbout: PEHLI_CLASS_PARTNER_ABOUT,
+  vetting: PEHLI_CLASS_VETTING,
+  moments: PEHLI_CLASS_MOMENTS,
+  impact: PEHLI_CLASS_IMPACT,
+  learn: PEHLI_CLASS_LEARN,
+  faqs: PEHLI_CLASS_FAQS,
+  cta: PEHLI_CLASS_CTA,
+  explore: visibleExplore(PEHLI_CLASS_EXPLORE),
+};
+
 const CAUSE_PAGE_OVERRIDES: Partial<Record<string, CausePageContent>> = {
   "wings-of-hope": WINGS_PAGE,
+  "pehli-class": PEHLI_PAGE,
   "community-forest-governance": GUARDIANS_PAGE,
 };
 
@@ -847,28 +970,6 @@ export function getCausePageContent(causeId: string): CausePageContent | undefin
       learn: PAWSITIVE_PROTECTORS_LEARN,
       faqs: PAWSITIVE_PROTECTORS_FAQS,
       cta: PAWSITIVE_PROTECTORS_CTA,
-    };
-  }
-
-  // Pehli Class: filled sections on the shared template; remaining sections from draft data.
-  if (causeId === "pehli-class") {
-    return {
-      ...draft,
-      hero: {
-        ...PEHLI_CLASS_HERO,
-        campaignLogo: { src: PEHLI_CLASS_HERO.campaignLogo.src },
-        media: { ...PEHLI_CLASS_HERO.media },
-      },
-      about: PEHLI_CLASS_ABOUT,
-      theory: PEHLI_CLASS_THEORY,
-      how: PEHLI_CLASS_HOW,
-      voices: PEHLI_CLASS_VOICES,
-      support: PEHLI_CLASS_SUPPORT,
-      vetting: PEHLI_CLASS_VETTING,
-      impact: PEHLI_CLASS_IMPACT,
-      learn: PEHLI_CLASS_LEARN,
-      faqs: PEHLI_CLASS_FAQS,
-      cta: PEHLI_CLASS_CTA,
     };
   }
 
