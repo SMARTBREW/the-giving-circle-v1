@@ -34,6 +34,11 @@ const CATEGORY_STYLES: Record<
     accent: "text-[#8B4513]",
     bar: "bg-[#8B4513]",
   },
+  "Health & Hygiene": {
+    pill: "bg-[rgba(2,147,140,0.1)] text-circle",
+    accent: "text-circle",
+    bar: "bg-circle",
+  },
 };
 
 const FALLBACK_STYLE = {

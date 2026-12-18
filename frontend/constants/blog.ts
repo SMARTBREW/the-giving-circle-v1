@@ -40,158 +40,550 @@ export const BLOG_CTA = {
 
 export const BLOG_ARTICLES = [
   {
-    id: "80g-donation-tax-benefits-limits-how-to-claim-and-save",
-    category: "Giving Guide",
+    id: "reusable-cloth-pads-care-guide",
+    category: "Health & Hygiene",
     author: "The Giving Circle Team",
-    updated: "14 Mar 2026",
-    title: "80G Donation: Limits, How to Claim and What You Actually Save",
-    metaTitle: "80G Donation Limit 2026: What You Can Claim & Really Save",
+    updated: "18 Dec 2026",
+    title: "How to Use, Wash and Care for Reusable Cloth Pads",
+    metaTitle: "How to Use, Wash and Care for Reusable Cloth Pads",
     metaDescription:
-      "Understand the 80G donation limit, 50% or 100% tax deductions, how to claim them, and how much you can save. Become a Cause Champion and make a difference.",
+      "Learn how to use, wash, dry & store reusable cloth pads correctly, with practical care steps, drying tips & answers to common questions. Support Girls' Health",
     keywords:
-      "80G donation limit, tax deduction under 80g, 80g deduction under income tax, donation under 80g, section 80g of income tax act",
+      "Reusable Cloth Pads, washable cloth pads, how to wash cloth pads, cloth menstrual pads care, reusable sanitary pads India",
     summary:
-      "How 80G works for the 2026-27 tax year: 50% vs 100% deductions, the 10% ceiling, the new-regime catch, and the mistakes that sink most claims.",
-    image: "/images/blog/80g-donation-limits-claim-save.png",
+      "A practical guide to wearing, rinsing, washing, drying, and storing reusable cloth pads, plus common mistakes to avoid and answers to everyday questions.",
+    image: "/images/blog/reusable-cloth-pads-care-guide.png",
     imageAlt:
-      "Soft watercolor desk by a window with notebook, plant, and schoolgirls reading outside, for an 80G giving guide",
+      "Folded reusable cloth pads, a drawstring cotton pouch, a bowl of water and a bar of soap on a sunlit wooden sill, with pads drying on a line outside the window",
     sections: [
       {
         id: "section-1",
-        heading: "First, the name has changed (sort of)",
+        heading: "Introduction",
         paragraphs: [
-          "Every year, as we approach the end of the financial year, between January and February, our CA and/or HR asks for our investment proofs, and the hunt for tax savings begins. Donations under 80G usually come up late in that conversation, often in a last minute call with your CA in the last week of March.",
-          "That is a pity, because 80G is the one deduction where the money does something besides sit in a fund. It is also the one people most often get wrong. Some donate expecting a full deduction and get half. Others donate the right way and then find they cannot claim anything at all, because of the tax regime they are in.",
-          "This article covers how 80G works for the 2026-27 tax year, what changed when the new Income-tax Act came in, and the handful of mistakes that sink most claims.",
-          "Please note that this is general information, not tax advice. Your situation is your own, so check with your CA before you file.",
-          "The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026. The donation deduction that everyone knows as 80G now lives in section 133 of the new Act.",
-          'Nobody calls it section 133. Your CA will say 80G, the NGO\'s receipt may say 80G, and so will this article. Just know that if you see "section 133" on a newer document, it is the same.',
-          "Who can use it? Individuals and HUFs who donate to an NGO with a valid 80G approval. Businesses can claim as well, but the rules for companies are different, so a company should run it past its CA.",
+          "Reusable Cloth Pads are an alternative to regular sanitary pads. You can wear one inside your underwear and change it whenever it feels full or uncomfortable. Once removed, rinse it with cold water, wash it with a mild detergent and leave it to dry completely before using it again.",
+          "Every month, a disposable pad gets used for a few hours, wrapped in newspaper and thrown away. Multiply that across India, and you get one of the country's quietest waste problems. The Menstrual Health Alliance India estimates that around 12.3 billion disposable pads are thrown away in India every year, roughly 1,13,000 tonnes of menstrual waste, most of it ending up in landfills or open dumps.",
+          "Reusable Cloth Pads offer a simple alternative to disposable pads. They are made from soft, absorbent fabric and cotton cloth, and you can wash and reuse them for several months or even years. They are available in different sizes and thicknesses, making it easier to find one that suits your menstrual flow. They can also save money over time and reduce the amount of waste entering landfills.",
+          "However, switching to reusable pads comes with a little learning. You need to know when to change them, how to wash them properly and how to dry and store them before the next use.",
+          "This guide covers all these basics to help you use and care for your cloth pads with confidence.",
         ],
       },
       {
         id: "section-2",
-        heading: "How much do you actually get to deduct?",
+        heading: "What Are Reusable Cloth Pads?",
         paragraphs: [
-          "Here is the part that surprises people. For most NGOs, the Joint Women's Programme that runs the Wings of Hope campaign included, you deduct 50% of what you give, not the full amount. A small set of government funds get a 100% deduction. Almost every charity you know falls in the 50% group.",
-          "There is also a ceiling. The donations that count towards 80G are capped at 10% of your adjusted gross total income, which is broadly your income after your other deductions. Give more than that and the extra still helps the cause, but it will not reduce your tax.",
+          "Reusable cloth pads are washable pads made from absorptive materials like cotton. You wear them inside your underwear, just like a regular sanitary pad, to absorb blood during your period.",
+          "The main difference is that you don't throw these pads away after using them; instead, you can wash them, dry them, and reuse them. Most cloth pads have small wings with buttons or snaps that keep the pad securely in place.",
+          "Pads are available in various sizes and thicknesses. If your flow is light, a smaller pad may be enough.",
+          "On heavier days, a longer or thicker pad may feel more comfortable. Some period pads are made entirely from cotton cloth, while others are made from different fabrics. If you wash and dry them properly after each use, you can reuse them for many periods. This also helps reduce the number of disposable pads that end up in the trash.",
         ],
       },
       {
         id: "section-3",
-        heading: "What that looks like with real numbers",
+        heading: "Advantages of Using Reusable Cloth Pads",
         paragraphs: [
-          "Take someone with a taxable income of ₹20 lakh, filing under the old regime, who gives ₹50,000 to Wings of Hope.",
-          "Their 10% ceiling is around ₹2 lakh, so the whole ₹50,000 qualifies. Half of it, ₹25,000, comes off their taxable income. At the 30% slab plus 4% cess, that is a tax saving of about ₹7,800.",
-          "So the gift really costs them about ₹42,200. The girls it supports still receive all ₹50,000.",
+          "Reusable cloth pads offer a practical alternative to disposable sanitary pads, providing several advantages for those looking for a washable and reusable period product.",
+        ],
+        subsections: [
+          {
+            subheading: "1. Reduced Menstrual Waste",
+            paragraphs: [
+              "Using reusable pads can greatly reduce the number of disposable pads that end up in landfills each month.",
+            ],
+          },
+          {
+            subheading: "2. Cost Savings Over Time",
+            paragraphs: [
+              "Investing in reusable pads means you won't have to buy new ones every month. With proper care, a good set of reusable cloth pads can last for many cycles. This can save money over time.",
+            ],
+          },
+          {
+            subheading: "3. Comfortable to Wear",
+            paragraphs: [
+              "Many cloth menstrual pads are made from soft cotton fabric, which can feel gentle against the skin.",
+            ],
+          },
+          {
+            subheading: "4. Easy to Wash and Reuse",
+            paragraphs: [
+              "You can rinse, wash and dry them at home. Once completely dry, they are ready to use again.",
+            ],
+          },
+          {
+            subheading: "5. Different Sizes Available",
+            paragraphs: [
+              "Reusable sanitary pads come in different sizes and absorbency levels. This makes it easier to pick one for your menstrual flow.",
+            ],
+          },
         ],
       },
       {
         id: "section-4",
-        heading: "The catch most articles bury: the new tax regime",
+        heading: "How to Use Reusable Cloth Pads",
         paragraphs: [
-          "If you file under the new tax regime, you cannot claim 80G at all. Section 202 of the new Act, which sets out the new regime, switches off the donation deduction along with most others.",
-          "The new regime is now the default. Plenty of salaried people are on it without ever having chosen it. So before you donate for tax reasons, check which regime you filed under last year and which one you plan to use this year. If the new regime works out better for you overall, that is fine. Give because you want to, and treat the tax side as not applicable.",
+          "If you are using a reusable cloth pad for the first time, you might wonder how to wear it or when to change it. Don't worry; it is much like using a regular disposable sanitary pad. Here is what you need to do.",
+        ],
+        subsections: [
+          {
+            subheading: "1. Wash the Pad Before Using for the First Time",
+            paragraphs: [
+              "Take your new pad and wash it with water and a little mild detergent. Let it dry fully before wearing it. You can also check the washing instructions that come with the pad.",
+            ],
+          },
+          {
+            subheading: "2. How to Wear a Cloth Period Pad",
+            paragraphs: [
+              "Put the soft side of the pad against your body. Bring the two wings around the underwear and close the buttons underneath. Adjust it a little so that it feels comfortable and covers the right area.",
+            ],
+          },
+          {
+            subheading: "3. When to Change Your Cloth Pad",
+            paragraphs: [
+              "If the pad starts feeling wet, change it. On days when you have more bleeding, you may need to change it sooner. Don't keep wearing one pad for too many hours.",
+            ],
+          },
+          {
+            subheading: "4. How to Carry Used Cloth Pads When Going Out",
+            paragraphs: [
+              "If you are going out, keep a few clean pads in your bag. Carry a separate waterproof pouch for used ones. After changing, fold the used pad, close its buttons and put it inside the pouch. When you get home, wash it and leave it to dry.",
+            ],
+          },
         ],
       },
       {
         id: "section-5",
-        heading: "Five other ways an 80G claim goes wrong",
+        heading: "How to Wash Reusable Cloth Pads Properly",
         paragraphs: [
-          "The same few mistakes come up again and again.",
-        ],
-        list: [
-          "Paying more than ₹2,000 in cash. A cash donation above ₹2,000 gets no deduction. Use UPI, a card, net banking or a cheque.",
-          "Leaving out your PAN. The NGO reports every donation to the Income Tax Department in a donation statement (Form 113, earlier called Form 10BD), against the donor's PAN. The department then matches your claim with that statement. If your PAN is not on it, there is nothing to match.",
-          "Not keeping the certificate. Once the NGO files its statement, it issues you a donation certificate: Form 114, earlier Form 10BE. It usually comes around May-June after the tax year ends. File it with your other tax papers.",
-          "Giving to an NGO whose approval has lapsed. 80G approvals are now generally valid for five tax years and then have to be renewed. It is fair to ask an NGO for its current approval before you give.",
-          "Donating things instead of money. Buying pads, books or blankets and handing them over is generous, but it does not qualify. 80G only covers donations of money.",
+          "Washing Reusable Cloth Pads is simple. You need cold water, mild detergent and a little care. Follow these steps to remove blood, clean the fabric and keep your pads ready for the next use.",
         ],
         subsections: [
           {
+            subheading: "Step 1: Rinse the Used Pad",
+            paragraphs: [],
+            list: [
+              "Rinse the pad under cold running water.",
+              "Gently squeeze it to remove the blood.",
+              "Keep rinsing until most blood is gone.",
+              "If you cannot wash it immediately, keep it in a separate waterproof pouch until you get home.",
+            ],
+          },
+          {
+            subheading: "Step 2: Soak the Pad (If Needed)",
+            paragraphs: [],
+            list: [
+              "Put the pad in a bucket of cold water.",
+              "Leave it to soak for a short time if there are visible stains.",
+              "Avoid leaving it wet for too long.",
+              "Follow the manufacturer's washing instructions.",
+            ],
+          },
+          {
+            subheading: "Step 3: Wash With Mild Detergent",
+            paragraphs: [],
+            list: [
+              "Wash the pad using mild detergent and clean water.",
+              "Gently rub the fabric to remove remaining stains.",
+              "You can wash it by hand or in a washing machine, depending on the care label.",
+              "Rinse properly to remove all soap.",
+            ],
+          },
+          {
+            subheading: "Step 4: Dry the Pad Completely",
+            paragraphs: [],
+            list: [
+              "Gently squeeze out extra water without twisting the fabric too hard.",
+              "Hang the pad in a clean, airy place.",
+              "Let it dry completely before storing or using it again.",
+              "Sunlight can also help dry the pad when suitable for the fabric.",
+            ],
+          },
+          {
             paragraphs: [
-              "One more practical note. Some employers will take your 80G donation into account when they calculate your TDS. Many will not, and then you simply claim it when you file your return.",
+              "Important: Never store a damp cloth pad. Make sure it is completely dry to avoid bad smells and moisture buildup.",
             ],
           },
         ],
       },
       {
         id: "section-6",
-        heading: "When to give",
+        heading: "How to Dry Reusable Cloth Pads",
         paragraphs: [
-          "For the 2026-27 tax year, the donation has to be made on or before 31 March 2027. Do not leave it until last week. Payments take a day or two to settle, PAN details get mistyped, and receipts need correcting. January or February gives you room to fix things.",
+          "Make sure your cloth pads are completely dry before using or storing them.",
+        ],
+        list: [
+          "Put the washed pads out in the sunlight. Sunlight helps them dry faster.",
+          "If you cannot put them outside, hang them near a fan or an open window.",
+          "Flip the pad over to ensure that both sides receive adequate air circulation and dry properly.",
+          "Before taking the pad inside, check if it is still wet anywhere.",
+          "Never fold or keep a damp pad in your cupboard. It may start smelling bad.",
         ],
       },
       {
         id: "section-7",
-        heading: "Choosing where the money goes",
+        heading: "How to Store and Take Care of Reusable Cloth Pads",
         paragraphs: [
-          "The tax saving is the least interesting part of the decision. Where the money goes matters far more. A few questions worth asking any NGO:",
+          "Once your pads are washed and dried, keep them somewhere clean until your next period.",
         ],
         list: [
-          'Is it properly registered? Look for 80G, 12A and NGO Darpan, plus CSR-1 if a company is giving.',
-          'Is the problem specific? "Helping the underprivileged" is hard to hold anyone to. "Keeping girls in school" is easy to check.',
-          "Does the help last? A one-time handout stops when the money does. Programmes that build skills or income keep going.",
-          "Will you hear back? A good NGO tells you what happened.",
+          "Keep clean pads in a cupboard, drawer or clean cloth bag.",
+          "Carry used pads in a separate waterproof pouch when you are outside.",
+          "Try to wash used pads as soon as you can. Don't leave them unwashed for more than a day.",
+          "Avoid fabric softeners because they can reduce how much blood the pad absorbs.",
+          "Check the buttons and cloth from time to time. Make sure everything stays intact and secure.",
+          "If the pad leaks, doesn't absorb effectively, or the fabric tears or wears out, replace it.",
         ],
       },
       {
         id: "section-8",
-        heading: "Why we point people to Wings of Hope",
+        heading: "Common Mistakes to Avoid When Using Reusable Cloth Pads",
         paragraphs: [
-          "Dasra's Spot On! report found that close to one in four girls in India drops out of school when she reaches puberty. Often the reason is painfully simple. She has no safe way to manage her period at school, and nobody has explained to her what is happening to her body. Wings of Hope, an initiative of Joint Women's Programme (JWP), works on exactly that, across India. Girls get free biodegradable, reusable pads, so a period no longer means a week away from class. Schools and communities get sessions on menstrual and mental health, so myths give way to facts. And the pads are stitched by local women trained by the programme, which gives them a steady, respectable livelihood.",
-          "The logic is straightforward. A girl who stays in school goes on to a career, earns her own money and gets a say at home. Donations to Wings of Hope are eligible for 80G, and JWP is registered with NGO Darpan and under 12A, 80G and CSR-1. You can check the certificates on their website and in our verification section.",
-          "Your donation goes straight to the NGO, through its own payment gateway and into its own bank account.",
+          "When you start using cloth pads, it's easy to make a few common mistakes. Here are some key things to avoid:",
+        ],
+        list: [
+          "Don't leave a used pad in your bag or storage for days. Wash it as soon as possible to prevent odor and staining.",
+          "Never fold and store a pad while it's still wet. Always ensure that it is fully dry before putting it away.",
+          "Avoid bleach and strong detergents unless the product instructions indicate they are safe to use.",
+          "Change the pad when it feels wet, full, or uncomfortable. It's important for your comfort and hygiene.",
+          "Rinse the pad thoroughly after washing. Any soap left in the fabric can cause skin irritation.",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "By keeping these tips in mind, you can have a more pleasant experience with reusable cloth pads.",
+            ],
+          },
         ],
       },
       {
         id: "section-9",
-        heading: "If you are giving anyway, take a few people with you",
+        heading: "Start a Fundraiser. Help Girls Stay in School.",
         paragraphs: [
-          "Here is an idea that works well in January. Instead of just donating on your own, become a Cause Champion for Wings of Hope. You start a fundraiser on The Giving Circle, pledge an amount you would like to raise, and share it with friends, family and colleagues who are hunting for tax savings at the same time you are.",
-          "Each of them gets their own 80G receipt, so you are handing people a useful option that makes a real difference to lives. There is no financial liability on you if you fall short of your pledge. And when your fundraiser is complete, you receive a certificate issued jointly with the NGO.",
+          "Bring your friends and family together to support menstrual health education.",
+          "Giving a girl a packet of sanitary pads doesn't solve every problem she may face during her period. She may not know how to use a cloth pad or wash it after use. Some girls don't even have a clean, private place to change their pads.",
+          "The Giving Circle supports girls through its Wings of Hope campaign. Girls receive reusable sanitary pads and have the opportunity to learn about menstruation and personal hygiene. This program provides a safe space for them to discuss topics they might feel too shy to ask about at home or school.",
+          "A cloth pad may work well for one girl but not for another. Every girl should have the freedom to choose what she feels comfortable using. She also needs clean water, a toilet and a safe place to wash and dry her pads.",
         ],
       },
       {
         id: "section-10",
-        heading: "Quick answers",
+        heading: "FAQ",
         paragraphs: [],
         faqs: [
           {
-            question: "How much tax does an 80G donation save?",
+            question: "Are reusable menstrual pads safe?",
             answer:
-              "For most NGOs, you deduct half your donation, within a ceiling of 10% of your adjusted gross total income. Multiply the deduction by your tax rate. At the 30% slab, ₹10,000 donated saves about ₹1,560.",
+              "Yes, reusable menstrual pads are safe when washed and dried properly. Always use a clean pad and change it when it feels wet or full. Wash it with mild detergent and let it dry completely before using it again. Keeping the pad clean helps prevent bad smells, skin irritation and discomfort.",
           },
           {
-            question: "Can I claim 80G under the new tax regime?",
-            answer: "No. It is only available under the old regime.",
-          },
-          {
-            question: "Can I donate in cash?",
+            question: "What are the disadvantages of cloth pads?",
             answer:
-              "Up to ₹2,000, yes. Above that, a cash donation gets no deduction.",
+              "You need to wash and dry cloth pads after every use, which takes extra time. You also need clean water and a private place to dry them. Carrying used pads when travelling can be difficult. If you do not wash or dry them properly, they may develop a bad smell or cause skin irritation.",
           },
           {
-            question: "What is Form 114? I was told to collect Form 10BE.",
+            question: "How long do cloth pads last?",
             answer:
-              "They are the same document. The Income-tax Rules, 2026 renumbered the forms: the certificate you receive (10BE) is now Form 114, and the NGO's donation statement (10BD) is now Form 113.",
+              "A good-quality cloth pad can last around one to three years with regular use and proper care. However, this depends on the fabric, how often you use it and how you wash it. If the pad starts leaking, loses its absorbency or has damaged fabric, it is time to replace it.",
           },
           {
-            question: "What is the last date for this year?",
-            answer: "31 March 2027, for the 2026-27 tax year.",
-          },
-          {
-            question: "Does 80G still exist under the new Income-tax Act?",
+            question: "What to look for when choosing reusable sanitary pads?",
             answer:
-              "Yes. It continues as section 133 of the Income-tax Act, 2025, in force from 1 April 2026.",
+              "Choose period pads made from soft, absorbent fabric that feels comfortable against your skin. Check the size, thickness and number of layers before buying. Make sure the buttons hold the pad firmly in place. Also, check the washing instructions and choose a pad that suits your menstrual flow and daily routine.",
+          },
+          {
+            question: "How often should I change a cloth pad?",
+            answer:
+              "Change your cloth pad every 4-6 hours or sooner if it feels wet or full. On days with heavy bleeding, you may need to change it more often. Don't wait until it starts leaking. Keep an extra clean pad with you when going to school, college or work.",
+          },
+        ],
+      },
+    ],
+    relatedLinks: [
+      {
+        title: "Become a Cause Champion →",
+        href: "/champion/apply",
+      },
+      {
+        title: "Support the Wings of Hope Campaign →",
+        href: "/causes/wings-of-hope",
+      },
+      {
+        title: "Contact Us →",
+        href: "/contact",
+      },
+      {
+        title: "National Girl Child Day 2027 →",
+        href: "/blog/national-girl-child-day",
+      },
+    ],
+  },
+  {
+    id: "80g-donation-tax-benefits-limits-how-to-claim-and-save",
+    category: "Giving Guide",
+    author: "The Giving Circle Team",
+    updated: "18 Dec 2026",
+    title:
+      "80G Donation: Limits, How to Claim Tax Benefits and What You Actually Save",
+    metaTitle: "80G Donation Limit 2026: What You Can Claim & Really Save",
+    metaDescription:
+      "Understand the 80G donation limit, 50% or 100% tax deductions, how to claim them, and how much you can save. Become a Cause Champion and make a difference.",
+    keywords:
+      "80G donation limit, tax deduction under 80g, 80g deduction under income tax, donation under 80g, section 80g of income tax act",
+    summary:
+      "Understand the 80G donation limit for the 2026-27 tax year, what changed under Section 133 of the Income-tax Act, 2025, how much you actually save, and how to claim it.",
+    image: "/images/blog/80g-donation-limits-claim-save.png",
+    imageAlt:
+      "Soft watercolor desk by a window with notebook, plant, and schoolgirls reading outside, for an 80G giving guide",
+    sections: [
+      {
+        id: "section-1",
+        heading: "Quick Answer: What Is the 80G Donation Limit?",
+        paragraphs: [
+          "Under the earlier Section 80G deduction provisions, eligible donations could qualify for a 50% or 100% tax deduction. For donations below the qualifying limit, tax rules usually cap the deduction at 10% of adjusted gross income. Cash contributions above ₹2,000 aren't eligible for benefits.",
+          "From 1 April 2026, the corresponding provision is Section 133 of the Income-tax Act, 2025. For the 2026-27 tax year, taxpayers should review the new provisions before claiming a deduction under 80G. They should also confirm their tax regime and the organisation's current approval status.",
+        ],
+      },
+      {
+        id: "section-2",
+        heading: "Introduction",
+        paragraphs: [
+          "Every year, somewhere around January or February, the same conversation starts. Your HR team asks for proof of investment. Your CA reminds you about tax-saving options. You start checking what you can still claim before the financial year ends.",
+          "Donations to charitable organisations often enter the conversation at this point. But unlike an insurance premium or an investment, a donation can do something beyond reducing your taxable income. It can help a child continue school, give a girl access to menstrual hygiene products or support a family that needs healthcare.",
+          "The problem is that many people are unsure about the rules. Some assume they can deduct the entire donation. Others donate to an organisation without checking its approval and discover the problem when they file their return.",
+          "Understanding the 80G donation limit before contributing can save you from these mistakes. This guide explains how the deduction works, what changed in 2026, the documents you need and how much you could actually save.",
+          "This article provides general information, not individual tax advice. Please check your eligibility and calculations with your CA before filing.",
+        ],
+      },
+      {
+        id: "section-3",
+        heading: "What Is the Section 80G Deduction of the Income Tax Act?",
+        paragraphs: [
+          "Under Section 80G of the Income Tax Act, 1961, eligible taxpayers claim tax deductions. These deductions apply to donations made to specified relief funds and approved charities. In simple terms, if you donated to an eligible NGO or fund, you may deduct part of your donation.",
+          "For example, suppose you donate ₹10,000 to an organisation eligible for a 50% deduction. You could claim ₹5,000 as a deduction, provided you meet the applicable conditions. That ₹5,000 is not a refund. It reduces your taxable income.",
+          "The rules have changed slightly in terms of legislation. The Income-tax Act, 2025 took effect on 1 April 2026. Section 133 now covers the related donation deduction. People still commonly search for Section 80G, so we use the familiar term throughout this guide.",
+        ],
+      },
+      {
+        id: "section-4",
+        heading: "How Is the 80G Donation Limit Calculated?",
+        paragraphs: [
+          "Consider this example.",
+          "A taxpayer has an adjusted gross total income of ₹20 lakh and donates ₹50,000 to an organisation eligible for a 50% deduction subject to the qualifying limit.",
+          "Here is the calculation:",
+        ],
+        list: [
+          "Adjusted gross total income: ₹20,00,000",
+          "10% qualifying limit: ₹2,00,000",
+          "Donation made: ₹50,000",
+          "Amount eligible for deduction: ₹50,000",
+          "Deduction at 50%: ₹25,000",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "Since the donation is below the ₹2 lakh qualifying ceiling, the entire contribution is considered. Half of it, or ₹25,000, reduces the taxpayer's taxable income.",
+              "The 80G donation limit is therefore not the same as the amount you can claim. The organisation's deduction category matters just as much.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-5",
+        heading: "How Much Tax Do You Actually Save?",
+        paragraphs: [
+          "This is where people often misunderstand the benefit. Let's continue with the example above. Assume the taxpayer can claim the deduction under the old tax regime. Their marginal tax rate is 30%.",
+        ],
+        list: [
+          "Donation made: ₹50,000",
+          "Eligible deduction: ₹25,000",
+          "Assumed tax rate: 30%",
+          "Tax saving before cess: ₹7,500",
+          "Tax saving including 4% cess: approximately ₹7,800",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "So, the taxpayer contributes ₹50,000, but the estimated tax saving is ₹7,800. The effective cost of the donation is around ₹42,200. The charitable organisation still receives the full ₹50,000. This is a useful way to look at tax-saving donations. You get some relief, but the larger contribution goes towards supporting the cause.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-6",
+        heading:
+          "Can You Claim a Tax Deduction under Section 80G in the New Tax Regime?",
+        paragraphs: [
+          "This is one of the first things you should check before donating for tax-saving purposes.",
+          "Under the Income-tax Act, 1961, Section 80G did not allow deductions for individuals who chose the new tax regime under Section 115BAC.",
+          "The Income-tax Act, 2025 continues the new tax regime under Section 202. Check the corresponding restrictions before you claim a donation deduction. Do not assume that a deduction available under the old regime is automatically available under the new one.",
+          "If you are choosing between the old and new regimes, ask your CA to compare your overall tax liability. A donation deduction alone may not make the old regime more beneficial.",
+          "You can still support a charitable cause even if you cannot claim a tax benefit.",
+        ],
+      },
+      {
+        id: "section-7",
+        heading: "Five Mistakes That Can Affect Your 80G Donation Claim",
+        paragraphs: [
+          "A valid donation is only one part of the process. The following mistakes can create problems when you claim a deduction.",
+        ],
+        subsections: [
+          {
+            subheading: "1. Donating more than ₹2,000 in cash",
+            paragraphs: [
+              "Under the earlier Section 80G rules, cash donations above ₹2,000 were not eligible for deduction. Use UPI, net banking, a card, or a cheque instead.",
+            ],
+          },
+          {
+            subheading: "2. Not providing your PAN",
+            paragraphs: [
+              "The organisation needs the correct donor details to report eligible donations. Give your PAN accurately and check the details on your receipt.",
+            ],
+          },
+          {
+            subheading: "3. Forgetting the donation certificate",
+            paragraphs: [
+              "Under the earlier rules, the NGO filed Form 10BD and issued Form 10BE. Under the new rules, these are renumbered as Form 113 and Form 114 respectively. Keep the applicable certificate with your tax records.",
+            ],
+          },
+          {
+            subheading: "4. Not checking the NGO's approval",
+            paragraphs: [
+              "An organisation's charitable work alone does not make every donation eligible. Its relevant approval must be valid for the period in which you donate. Ask for the current certificate rather than relying on an old receipt.",
+            ],
+          },
+          {
+            subheading: "5. Donating products instead of money",
+            paragraphs: [
+              "Buying sanitary pads, books, clothes or blankets and handing them over is a generous contribution. However, donations in kind do not qualify for the monetary donation deduction.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-8",
+        heading: "How to Claim Your Donation Under 80G",
+        paragraphs: [
+          "The process is straightforward if you keep your documents ready.",
+        ],
+        list: [
+          "Check the organisation: Confirm its applicable tax approval and the deduction category.",
+          "Make the payment: Use a traceable payment method and provide the correct donor details.",
+          "Collect your receipt: Check the donation amount, date, NGO name and PAN.",
+          "Obtain the donation certificate: For donations under the earlier rules, this was Form 10BE. For the 2026-27 tax year, the new certificate is Form 114.",
+          "Report the donation in your ITR: Enter the required details in the correct deduction section. Use the section that applies to your tax year and tax regime.",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "Under the new system, eligible organisations report donations through Form 113 and issue Form 114. The Income Tax Department uses these details to help match donation claims with the organisation's records. If your employer accepts eligible donation details for TDS, you can share them during the year. Otherwise, you can claim the eligible deduction when you file your return.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "section-9",
+        heading: "When Should You Make the Donation?",
+        paragraphs: [
+          "For the 2026-27 tax year, you must make your donation by 31 March 2027 for it to count toward that tax year. Our advice is simple: do not leave it until the final week of March.",
+          "A payment may be delayed. You may need to correct your PAN details. The organisation may take time to issue the certificate. Making your contribution in January or February gives you enough time to check everything.",
+        ],
+      },
+      {
+        id: "section-10",
+        heading: "Choosing an NGO: Look Beyond the Tax Benefit",
+        paragraphs: [
+          "A tax certificate tells you that a donation may qualify for a deduction. It does not tell you whether the organisation is doing meaningful work.",
+          "Before contributing, ask a few questions:",
+        ],
+        list: [
+          "Is the organisation properly registered? Check its relevant tax approvals and other applicable registrations.",
+          "Is its work clearly explained? Look for specific programmes and measurable activities rather than broad promises.",
+          "Can you see where the money goes? Annual reports, programme updates and transparent accounts help.",
+          "Does the organisation share its progress? You should be able to understand what your contribution helped achieve.",
+        ],
+        subsections: [
+          {
+            paragraphs: [
+              "A donation should make sense to you even before you consider the tax benefit.",
+            ],
           },
         ],
       },
       {
         id: "section-11",
-        heading: "Sources",
+        heading: "Why Support Wings of Hope Through The Giving Circle?",
         paragraphs: [
-          "Sources: Income-tax Act, 2025 (sections 3, 133, 202 and 354); Income-tax Rules, 2026 (Forms 113 and 114); ICAI, The Chartered Accountant Journal, on deductions under section 202; Dasra, Spot On! Improving Menstrual Management in India.",
+          "For many girls in India, managing their periods at school is still a challenge. A lack of affordable menstrual products can make it hard for them to attend classes. Limited access to facilities can also make it difficult. Misinformation can add to the problem.",
+          "Dasra's Spot On! report has highlighted the link between menstrual health challenges and girls' education. It reminds us that access to menstrual care is not only a health issue. It also affects a girl's ability to stay in school.",
+          "Wings of Hope, an initiative of the Joint Women's Programme (JWP), works to address this problem. The campaign supports girls through free biodegradable, reusable sanitary pads and menstrual health education. It also works with local women who stitch the pads. This helps create livelihoods alongside the programme's health and education work.",
+          "Donations to Wings of Hope may qualify for the 80G tax benefit.",
+          "This depends on the donor's eligibility and applicable tax rules. JWP has registrations and approvals including 12A, 80G and CSR-1. You can review the organisation's verification documents on The Giving Circle. Your contribution goes directly to the NGO through its own payment gateway and into its bank account.",
+        ],
+      },
+      {
+        id: "section-12",
+        heading: "Is There a Separate 80G Limit for Salaried Employees?",
+        paragraphs: [
+          "No. Salaried employees can claim 80G deductions under the same categories and the same 10% limit. But there is one important thing to check first: which tax regime you follow.",
+          "If you have opted for the new tax regime (Section 202 of the new Act, earlier Section 115BAC), you cannot claim an 80G deduction on your donations. Since the new regime is the default option, you may already be following it without giving it much thought.",
+          "Before making a donation, check which tax regime you used last year and which one you plan to choose this year. Don't switch regimes just to claim a donation deduction. In most cases, the tax savings from a single donation won't be enough to make that switch worthwhile.",
+          "Your employer may also consider eligible donations while calculating your TDS. If they don't, you can claim the deduction while filing your income tax return.",
+        ],
+      },
+      {
+        id: "section-13",
+        heading: "Want to Do More? Become a Cause Champion",
+        paragraphs: [
+          "You do not have to donate alone.",
+          "Through The Giving Circle, you can become a Cause Champion for Wings of Hope. Start a fundraiser, decide how much you would like to raise and share it with friends, family members and colleagues.",
+          "People who contribute receive their own eligible donation receipts from the NGO, subject to the applicable requirements. This means each donor can check their own tax eligibility rather than relying on someone else's receipt.",
+          "You will have no financial liability if you do not reach your fundraising pledge. Once your fundraiser is complete, you receive a certificate issued jointly with the NGO.",
+          "If you were already planning to donate this year, inviting a few more people to support the same cause can help extend its reach.",
+        ],
+      },
+      {
+        id: "section-14",
+        heading: "Conclusion",
+        paragraphs: [
+          "Understanding the 80G donation limit helps you make an informed decision before contributing. Check the organisation's approval, know the deduction percentage, use an eligible payment method and keep your donation certificate.",
+          "But do not let the tax calculation become the entire reason for giving. A contribution to an education or menstrual health programme can help a girl stay in school. It can help her access the products she needs. She can keep learning without unnecessary barriers. If you are planning a donation this year, choose a cause you believe in. The tax benefit is an added advantage. The difference your contribution makes is what matters.",
+        ],
+      },
+      {
+        id: "section-15",
+        heading: "Frequently Asked Questions About the 80G Donation Limit",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "What is the maximum 80G donation limit?",
+            answer:
+              "No universal maximum donation amount exists. For donations within the qualifying limit, tax rules usually cap the deductible amount at 10% of adjusted gross income. The deduction percentage depends on the eligible fund or institution.",
+          },
+          {
+            question: "Is a 100% deduction available for every donation?",
+            answer:
+              "No. Only specified funds and institutions qualify for a 100% deduction. Many approved charitable organisations fall under the 50% category.",
+          },
+          {
+            question:
+              "Can I claim a donation deduction under the new tax regime?",
+            answer:
+              "The earlier Section 80G deduction was not available under the old Act's new tax regime. For the 2026-27 tax year, check Section 133 and Section 202 of the Income-tax Act, 2025, along with the applicable rules.",
+          },
+          {
+            question:
+              "What is the difference between Form 10BE and Form 114?",
+            answer:
+              "Form 10BE was the donation certificate under the earlier Act. Under the Income-tax Rules, 2026, the corresponding certificate is Form 114. The NGO's donation statement has similarly changed from Form 10BD to Form 113.",
+          },
+          {
+            question: "What is the last date to donate for FY 2026-27?",
+            answer:
+              "The last date is 31 March 2027. You must donate within the relevant tax year and satisfy the applicable eligibility conditions.",
+          },
+          {
+            question: "Does Section 80G still exist?",
+            answer:
+              "The familiar Section 80G provision under the Income-tax Act, 1961 has a matching provision under Section 133 of the Income-tax Act, 2025, effective from 1 April 2026.",
+          },
         ],
       },
     ],
@@ -223,9 +615,9 @@ export const BLOG_ARTICLES = [
     id: "national-girl-child-day",
     category: "Giving Guide",
     author: "The Giving Circle Team",
-    updated: "14 Mar 2026",
+    updated: "18 Dec 2026",
     title:
-      "National Girl Child Day 2027: History, Significance and How to Mark It",
+      "National Girl Child Day 2027: History, Significance & Ways to Make a Difference",
     metaTitle:
       "Happy National Girl Child Day : History, Importance & Ways to Celebrate",
     metaDescription:
@@ -233,156 +625,275 @@ export const BLOG_ARTICLES = [
     keywords:
       "National Girl Child Day, National Girl Child Day 2027, girl child day India, menstrual hygiene girls education, Wings of Hope",
     summary:
-      "Where National Girl Child Day comes from, why it still matters, and ways to mark 24 January that last longer than a post — including menstrual health and Wings of Hope.",
+      "Where National Girl Child Day comes from, why it still matters, and ways to celebrate 24 January meaningfully, including supporting girls' education and menstrual hygiene through Wings of Hope.",
     image: "/images/blog/national-girl-child-day-2027.png",
     imageAlt:
       "Indian schoolgirls learning together in a soft watercolor classroom scene for National Girl Child Day",
     sections: [
       {
         id: "section-1",
-        heading: "When is National Girl Child Day?",
+        heading: "When Is National Girl Child Day Celebrated?",
         paragraphs: [
-          "Every year on 24 January, schools put up posters, offices share a quote or two and social media fills with pictures of smiling girls in uniform. By the next morning, most of it is forgotten.",
-          "The day deserves better than that, because the problems it was created to fix have not gone away. This guide covers where National Girl Child Day comes from, why it still matters, and some ways to mark it that last longer than a post.",
-          "National Girl Child Day is observed in India every year on 24 January. In 2027 it falls on a Sunday, so many schools and offices will mark it on Friday 22 or Monday 25 January.",
+          "Every year on 24 January, schools hold special activities, offices share messages, and social media sees plenty of posts celebrating girls. But what happens once the day is over? Do these conversations lead to any real change in their lives?",
+          "National Girl Child Day is not just about celebrating girls for a day. It is a chance to look at the challenges many of them still face and ask what more can be done. Every girl should have the opportunity to complete her education, access proper healthcare, make her own decisions and choose the kind of future she wants.",
+          "India has made progress in improving education and support for girls, but there is still a long way to go. Financial problems force some girls to drop out of school. Others miss classes because of a lack of proper menstrual hygiene facilities. Early marriage, family pressure and limited access to opportunities can also affect their future.",
+          "National Girl Child Day is celebrated every year on 24 January in India.",
+          "In 2027, it falls on a Sunday. Schools, colleges, offices and community organisations may organise activities around the date, including awareness sessions, discussions, competitions and fundraising drives.",
+          "The purpose is to remind people that supporting girls should not be limited to one day. Their education, health, safety and equal opportunities need attention throughout the year.",
         ],
       },
       {
         id: "section-2",
-        heading: "History of National Girl Child Day",
+        heading: "National Girl Child Day History",
         paragraphs: [
-          "The Ministry of Women and Child Development started National Girl Child Day in 2008. The aim was simple: to get the country talking about the inequality girls face from birth, and to push for their rights to health, education, nutrition and safety.",
-          "It also sits close to another milestone. Beti Bachao Beti Padhao, the government's campaign to save and educate the girl child, was launched in January 2015, and the two are often observed together.",
+          "National Girl Child Day was first introduced in 2008 by the Ministry of Women and Child Development, Government of India. The idea behind starting this day was to bring attention to the challenges girls face while growing up. These include gender discrimination, unequal access to education, poor nutrition, early child marriage and concerns around their safety. It also encourages families and communities to give girls the same opportunities as boys, whether it is going to school, choosing a career or making decisions about their lives.",
+          "Another important initiative connected to this cause is Beti Bachao Beti Padhao, launched by the Government of India in January 2015. The campaign focuses on protecting the girl child and improving access to education. Together, these efforts highlight an important message: girls should have the freedom and support to grow up healthy, educated and independent.",
         ],
       },
       {
         id: "section-3",
-        heading: "The theme for 2027",
+        heading: "What Is the Theme of National Girl Child Day 2027?",
         paragraphs: [
-          "The Ministry usually announces a theme close to the day. We will add the 2027 theme here once it is official. Whatever the wording, past themes have come back to the same ideas: education, health, safety and equal opportunity for girls.",
+          "The official theme for National Girl Child Day 2027 has not yet been announced by the Ministry of Women and Child Development. The theme is generally shared closer to the date. Once announced, it will be added here.",
+          "Over the years, discussions around this day have focused on issues such as girls' education, health, safety, gender equality and equal opportunities. Whatever the theme may be in 2027, the larger message remains the same. Every girl should get a fair chance to decide what she wants to do with her life.",
         ],
       },
       {
         id: "section-4",
-        heading: "Why National Girl Child Day still matters",
+        heading: "Why Is National Girl Child Day Still Important?",
         paragraphs: [
-          "India has made real progress for girls. More are being born, more are going to school and more stay in school longer than a generation ago. But the gaps are still wide.",
-          "Fewer girls are born than nature would allow. The National Family Health Survey (NFHS-5, 2019-21) recorded a sex ratio at birth of 929 girls for every 1,000 boys. That is better than the 919 of five years earlier, but still short of the natural ratio.",
-          "Puberty is where many girls fall behind. This is the part of the story that gets talked about least. When a girl starts her periods, her schooling often starts to slip. Dasra's Spot On! report found that around 23% of girls in India drop out of school when they reach puberty, and that girls who stay can miss up to five days of school a month, about a fifth of the school year.",
-          "The reasons are practical and painfully ordinary:",
-        ],
-        list: [
-          "no pads, or no money to buy them,",
-          "no clean, private toilet at school,",
-          "fear of staining a uniform in front of the class,",
-          "and, most of all, silence. Many girls get their first period with no idea what is happening, and are then told to keep it hidden.",
+          "India has come a long way in improving opportunities for girls. More girls are attending schools, families are becoming more aware of their rights, and several government programmes are working towards their welfare. But there is still a gap between what girls deserve and what many of them experience.",
+          "Here are a few reasons why National Girl Child Day continues to be important.",
         ],
         subsections: [
           {
+            subheading: "1. Every Girl Deserves an Equal Chance at Birth",
             paragraphs: [
-              "A girl who misses five days a month falls behind. A girl who falls behind is easier to pull out of school. And a girl who leaves school at 13 or 14 is far more likely to be married early, with fewer choices for the rest of her life.",
-              "That is why menstrual health belongs on National Girl Child Day. Nobody can talk seriously about educating girls without talking about what happens to them every month.",
+              "Gender discrimination can begin even before a girl is born. In some families, the preference for a boy still affects how girls are treated. According to the National Family Health Survey (NFHS-5, 2019-21), India's sex ratio at birth was 929 girls for every 1,000 boys. Although this was an improvement from 919 in the previous survey, it also showed that gender imbalance remains a concern.",
+              "Every child deserves to be welcomed, regardless of whether it is a boy or a girl.",
+            ],
+          },
+          {
+            subheading: "2. Girls Should Not Have to Give Up Their Education",
+            paragraphs: [
+              "Education gives girls the confidence and skills to make their own decisions. It can help them find employment, become financially independent and have a stronger say in their future. Yet, not every girl gets to complete her schooling. Financial difficulties, household responsibilities, early marriage and a lack of support can force girls to leave school before completing their education.",
+              "Menstrual health is another issue that often gets overlooked.",
+            ],
+          },
+          {
+            subheading:
+              "3. Menstrual Hygiene Should Never Come in the Way of Education",
+            paragraphs: [
+              "For many girls, getting their first period can be confusing and uncomfortable, especially when nobody has explained what to expect. In some schools, girls do not have access to sanitary pads, clean toilets or a private space to manage their periods. Others worry about staining their uniforms or being teased by classmates. These may seem like small problems to someone who has never faced them, but they can make going to school difficult. Dasra's Spot On! Improving Menstrual Management in India report highlights the impact of menstruation on girls' education. It found that around 23% of girls drop out of school when they reach puberty.",
+              "The reasons are not always complicated:",
+            ],
+            list: [
+              "Some girls cannot afford sanitary pads every month.",
+              "School toilets may not have clean water, proper doors or disposal facilities.",
+              "Many girls do not receive correct information about periods.",
+              "Fear of embarrassment and teasing can make them uncomfortable attending classes.",
+            ],
+          },
+          {
+            paragraphs: [
+              "When a girl misses school regularly, she can struggle to keep up with her studies. Over time, this can affect her confidence and her chances of completing her education. That is why menstrual hygiene needs to be part of every conversation about girls' education. Giving girls access to period products, clean toilets and the right information can make a real difference.",
+            ],
+          },
+          {
+            subheading: "4. Girls Need Support to Make Their Own Choices",
+            paragraphs: [
+              "A girl's future should not be decided by her gender. She should be able to choose what she wants to study, which career she wants to pursue and when she wants to get married. However, early marriage, family pressure and social expectations can limit these choices. Supporting girls means listening to them, respecting their decisions and giving them the freedom to build a life on their own terms.",
             ],
           },
         ],
       },
       {
         id: "section-5",
-        heading: "How to celebrate National Girl Child Day meaningfully",
-        paragraphs: [],
+        heading: "How to Celebrate National Girl Child Day Meaningfully",
+        paragraphs: [
+          "You do not need a big event or a large budget to make National Girl Child Day meaningful. Even a small activity can help start an important conversation. Here are a few ways schools, offices, families and communities can take part.",
+        ],
         subsections: [
           {
-            subheading: "In schools",
+            subheading: "In Schools and Colleges",
             paragraphs: [
-              'Run a poster or drawing competition with a real question behind it. Instead of a generic slogan, ask students: "What stops a girl from coming to school?" The answers are often more honest than adults expect.',
-              "Hold a period talk for girls and boys. When boys understand periods, teasing drops and girls feel safer in class.",
-              "Check the basics. Does every girls' toilet have water, a lock and a bin? Is there a spare pad in the staff room for a girl who needs one? Small fixes keep girls in class. Invite a woman from the community who finished her education against the odds to speak to students.",
+              "Schools are a good place to start because children learn a lot from the conversations and activities around them.",
+              'Organise a drawing or poster competition: Instead of asking students to create another generic poster about girls\' empowerment, give them a question to think about: "What can we do to make school a better place for every girl?" Their answers may bring up issues that adults often overlook.',
+              "Talk openly about menstrual health: Arrange a session where girls and boys can learn about periods, menstrual hygiene and basic health. When boys understand menstruation, it becomes easier to reduce teasing and create a more comfortable environment for girls.",
+              "Check whether school facilities meet girls' needs: Take a look at the girls' toilets. Are they clean? Is there running water, a working lock and a dustbin? Are sanitary pads available when a student needs them? These basic facilities can make it easier for girls to attend school during their periods.",
+              "Invite women from the community to share their experiences: A woman who has completed her education despite financial or family challenges can inspire students in a way that textbooks sometimes cannot. Her story can show girls that their circumstances do not have to decide their future.",
             ],
           },
           {
-            subheading: "In offices and housing societies",
+            subheading: "In Offices and Housing Societies",
             paragraphs: [
-              "Skip the generic post and share one real story of a girl whose life changed because she stayed in school.",
-              "Collect for a cause, not just for a day. A fundraiser that keeps running past 24 January does far more than a one-time drive.",
-              "Talk about it at home. The most powerful thing a parent can tell a daughter is that periods are normal and nothing to hide.",
+              "You can also use National Girl Child Day to bring people together around a cause.",
+            ],
+            list: [
+              "Share stories of girls who have continued their education despite difficult circumstances.",
+              "Organise a small fundraiser to support girls' education or menstrual hygiene.",
+              "Encourage employees and residents to contribute sanitary products or other essential supplies through a verified organisation.",
+              "Arrange a discussion about the importance of educating girls and supporting their health.",
+              "Continue the activity beyond 24 January instead of treating it as a one-day celebration.",
+            ],
+          },
+          {
+            paragraphs: [
+              "A little effort from a group of people can go a long way when everyone works towards the same goal.",
+            ],
+          },
+          {
+            subheading: "At Home With Family",
+            paragraphs: [
+              "Some of the most important lessons about equality begin at home. Parents can encourage daughters to speak openly about their interests, studies and future plans. They can also make conversations about periods, health and personal safety a normal part of growing up. Boys should be included in these conversations too. Respecting girls and understanding their experiences should not be something they learn only when they grow older.",
             ],
           },
         ],
       },
       {
         id: "section-6",
-        heading: "National Girl Child Day quotes and messages",
+        heading: "National Girl Child Day Wishes, Quotes and Messages",
         paragraphs: [
-          "If you want something to share, here are a few lines you are free to use:",
+          "Looking for a few simple lines to share on social media, school notice boards or awareness campaigns? Here are some original messages you can use.",
         ],
         list: [
-          '"Keep her in school today, and she will choose her own tomorrow."',
-          '"A girl who knows her body knows her worth."',
-          '"Periods are not a reason to miss school. Silence is."',
-          '"Educate a girl, and she will lift a whole family with her."',
-          '"She does not need protection from the world. She needs a fair chance in it."',
+          '"Give her the chance to learn today, and let her decide tomorrow."',
+          '"Every girl deserves an education, a healthy childhood and the freedom to dream."',
+          '"Periods should never be the reason a girl misses school."',
+          '"When a girl gets the chance to study, the whole family benefits."',
+          '"Her dreams deserve the same support as anyone else\'s."',
+          '"A girl\'s future should be shaped by her choices, not limited by society."',
+          '"Let girls grow with confidence, knowledge and the freedom to be themselves."',
         ],
       },
       {
         id: "section-7",
-        heading: "One practical way to help: Wings of Hope",
+        heading: "How Wings of Hope Supports Girls' Health Education",
         paragraphs: [
-          "Wings of Hope is an initiative of Joint Women's Programme (JWP) that works on exactly this problem, across India.",
-          "It gives girls free reusable cloth pads, each of which lasts one to three years, so a girl's period no longer decides whether she goes to school. The pads are stitched by women from marginalised communities, who earn a respectable livelihood from the work. Alongside the pads, Wings of Hope runs menstrual and mental health sessions in schools and communities, so girls understand their bodies and stop feeling ashamed of them.",
-          "The aim is not just a pad. It is a girl who finishes school, goes on to a career, earns her own income and stands as an equal at home.",
+          "One way to make National Girl Child Day meaningful is to support organisations working on the everyday challenges girls face.",
+          "Wings of Hope, an initiative of Joint Women's Programme (JWP), works to improve menstrual health and support girls in schools and communities across India. For many girls, managing periods is not easy. The cost of sanitary pads, a lack of proper facilities and limited awareness can make their school experience difficult.",
+          "Wings of Hope works to address these challenges through a combination of menstrual hygiene support and education.",
+          "Here's how the initiative makes a difference:",
+        ],
+        subsections: [
+          {
+            subheading: "Free reusable cloth pads for girls",
+            paragraphs: [
+              "The initiative provides reusable cloth pads free of cost to girls who need them. Each pad can last around one to three years with proper care, helping reduce the need to buy disposable pads every month.",
+            ],
+          },
+          {
+            subheading: "Menstrual health education",
+            paragraphs: [
+              "Girls take part in sessions where they learn about periods, personal hygiene and how to manage their menstrual health. These conversations help them understand their bodies and feel more comfortable asking questions.",
+            ],
+          },
+          {
+            subheading: "Mental health awareness",
+            paragraphs: [
+              "The programme also includes mental health sessions in schools and communities. This gives girls a space to talk about their feelings, concerns and experiences.",
+            ],
+          },
+          {
+            subheading: "Supporting women through employment",
+            paragraphs: [
+              "The reusable pads are stitched by women from marginalised communities, giving them an opportunity to earn an income through their work. This creates an impact beyond menstrual products. Girls receive support to manage their periods, while women involved in making the pads get an opportunity to earn a livelihood.",
+              "The larger aim is simple: a girl should not have to miss school because she cannot manage her period. She should be able to complete her education, explore career opportunities and make her own decisions.",
+            ],
+          },
         ],
       },
       {
         id: "section-8",
-        heading: "Become a Cause Champion this National Girl Child Day",
+        heading:
+          "Become a Cause Champion for Wings of Hope This National Girl Child Day",
         paragraphs: [
-          "The most useful thing you can do on 24 January is something that keeps going after it.",
-          "Start a fundraiser for Wings of Hope on The Giving Circle. Pledge an amount you would like to raise, then share your page with friends, family and colleagues. Every rupee helps put pads made by women into the hands of girls who need them. There is no financial liability on you if you do not reach your pledge.",
-          "Donations go directly to the partner NGO through the NGO's own payment gateway and into the NGO's own bank account, and because JWP is registered under 80G, donors can claim a tax deduction if they file under the old tax regime.",
+          "Reading about a problem is one thing. Taking a small step to help solve it is another.",
+          "This National Girl Child Day, you can support Wings of Hope by becoming a Cause Champion on The Giving Circle.",
+          "As a Cause Champion, you can start your own fundraiser, decide how much you would like to raise and share your fundraising page with friends, family members and colleagues.",
+          "You do not need to contribute the entire amount yourself. You can bring people together and encourage them to support the cause. The money raised helps provide menstrual hygiene support and education to girls who need it.",
+          "There is no financial liability on you if you do not reach your fundraising pledge. Donations are made directly to the partner NGO through its own payment gateway and go into the NGO's bank account.",
+          "JWP is also registered under Section 80G, which means eligible donors can claim a tax deduction, subject to applicable conditions and the tax regime they follow.",
+          "Your effort does not have to end on 24 January. Even after National Girl Child Day is over, your fundraiser can continue supporting girls who need menstrual health resources and education.",
+          "Start a fundraiser for Wings of Hope on The Giving Circle and encourage more people to be part of the change.",
         ],
       },
       {
         id: "section-9",
-        heading: "Quick answers",
+        heading: "A Girl's Future Should Not Depend on Her Circumstances",
+        paragraphs: [
+          "National Girl Child Day gives us a reason to pause and think about what girls around us really need.",
+          "A poster or social media message can spread awareness, but real change happens when girls have access to education, proper healthcare, menstrual hygiene products and the freedom to make their own choices.",
+          "Sometimes, the difference starts with something as simple as providing a reusable pad, answering a girl's question about her first period or making sure she has a clean toilet at school. This 24 January, take a step that continues to matter even after the day is over. Support Wings of Hope, become a Cause Champion and help more girls stay healthy, confident and in school.",
+          "Because every girl deserves the chance to build her own future.",
+        ],
+      },
+      {
+        id: "section-10",
+        heading: "FAQ About National Girl Child Day",
         paragraphs: [],
         faqs: [
           {
-            question: "When is National Girl Child Day celebrated?",
-            answer: "Every year on 24 January.",
+            question: "When is National Girl Child Day celebrated in India?",
+            answer:
+              "National Girl Child Day is celebrated every year on 24 January. In 2027, it falls on a Sunday.",
           },
           {
             question: "Who started National Girl Child Day?",
             answer:
-              "The Ministry of Women and Child Development, Government of India, in 2008.",
+              "The Ministry of Women and Child Development, Government of India, started National Girl Child Day in 2008 to raise awareness about the rights and challenges of girls.",
           },
           {
             question: "What is the theme of National Girl Child Day 2027?",
             answer:
-              "The Ministry announces it close to the day. This page will be updated once it is official.",
+              "The official theme for 2027 has not yet been announced. It is generally shared by the Ministry closer to the celebration date.",
           },
           {
             question:
               "What is the difference between National Girl Child Day and International Day of the Girl Child?",
             answer:
-              "National Girl Child Day is India's own observance on 24 January. International Day of the Girl Child is observed worldwide on 11 October, as declared by the United Nations.",
+              "National Girl Child Day is an Indian observance celebrated on 24 January. International Day of the Girl Child is observed worldwide on 11 October, following a United Nations initiative.",
           },
           {
-            question: "Why is menstrual health linked to girls' education?",
+            question:
+              "Why is menstrual hygiene important for girls' education?",
             answer:
-              "Without pads, clean toilets and accurate information, many girls miss days of school every month, and around 23% drop out when they reach puberty, according to Dasra's Spot On! report.",
+              "Without access to sanitary pads, clean toilets and correct information, girls may find it difficult to attend school during their periods. Better menstrual hygiene facilities and awareness can help girls attend classes regularly and continue their education.",
           },
           {
-            question: "How can I help on National Girl Child Day?",
+            question: "How can I support girls on National Girl Child Day?",
             answer:
-              "Start a fundraiser for a cause that keeps girls in school, such as Wings of Hope, and talk openly about periods at home and at school.",
+              "You can support girls by promoting education, talking openly about menstrual health, helping provide sanitary products or supporting organisations working for girls' welfare. You can also start a fundraiser for Wings of Hope through The Giving Circle.",
+          },
+          {
+            question: "What does Wings of Hope do for girls?",
+            answer:
+              "Wings of Hope, an initiative of Joint Women's Programme, provides free reusable cloth pads and menstrual health education to girls. It also conducts mental health awareness sessions and supports women from marginalised communities through pad-making work.",
           },
         ],
       },
       {
-        id: "section-10",
+        id: "section-11",
         heading: "Sources",
-        paragraphs: [
-          "Sources: Ministry of Women and Child Development and Press Information Bureau, National Girl Child Day; National Family Health Survey (NFHS-5, 2019-21), Ministry of Health and Family Welfare; Dasra, Spot On! Improving Menstrual Management in India; United Nations, International Day of the Girl Child.",
+        paragraphs: [],
+        links: [
+          {
+            label:
+              "Ministry of Women and Child Development, Government of India",
+            href: "http://wcd.gov.in/",
+          },
+          {
+            label: "Press Information Bureau (PIB)",
+            href: "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+          },
+          {
+            label: "National Family Health Survey (NFHS-5), 2019-21",
+            href: "https://www.nfhsiips.in/nfhsuser/index.php",
+          },
+          {
+            label: "United Nations - International Day of the Girl Child",
+            href: "https://www.un.org/en/observances/girl-child-day",
+          },
         ],
       },
     ],

@@ -359,6 +359,10 @@ export default async function BlogArticlePage({
                 "list" in section && Array.isArray(section.list)
                   ? section.list
                   : null;
+              const links =
+                "links" in section && Array.isArray(section.links)
+                  ? (section.links as readonly { label: string; href: string }[])
+                  : null;
               const subsections =
                 "subsections" in section && Array.isArray(section.subsections)
                   ? section.subsections
@@ -405,6 +409,26 @@ export default async function BlogArticlePage({
                           className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7`}
                         >
                           {item}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+
+                  {links ? (
+                    <ul className="mt-4 flex list-disc flex-col gap-2.5 pl-5">
+                      {links.map((item) => (
+                        <li
+                          key={item.href}
+                          className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7`}
+                        >
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-circle underline underline-offset-2 transition-opacity hover:opacity-80"
+                          >
+                            {item.label}
+                          </a>
                         </li>
                       ))}
                     </ul>
