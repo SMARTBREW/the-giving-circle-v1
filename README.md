@@ -14,7 +14,7 @@ Warm, transparent, community-driven. Prefer “we / our circle / together” ove
 
 ## Product language
 
-Use these terms in copy, APIs, and UI we build from Figma:
+Use these terms in copy, APIs, and UI we build
 
 | Use | Avoid |
 |-----|--------|
