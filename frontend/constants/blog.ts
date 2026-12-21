@@ -51,7 +51,7 @@ export const BLOG_ARTICLES = [
     keywords:
       "Reusable Cloth Pads, washable cloth pads, how to wash cloth pads, cloth menstrual pads care, reusable sanitary pads India",
     summary:
-      "A practical guide to wearing, rinsing, washing, drying, and storing reusable cloth pads, plus common mistakes to avoid and answers to everyday questions.",
+      "Reusable Cloth Pads are an alternative to regular sanitary pads. You can wear one inside your underwear and change it whenever it feels full or uncomfortable. Once removed, rinse it with cold water, wash it with a mild detergent and leave it to dry completely before using it again.",
     image: "/images/blog/reusable-cloth-pads-care-guide.png",
     imageAlt:
       "Folded reusable cloth pads, a drawstring cotton pouch, a bowl of water and a bar of soap on a sunlit wooden sill, with pads drying on a line outside the window",
@@ -60,7 +60,6 @@ export const BLOG_ARTICLES = [
         id: "section-1",
         heading: "Introduction",
         paragraphs: [
-          "Reusable Cloth Pads are an alternative to regular sanitary pads. You can wear one inside your underwear and change it whenever it feels full or uncomfortable. Once removed, rinse it with cold water, wash it with a mild detergent and leave it to dry completely before using it again.",
           "Every month, a disposable pad gets used for a few hours, wrapped in newspaper and thrown away. Multiply that across India, and you get one of the country's quietest waste problems. The Menstrual Health Alliance India estimates that around 12.3 billion disposable pads are thrown away in India every year, roughly 1,13,000 tonnes of menstrual waste, most of it ending up in landfills or open dumps.",
           "Reusable Cloth Pads offer a simple alternative to disposable pads. They are made from soft, absorbent fabric and cotton cloth, and you can wash and reuse them for several months or even years. They are available in different sizes and thicknesses, making it easier to find one that suits your menstrual flow. They can also save money over time and reduce the amount of waste entering landfills.",
           "However, switching to reusable pads comes with a little learning. You need to know when to change them, how to wash them properly and how to dry and store them before the next use.",
@@ -256,15 +255,31 @@ export const BLOG_ARTICLES = [
       {
         id: "section-9",
         heading: "Start a Fundraiser. Help Girls Stay in School.",
+        paragraphs: [],
+        cta: {
+          heading: "Start a Fundraiser. Help Girls Stay in School.",
+          body: "Bring your friends and family together to support menstrual health education.",
+          primary: {
+            label: "Become a Cause Champion",
+            href: "/champion/apply",
+          },
+          secondary: {
+            label: "Support the Campaign",
+            href: "/contact",
+          },
+        },
+      },
+      {
+        id: "section-10",
+        heading: "Conclusion",
         paragraphs: [
-          "Bring your friends and family together to support menstrual health education.",
           "Giving a girl a packet of sanitary pads doesn't solve every problem she may face during her period. She may not know how to use a cloth pad or wash it after use. Some girls don't even have a clean, private place to change their pads.",
-          "The Giving Circle supports girls through its Wings of Hope campaign. Girls receive reusable sanitary pads and have the opportunity to learn about menstruation and personal hygiene. This program provides a safe space for them to discuss topics they might feel too shy to ask about at home or school.",
+          "The Giving Circle supports girls through its [Wings of Hope campaign](/causes/wings-of-hope/). Girls receive reusable sanitary pads and have the opportunity to learn about menstruation and personal hygiene. This program provides a safe space for them to discuss topics they might feel too shy to ask about at home or school.",
           "A cloth pad may work well for one girl but not for another. Every girl should have the freedom to choose what she feels comfortable using. She also needs clean water, a toilet and a safe place to wash and dry her pads.",
         ],
       },
       {
-        id: "section-10",
+        id: "section-11",
         heading: "FAQ",
         paragraphs: [],
         faqs: [
@@ -328,7 +343,7 @@ export const BLOG_ARTICLES = [
     keywords:
       "80G donation limit, tax deduction under 80g, 80g deduction under income tax, donation under 80g, section 80g of income tax act",
     summary:
-      "Understand the 80G donation limit for the 2026-27 tax year, what changed under Section 133 of the Income-tax Act, 2025, how much you actually save, and how to claim it.",
+      "Understand the 80G donation limit, 50% or 100% tax deductions, how to claim them, and how much you can save. Become a Cause Champion and make a difference.",
     image: "/images/blog/80g-donation-limits-claim-save.png",
     imageAlt:
       "Soft watercolor desk by a window with notebook, plant, and schoolgirls reading outside, for an 80G giving guide",
@@ -541,6 +556,19 @@ export const BLOG_ARTICLES = [
       },
       {
         id: "section-14",
+        heading: "Start a Fundraiser for Wings of Hope",
+        paragraphs: [],
+        cta: {
+          heading: "Start a Fundraiser for Wings of Hope",
+          body: "Bring your friends, family members and colleagues together to support girls' education and menstrual health.",
+          primary: {
+            label: "Start a fundraiser for Wings of Hope",
+            href: "/causes/wings-of-hope/",
+          },
+        },
+      },
+      {
+        id: "section-15",
         heading: "Conclusion",
         paragraphs: [
           "Understanding the 80G donation limit helps you make an informed decision before contributing. Check the organisation's approval, know the deduction percentage, use an eligible payment method and keep your donation certificate.",
@@ -548,7 +576,7 @@ export const BLOG_ARTICLES = [
         ],
       },
       {
-        id: "section-15",
+        id: "section-16",
         heading: "Frequently Asked Questions About the 80G Donation Limit",
         paragraphs: [],
         faqs: [
@@ -625,18 +653,23 @@ export const BLOG_ARTICLES = [
     keywords:
       "National Girl Child Day, National Girl Child Day 2027, girl child day India, menstrual hygiene girls education, Wings of Hope",
     summary:
-      "Where National Girl Child Day comes from, why it still matters, and ways to celebrate 24 January meaningfully, including supporting girls' education and menstrual hygiene through Wings of Hope.",
+      "Every year on 24 January, schools hold special activities, offices share messages, and social media sees plenty of posts celebrating girls. But what happens once the day is over? Do these conversations lead to any real change in their lives?",
     image: "/images/blog/national-girl-child-day-2027.png",
     imageAlt:
       "Indian schoolgirls learning together in a soft watercolor classroom scene for National Girl Child Day",
     sections: [
       {
+        id: "intro",
+        heading: "",
+        paragraphs: [
+          "National Girl Child Day is not just about celebrating girls for a day. It is a chance to look at the challenges many of them still face and ask what more can be done. Every girl should have the opportunity to complete her education, access proper healthcare, make her own decisions and choose the kind of future she wants.",
+          "India has made progress in improving education and support for girls, but there is still a long way to go. Financial problems force some girls to drop out of school. Others miss classes because of a lack of proper menstrual hygiene facilities. Early marriage, family pressure and limited access to opportunities can also affect their future.",
+        ],
+      },
+      {
         id: "section-1",
         heading: "When Is National Girl Child Day Celebrated?",
         paragraphs: [
-          "Every year on 24 January, schools hold special activities, offices share messages, and social media sees plenty of posts celebrating girls. But what happens once the day is over? Do these conversations lead to any real change in their lives?",
-          "National Girl Child Day is not just about celebrating girls for a day. It is a chance to look at the challenges many of them still face and ask what more can be done. Every girl should have the opportunity to complete her education, access proper healthcare, make her own decisions and choose the kind of future she wants.",
-          "India has made progress in improving education and support for girls, but there is still a long way to go. Financial problems force some girls to drop out of school. Others miss classes because of a lack of proper menstrual hygiene facilities. Early marriage, family pressure and limited access to opportunities can also affect their future.",
           "National Girl Child Day is celebrated every year on 24 January in India.",
           "In 2027, it falls on a Sunday. Schools, colleges, offices and community organisations may organise activities around the date, including awareness sessions, discussions, competitions and fundraising drives.",
           "The purpose is to remind people that supporting girls should not be limited to one day. Their education, health, safety and equal opportunities need attention throughout the year.",

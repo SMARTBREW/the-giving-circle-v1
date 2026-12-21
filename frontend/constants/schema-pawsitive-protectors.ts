@@ -76,7 +76,7 @@ export const PAWSITIVE_PROTECTORS_WEBPAGE_SCHEMA = {
   "@type": "WebPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: "Pawsitive Protectors: Animal Welfare NGO | The Giving Circle",
+  name: "Donate to Pawsitive Protectors | Verified animal welfare NGO",
   description:
     "Support Pawsitive Protectors, a dedicated animal welfare NGO working for street animal welfare and dog rescue. Donate to our animal shelter today.",
   inLanguage: "en-IN",

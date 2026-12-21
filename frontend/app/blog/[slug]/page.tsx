@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CldImage from "@/components/cld-image";
 import Link from "next/link";
+import CtaButton from "@/components/cta-button";
 import { notFound } from "next/navigation";
 import FadeInSection from "@/components/fade-in-section";
 import PhotoCtaBand from "@/components/photo-cta-band";
@@ -28,6 +29,44 @@ function blogOgImageUrl(image?: string): string {
     return `https://www.thegivingcircle.in${image}`;
   }
   return image;
+}
+
+const INLINE_LINK_RE = /\[([^\]]+)\]\(([^)]+)\)/g;
+
+function renderInlineLinks(text: string) {
+  if (!text.includes("](")) return text;
+  const parts: (string | React.ReactNode)[] = [];
+  let lastIndex = 0;
+  for (const match of text.matchAll(INLINE_LINK_RE)) {
+    const start = match.index ?? 0;
+    if (start > lastIndex) parts.push(text.slice(lastIndex, start));
+    const [, label, href] = match;
+    const isExternal = href.startsWith("http");
+    parts.push(
+      isExternal ? (
+        <a
+          key={`${start}-${href}`}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-circle underline underline-offset-2 transition-opacity hover:opacity-80"
+        >
+          {label}
+        </a>
+      ) : (
+        <Link
+          key={`${start}-${href}`}
+          href={href}
+          className="font-semibold text-circle underline underline-offset-2 transition-opacity hover:opacity-80"
+        >
+          {label}
+        </Link>
+      ),
+    );
+    lastIndex = start + match[0].length;
+  }
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex));
+  return parts;
 }
 
 export function generateStaticParams() {
@@ -347,6 +386,51 @@ export default async function BlogArticlePage({
           <div className="min-w-0 w-full">
             {article.sections.map((section, index) => {
               const sec = section as { id?: string; heading: string };
+              const cta =
+                "cta" in section && section.cta
+                  ? (section.cta as {
+                      heading: string;
+                      body: string;
+                      primary: { label: string; href: string };
+                      secondary?: { label: string; href: string };
+                    })
+                  : null;
+              if (cta) {
+                return (
+                  <FadeInSection
+                    key={section.heading || `cta-${index}`}
+                    className="scroll-mt-28 border-b border-[#00000014] py-8 first:pt-0 last:border-b-0 last:pb-0 sm:py-10"
+                  >
+                    <div className="tgc-card bg-off-white px-6 py-8 text-center sm:px-10 sm:py-10">
+                      <h2 className="font-georgia text-[1.375rem] font-bold leading-8 tracking-normal text-heading sm:text-[1.5rem] sm:leading-9 md:text-[1.75rem] md:leading-10">
+                        {cta.heading}
+                      </h2>
+                      <p
+                        className={`${SEGOE_UI_CLASS} mx-auto mt-3 max-w-[38rem] text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7`}
+                      >
+                        {cta.body}
+                      </p>
+                      <div className="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                        <CtaButton
+                          href={cta.primary.href}
+                          className="h-12 px-6 text-[0.9375rem] sm:px-7"
+                        >
+                          {cta.primary.label}
+                        </CtaButton>
+                        {cta.secondary ? (
+                          <CtaButton
+                            href={cta.secondary.href}
+                            variant="outline"
+                            className="h-12 px-6 text-[0.9375rem] sm:px-7"
+                          >
+                            {cta.secondary.label}
+                          </CtaButton>
+                        ) : null}
+                      </div>
+                    </div>
+                  </FadeInSection>
+                );
+              }
               const primaryId =
                 sec.id ||
                 sec.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -386,9 +470,11 @@ export default async function BlogArticlePage({
                     <span id={sectionIndexId} className="relative -top-28 block invisible" />
                   ) : null}
 
-                  <h2 className="font-georgia text-[1.375rem] font-bold leading-8 tracking-normal text-heading sm:text-[1.5rem] sm:leading-9 md:text-[1.75rem] md:leading-10">
-                    {section.heading}
-                  </h2>
+                  {section.heading ? (
+                    <h2 className="font-georgia text-[1.375rem] font-bold leading-8 tracking-normal text-heading sm:text-[1.5rem] sm:leading-9 md:text-[1.75rem] md:leading-10">
+                      {section.heading}
+                    </h2>
+                  ) : null}
                   {section.paragraphs.length > 0 ? (
                     <div className="mt-4 flex flex-col gap-4">
                       {section.paragraphs.map((para) => (
@@ -396,7 +482,7 @@ export default async function BlogArticlePage({
                           key={para.slice(0, 48)}
                           className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-normal leading-6 tracking-normal text-subhead sm:text-[1rem] sm:leading-7 lg:text-[1.0625rem] lg:leading-8`}
                         >
-                          {para}
+                          {renderInlineLinks(para)}
                         </p>
                       ))}
                     </div>

@@ -267,11 +267,11 @@ export default function CausePageSupport({
                       index > 0 ? "mt-4 border-t border-line pt-4 sm:mt-5 sm:pt-5" : ""
                     }
                   >
-                    <p
+                    <h3
                       className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-bold leading-5 tracking-normal text-heading sm:text-[1rem] sm:leading-6`}
                     >
                       {item.title}
-                    </p>
+                    </h3>
                     <p
                       className={`${SEGOE_UI_CLASS} mt-1.5 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead sm:text-[0.875rem] sm:leading-6`}
                     >

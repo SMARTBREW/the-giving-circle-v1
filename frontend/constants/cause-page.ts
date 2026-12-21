@@ -14,12 +14,16 @@ import {
 } from "./guardians-of-the-green";
 import {
   PAWSITIVE_PROTECTORS_ABOUT,
+  PAWSITIVE_PROTECTORS_ADDON,
   PAWSITIVE_PROTECTORS_CTA,
+  PAWSITIVE_PROTECTORS_EXPLORE,
   PAWSITIVE_PROTECTORS_FAQS,
   PAWSITIVE_PROTECTORS_HERO,
   PAWSITIVE_PROTECTORS_HOW,
   PAWSITIVE_PROTECTORS_IMPACT,
   PAWSITIVE_PROTECTORS_LEARN,
+  PAWSITIVE_PROTECTORS_MOMENTS,
+  PAWSITIVE_PROTECTORS_PARTNER_ABOUT,
   PAWSITIVE_PROTECTORS_SUPPORT,
   PAWSITIVE_PROTECTORS_THEORY,
   PAWSITIVE_PROTECTORS_VETTING,
@@ -976,9 +980,34 @@ const PEHLI_PAGE: CausePageContent = {
   explore: visibleExplore(PEHLI_CLASS_EXPLORE),
 };
 
+const PAWSITIVE_PAGE: CausePageContent = {
+  hero: {
+    ...PAWSITIVE_PROTECTORS_HERO,
+    campaignLogo: { src: PAWSITIVE_PROTECTORS_HERO.campaignLogo.src },
+    media: { ...PAWSITIVE_PROTECTORS_HERO.media },
+  },
+  addon: PAWSITIVE_PROTECTORS_ADDON,
+  about: PAWSITIVE_PROTECTORS_ABOUT,
+  theory: PAWSITIVE_PROTECTORS_THEORY,
+  how: PAWSITIVE_PROTECTORS_HOW,
+  voices: PAWSITIVE_PROTECTORS_VOICES,
+  voicesAfterImpact: true,
+  ctaAfterVoices: true,
+  support: PAWSITIVE_PROTECTORS_SUPPORT,
+  partnerAbout: PAWSITIVE_PROTECTORS_PARTNER_ABOUT,
+  vetting: PAWSITIVE_PROTECTORS_VETTING,
+  moments: PAWSITIVE_PROTECTORS_MOMENTS,
+  impact: PAWSITIVE_PROTECTORS_IMPACT,
+  learn: PAWSITIVE_PROTECTORS_LEARN,
+  faqs: PAWSITIVE_PROTECTORS_FAQS,
+  cta: PAWSITIVE_PROTECTORS_CTA,
+  explore: visibleExplore(PAWSITIVE_PROTECTORS_EXPLORE),
+};
+
 const CAUSE_PAGE_OVERRIDES: Partial<Record<string, CausePageContent>> = {
   "wings-of-hope": WINGS_PAGE,
   "pehli-class": PEHLI_PAGE,
+  "pawsitive-protectors": PAWSITIVE_PAGE,
   "community-forest-governance": GUARDIANS_PAGE,
 };
 
@@ -990,28 +1019,6 @@ export function getCausePageContent(causeId: string): CausePageContent | undefin
   if (!cause) return undefined;
 
   const draft = buildCausePageDraft(cause);
-
-  // Pawsitive: filled sections on the shared template; remaining sections from draft data.
-  if (causeId === "pawsitive-protectors") {
-    return {
-      ...draft,
-      hero: {
-        ...PAWSITIVE_PROTECTORS_HERO,
-        campaignLogo: { src: PAWSITIVE_PROTECTORS_HERO.campaignLogo.src },
-        media: { ...PAWSITIVE_PROTECTORS_HERO.media },
-      },
-      about: PAWSITIVE_PROTECTORS_ABOUT,
-      theory: PAWSITIVE_PROTECTORS_THEORY,
-      how: PAWSITIVE_PROTECTORS_HOW,
-      voices: PAWSITIVE_PROTECTORS_VOICES,
-      support: PAWSITIVE_PROTECTORS_SUPPORT,
-      vetting: PAWSITIVE_PROTECTORS_VETTING,
-      impact: PAWSITIVE_PROTECTORS_IMPACT,
-      learn: PAWSITIVE_PROTECTORS_LEARN,
-      faqs: PAWSITIVE_PROTECTORS_FAQS,
-      cta: PAWSITIVE_PROTECTORS_CTA,
-    };
-  }
 
   // Bowls of Hope: filled sections on the shared template; remaining sections from draft data.
   if (causeId === "bowls-of-hope") {

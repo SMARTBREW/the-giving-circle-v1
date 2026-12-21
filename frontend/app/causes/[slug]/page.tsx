@@ -136,7 +136,7 @@ const CAUSE_SEO: Record<string, CauseSeo> = {
     },
   },
   "pawsitive-protectors": {
-    title: "Pawsitive Protectors: Animal Welfare NGO | The Giving Circle",
+    title: "Donate to Pawsitive Protectors | Verified animal welfare NGO",
     description:
       "Support Pawsitive Protectors, a dedicated animal welfare NGO working for street animal welfare and dog rescue. Donate to our animal shelter today.",
     keywords:

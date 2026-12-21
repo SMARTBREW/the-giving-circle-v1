@@ -69,13 +69,13 @@ export const PEHLI_CLASS_ADDON = {
   title: "Why Many Children in Noida Are Still Out of School",
   body: "Every child deserves the chance to go to school, learn and grow in a safe environment. As a child education NGO in Noida, we work to make this possible for children who have limited access to education. Going to school also helps protect children from risks such as child labour, early marriage and abuse. However, for many children from low-income families in Noida, getting into a school is not always easy. Missing documents, financial problems and admission requirements can keep them away from the classroom.",
   left: {
-    src: null as string | null,
-    alt: "Children kept out of school by missing documents and admission barriers",
+    src: "/images/causes/pehli-class/pehli-addon-problem.jpg" as string | null,
+    alt: "A barefoot boy sitting on the roadside beside a tea vendor's bag instead of being in school",
     caption: "The problem",
   },
   right: {
-    src: null as string | null,
-    alt: "Children supported into school through PehliClass bridge classes and admission help",
+    src: "/images/causes/pehli-class/pehli-addon-solution.jpg" as string | null,
+    alt: "A girl in a green JWP Mera Sahara uniform at the centre, on her way into school",
     caption: "The solution",
   },
 } as const;

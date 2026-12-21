@@ -110,6 +110,7 @@ export const PAWSITIVE_PROTECTORS_THEORY = {
 } as const;
 
 export const PAWSITIVE_PROTECTORS_HOW = {
+  muted: true,
   eyebrow: "How This Cause Works",
   title: "Vaccinate. Protect. Educate.",
   body: "Three things the Animal Care team does in every neighbourhood Pawsitive Protectors reaches.",
@@ -417,9 +418,67 @@ export const PAWSITIVE_PROTECTORS_LEARN = {
   videos: [] as const,
 } as const;
 
+export const PAWSITIVE_PROTECTORS_ADDON = {
+  title: "[Add-on title]",
+  body: "[Add-on body copy.]",
+  left: {
+    src: null as string | null,
+    alt: "[Problem image description]",
+    caption: "The problem",
+  },
+  right: {
+    src: null as string | null,
+    alt: "[Solution image description]",
+    caption: "The solution",
+  },
+} as const;
+
+export const PAWSITIVE_PROTECTORS_PARTNER_ABOUT = {
+  title: "About Animal Care",
+  eyebrow: "",
+  paragraphs: ["[About Animal Care paragraph.]"] as const,
+  imageSrc: null as string | null,
+  imageAlt: "[Founder portrait description]",
+  imageSide: "left" as const,
+} as const;
+
+export const PAWSITIVE_PROTECTORS_MOMENTS = {
+  eyebrow: "",
+  title: "Turn Special Moments Into Lasting Change",
+  subtitle:
+    "Celebrate a milestone, honour a memory, or mark a special day by making a difference that lasts.",
+} as const;
+
+export const PAWSITIVE_PROTECTORS_EXPLORE = {
+  eyebrow: "More Live Causes",
+  title: "Become a Champion for a Meaningful Cause and Make a Lasting Difference",
+  body: "Other social causes you would like to support to drive positive change",
+  causes: [
+    {
+      id: "wings-of-hope",
+      title: "Wings of Hope",
+      meta: "Girl menstrual hygiene & health education · By JWP",
+      photoLabel: "Wings of Hope photo",
+    },
+    {
+      id: "pehli-class",
+      title: "PehliClass",
+      meta: "Education · By JWP",
+      photoLabel: "PehliClass photo",
+    },
+    {
+      id: "community-forest-governance",
+      title: "Guardians of the Green",
+      meta: "Forest Rights · By ICFG",
+      photoLabel: "Guardians of the Green photo",
+    },
+  ] as const,
+} as const;
+
 export const PAWSITIVE_PROTECTORS_CTA = {
   title: "Ready to Lead Your Circle?",
   body: "Become a Cause Champion for Pawsitive Protectors, bring your circle together, and help build rabies-free neighbourhoods.",
+  layout: "stack" as const,
   primary: {
     label: "Be a Cause Champion",
     href: "/become-a-cause-champion/",

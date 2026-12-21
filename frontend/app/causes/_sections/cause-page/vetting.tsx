@@ -282,11 +282,11 @@ export default function CausePageVetting({
         <div className="bg-[rgba(2,147,140,0.08)] px-4 py-3 sm:px-5 sm:py-3.5 md:px-6 lg:px-7">
           {footerAsHeading ? (
             <div>
-              <p
+              <h3
                 className={`${SEGOE_UI_CLASS} text-[0.875rem] font-bold leading-5 tracking-normal text-heading sm:text-[0.9375rem] sm:leading-5`}
               >
                 {goodToKnowTitle}
-              </p>
+              </h3>
               <p
                 className={`${SEGOE_UI_CLASS} mt-1.5 text-[0.75rem] font-normal leading-4 tracking-normal text-subhead sm:mt-2 sm:text-[0.8125rem] sm:leading-5`}
               >

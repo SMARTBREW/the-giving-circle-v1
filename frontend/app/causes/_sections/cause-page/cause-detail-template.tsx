@@ -27,16 +27,17 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
   const voicesAfterImpact = hasVoices && Boolean(content.voicesAfterImpact);
   const voicesLate = hasVoices && !voicesEarly && !voicesAfterImpact;
   /**
-   * Pehli (voicesAfterImpact): Success Stories is alternate, then CTA+FAQ share white.
-   * Flip the howMuted chain above so neighbours still alternate.
+   * Pehli (voicesAfterImpact): Impact is alternate, Success Stories is white,
+   * Moments is alternate, then CTA+FAQ share white.
    */
   const pehliBand = voicesAfterImpact;
+  const momentsAfterVoices = Boolean(content.moments) && pehliBand;
   const voices = hasVoices ? (
     <CausePageVoices
       content={content.voices}
       tone={
         pehliBand
-          ? "alternate"
+          ? "white"
           : howMuted
             ? "alternate"
             : voicesEarly
@@ -83,16 +84,10 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
               : "white"
         }
       />
-      {content.moments ? (
+      {content.moments && !momentsAfterVoices ? (
         <MomentsSection
           id="special-moments"
-          className={
-            pehliBand
-              ? "bg-alternate"
-              : howMuted
-                ? "bg-white"
-                : "bg-alternate"
-          }
+          className={howMuted ? "bg-white" : "bg-alternate"}
           eyebrow={content.moments.eyebrow}
           title={content.moments.title}
           subtitle={content.moments.subtitle}
@@ -103,13 +98,22 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
         content={content.impact}
         tone={
           pehliBand
-            ? "white"
+            ? "alternate"
             : howMuted || !voicesEarly
               ? "white"
               : "alternate"
         }
       />
       {voicesAfterImpact ? voices : null}
+      {content.moments && momentsAfterVoices ? (
+        <MomentsSection
+          id="special-moments"
+          className="bg-alternate"
+          eyebrow={content.moments.eyebrow}
+          title={content.moments.title}
+          subtitle={content.moments.subtitle}
+        />
+      ) : null}
       {content.ctaAfterVoices ? (
         <CausePageCtaBanner cta={content.cta} tone="white" />
       ) : null}
