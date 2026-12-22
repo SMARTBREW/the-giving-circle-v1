@@ -100,7 +100,7 @@ export default function TheoryBeats({
   content: CausePageTheoryContent;
   tone?: "white" | "alternate";
 }) {
-  const { titleLine1, titleLine2, body, steps, footer } = content;
+  const { eyebrow, titleLine1, titleLine2, body, steps, footer } = content;
   const listRef = useRef<HTMLOListElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -128,7 +128,10 @@ export default function TheoryBeats({
     <PageSection tone={tone} innerClassName={CAUSE_SECTION.padTightY}>
       <div className="grid w-full grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-12 xl:gap-16">
         <div className="min-w-0">
-          <h2 className={`${CAUSE_SECTION.title} !mt-0 !max-w-none`}>
+          {eyebrow ? (
+            <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.eyebrow}`}>{eyebrow}</p>
+          ) : null}
+          <h2 className={`${CAUSE_SECTION.title} ${eyebrow ? "" : "!mt-0"} !max-w-none`}>
             <span className="block">{titleLine1}</span>
             {titleLine2 ? <span className="block">{titleLine2}</span> : null}
           </h2>

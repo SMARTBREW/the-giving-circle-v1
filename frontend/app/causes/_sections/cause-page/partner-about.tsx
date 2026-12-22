@@ -23,6 +23,7 @@ export default function CausePagePartnerAbout({
     name,
     role,
     social = [],
+    links = [],
   } = content;
 
   const showPortrait = Boolean(imageSrc);
@@ -138,6 +139,22 @@ export default function CausePagePartnerAbout({
                 </footer>
               ) : null}
             </blockquote>
+          ) : null}
+
+          {links.length > 0 ? (
+            <div className="mt-5 flex flex-wrap items-center gap-3 sm:mt-6">
+              {links.map((link) => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${SEGOE_UI_CLASS} inline-flex min-h-[2.75rem] items-center justify-center rounded-full border border-circle px-4 py-2 text-[0.875rem] font-semibold leading-none text-circle transition-colors hover:bg-circle hover:text-white sm:px-5 sm:text-[0.9375rem]`}
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
           ) : null}
         </div>
 

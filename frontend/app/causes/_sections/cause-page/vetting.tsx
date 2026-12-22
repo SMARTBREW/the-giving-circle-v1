@@ -210,21 +210,21 @@ export default function CausePageVetting({
           </div>
 
           <div className={`${iconLayout ? "mt-8 sm:mt-10" : "mt-5 sm:mt-6"} overflow-x-auto rounded-[0.75rem] border border-line bg-soft-grey p-3 sm:rounded-[1rem] sm:p-4`}>
-            <table className="w-full min-w-[28rem] border-collapse text-left">
+            <table className="w-full min-w-[28rem] table-fixed border-collapse text-left">
               <thead>
                 <tr className="border-b border-line">
                   <th
-                    className={`${SEGOE_UI_CLASS} pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
+                    className={`${SEGOE_UI_CLASS} w-1/3 pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
                   >
                     Registration
                   </th>
                   <th
-                    className={`${SEGOE_UI_CLASS} pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
+                    className={`${SEGOE_UI_CLASS} w-1/3 pb-2 pr-3 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:pr-4 sm:text-[0.8125rem]`}
                   >
                     Number
                   </th>
                   <th
-                    className={`${SEGOE_UI_CLASS} pb-2 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:text-[0.8125rem]`}
+                    className={`${SEGOE_UI_CLASS} w-1/3 pb-2 text-[0.75rem] font-bold leading-4 tracking-normal text-heading sm:pb-2.5 sm:text-[0.8125rem]`}
                   >
                     Check it
                   </th>

@@ -1,30 +1,21 @@
 /** Pawsitive Protectors cause detail — hero + campaign chrome on the shared template. */
 
 export const PAWSITIVE_PROTECTORS_HERO = {
-  category: "Animal & Community Welfare",
-  title: "Support Street Animal Welfare Through Pawsitive Protectors",
+  category: "Pawsitive Protectors · A campaign by Animal Care",
+  title: "Support Street Animal Welfare NGO Through Pawsitive Protectors",
   orgLine: "A campaign by",
   orgName: "Animal Care",
-  tagline: "Building rabies-free neighbourhoods",
+  tagline: "Vaccinated, dewormed, and safe after dark",
   pitch:
-    "Street dogs share our streets, and our safety. We vaccinate them against rabies, deworm them and fit reflective collars, so animals and neighbourhoods stay safer together.",
-  vetting: {
-    title: "Verified NGO Partner.",
-    body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
-    ctaLabel: "See what we checked",
-    href: "#vetting",
-  },
-  chips: [
-    "Tax Benefits · 80G",
-    "Working Since 2020",
-    "1,584 Supporters",
-  ] as const,
+    "Pawsitive Protectors is a street animal welfare campaign that unites with local feeders to protect street dogs. The team provides rabies vaccinations, deworming treatments, and reflective collars to help dogs remain visible & safe at night.",
+  vetting: null,
+  chips: [] as const,
   primaryCta: {
-    label: "Donate to Pawsitive Protectors",
+    label: "Protect One Street Dog for ₹1000",
     href: "#support",
   },
   secondaryCta: {
-    label: "Be a Cause Champion",
+    label: "Become a Cause Champion",
     href: "/become-a-cause-champion/",
   },
   instagram: {
@@ -41,72 +32,105 @@ export const PAWSITIVE_PROTECTORS_HERO = {
     caption: "Photo: Animal Care",
   },
   stickyDonate: {
-    label: "Donate to Pawsitive Protectors",
+    label: "Protect One Street Dog for ₹1000",
     href: "#support",
   },
+  trustStrip: [
+    {
+      icon: "tax",
+      title: "80G tax benefit",
+      href: "/docs/animal-care/ac-80g.pdf",
+    },
+    {
+      icon: "csr",
+      title: "CSR-1",
+      href: "/docs/animal-care/ac-csr1.pdf",
+    },
+    {
+      icon: "darpan",
+      title: "NGO Darpan",
+      href: "/docs/animal-care/ac-ngo-darpan.pdf",
+    },
+    {
+      icon: "verified",
+      title: "Verified The Giving Circle",
+      href: "#vetting",
+    },
+    {
+      icon: "calendar",
+      title: "Since 2020",
+    },
+    {
+      icon: "dog",
+      title: "1500+ Animals Rescued",
+    },
+  ] as const,
 } as const;
 
 export const PAWSITIVE_PROTECTORS_ABOUT = {
-  eyebrow: "About This Cause",
-  title: "Protecting Lives Before They Need Rescue",
-  body: "Animal welfare isn't only about rescuing injured animals. It's about preventing suffering before it begins, for the dogs on our streets and the families who live alongside them.",
+  eyebrow: "The problem",
+  title: "Why Street Animal Welfare matters in our Communities",
+  body: "A dog rescue NGO is often called when a dog is injured or hurt. However, animal welfare is not just about rescuing injured animals; it is also about preventing suffering before it begins. It means protecting street dogs, improving their health and safety, and creating safer, healthier neighbourhoods for the communities living alongside them.",
   cards: [
     {
-      label: "Health",
-      title: "Rabies Is Still a Risk",
+      imageSrc: "/images/causes/pawsitive-protectors/pawsitive-how-vaccinate.jpg",
+      imageAlt: "Animal Care team vaccinating a street dog during a neighbourhood drive",
+      imageCaption: "Health",
+      title: "01. Rabies is still a risk.",
       body: "One unvaccinated dog can put a whole neighbourhood at risk, people and animals alike.",
     },
     {
-      label: "Safety",
-      title: "Invisible After Dark",
-      body: "Street dogs are hard to see at night, and road accidents are one of the biggest dangers they face.",
+      imageSrc: "/images/causes/pawsitive-protectors/pawsitive-how-collars.jpg",
+      imageAlt: "A street dog wearing a bright reflective collar for night-time visibility",
+      imageCaption: "Safety",
+      title: "02. Invisible after dark",
+      body: "Road accidents are one of the biggest risks for street dogs, especially at night.",
     },
     {
-      label: "Care",
-      title: "No One to Treat Them",
-      body: "Without an owner, worms and infections go untreated, and small problems turn serious.",
+      imageSrc: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-2.jpg",
+      imageAlt: "Animal Care team member checking and treating a street dog",
+      imageCaption: "Care",
+      title: "03. No one to treat them",
+      body: "Without proper care, infections and worms can go unnoticed for too long. Even a minor health problem can become serious without proper care.",
     },
     {
-      label: "Community",
-      title: "Fear Instead of Care",
-      body: "When neighbourhoods fear street dogs, animals get chased away and feeders are left on their own.",
+      imageSrc: "/images/causes/pawsitive-protectors/pawsitive-how-education.jpg",
+      imageAlt: "Animal Care volunteers speaking with local residents and feeders",
+      imageCaption: "Community",
+      title: "04. Fear instead of care",
+      body: "When people are afraid of street dogs, they often chase them away, leaving local feeders to manage the situation alone.",
     },
   ] as const,
 } as const;
 
 export const PAWSITIVE_PROTECTORS_THEORY = {
-  eyebrow: "Our Theory of Change",
-  titleLine1: "Protect Every Dog. Protect Every Street.",
+  eyebrow: "How it works",
+  layout: "beats" as const,
+  titleLine1: "How Pawsitive Protectors Supports Street Animal Welfare",
   titleLine2: "",
-  body: "When most of the dogs in an area are vaccinated, rabies stops spreading. That's why the Animal Care team works colony by colony, together with local feeders.",
+  body: "When most of the dogs in an area are vaccinated, rabies stops spreading. So the Animal Care team works colony by colony with local feeders and documents and tracks every animal. This animal rescue and care NGO operates mostly across Delhi NCR, and also in Mumbai, Bangalore and Hyderabad.",
   steps: [
     {
-      label: "When We Vaccinate",
-      title: "Street Dogs Against Rabies",
-      body: "Each vaccinated dog is one less risk for the neighbourhood.",
+      label: "01",
+      title: "Anti-rabies vaccination & deworming.",
+      body: "A trained paravet vaccinates each dog, with the vaccine kept cold from clinic to street. Deworming is given in the same visit, so a dog leaves healthier than when it arrived. Every animal is recorded and tracked for follow-up.",
       outcome: false,
     },
     {
-      label: "And Deworm and Collar Them",
-      title: "Healthier, and Seen at Night",
-      body: "Fewer infections, fewer road accidents.",
+      label: "02",
+      title: "Reflective collars",
+      body: "Reflective collars help drivers spot dogs on dark roads. Each collar is adjusted to fit properly, and its condition is checked during follow-up visits to make sure it hasn't come loose or gone missing.",
       outcome: false,
     },
     {
-      label: "And Bring Together",
-      title: "Feeders, Residents and Schools",
-      body: "So the community looks out for its dogs.",
+      label: "03",
+      title: "Community education that sticks.",
+      body: "Sessions with residents, schools, and feeders focus on responsible feeding practices, recognizing illness, and knowing whom to contact for an injured dog. When a colony understands its dogs, care does not rely on just one exhausted person.",
       outcome: false,
-    },
-    {
-      label: "Then",
-      title: "Animals and People Live Safer, Together",
-      body: "Neighbourhoods where no one has to fear the dog next door.",
-      outcome: true,
     },
   ] as const,
   footer:
-    "How we know it's working: every animal is documented and tracked, and follow-up visits check that dogs stay healthy and collars stay on.",
+    "The role of feeders. They know the dogs and are the first to notice a limp or a missing dog. Feeders and caregivers get the anti-rabies vaccine too, because they handle the dogs every day.",
 } as const;
 
 export const PAWSITIVE_PROTECTORS_HOW = {
@@ -137,8 +161,8 @@ export const PAWSITIVE_PROTECTORS_HOW = {
 } as const;
 
 export const PAWSITIVE_PROTECTORS_VOICES = {
-  eyebrow: "In Their Own Words",
-  title: "Voices From This Cause",
+  eyebrow: "",
+  title: "What people say about Pawsitive Protectors",
   body: "Supporters, feeders and the Animal Care team, in their own words.",
   footer: "More voices added after every drive",
   items: [
@@ -182,7 +206,8 @@ export const PAWSITIVE_PROTECTORS_VOICES = {
 } as const;
 
 export const PAWSITIVE_PROTECTORS_SUPPORT = {
-  eyebrow: "What Your Support Funds",
+  title: "Support Our Animal Protection Campaign: Help Stray Dogs with Your Donation",
+  eyebrow: "",
   impactSuffix: "protects one street dog, and the people who care for it.",
   amounts: [
     { amount: 1000, label: "1 dog" },
@@ -219,27 +244,34 @@ export const PAWSITIVE_PROTECTORS_SUPPORT = {
 
 export const PAWSITIVE_PROTECTORS_VETTING = {
   eyebrow: "Verified Partner",
-  title: "Vetted by The Giving Circle",
+  layout: "icons" as const,
+  checksHeading: "What we verified.",
+  title: "How The Giving Circle Verified This Animal Care NGO",
   body: "We only list NGOs our own team has checked, and not every organisation that applies makes it. Here is what we checked for Animal Care before this campaign went live.",
   lastReviewed: "",
   checks: [
     {
-      title: "Registration and tax documents checked, genuine and current",
-      body: "Listed below with numbers you can check yourself",
+      icon: "file" as const,
+      title: "Registration and tax documents",
+      body: "Checked, genuine and current, listed below with numbers you can verify",
     },
     {
+      icon: "pin" as const,
       title: "Office visited by our team",
       body: "Sultanpur, New Delhi",
     },
     {
+      icon: "users" as const,
       title: "Leadership interviewed",
       body: "The people who run the programme, in person",
     },
     {
+      icon: "sprout" as const,
       title: "Field work seen",
       body: "We see the work on the ground wherever we can",
     },
     {
+      icon: "megaphone" as const,
       title: "Written commitment to share updates",
       body: "Drive photos and progress, posted on this page",
     },
@@ -286,20 +318,8 @@ export const PAWSITIVE_PROTECTORS_VETTING = {
 } as const;
 
 export const PAWSITIVE_PROTECTORS_IMPACT = {
-  founder: {
-    eyebrow: "Meet the Founder",
-    initials: "VS",
-    portraitLabel: "Portrait from Animal Care",
-    quote:
-      "Street dogs are part of every neighbourhood, whether we notice them or not. When a colony’s dogs are vaccinated and easy to see at night, the fear goes away and people start looking out for them. That change is what keeps both the dogs and the families safe.",
-    name: "Vikas Singh",
-    role: "Founder, Animal Care",
-    photoSrc: "/images/causes/pawsitive-protectors/pawsitive-founder.jpg" as string | null,
-    photoAlt: "Vikas Singh, founder of Animal Care, holding a puppy",
-    social: [] as const,
-  },
-  eyebrow: "Impact So Far",
-  title: "Real Drives. Real Change.",
+  eyebrow: "",
+  title: "Creating a Positive Impact Through Street Animal Welfare",
   body: "Updates from the field, shared with every circle.",
   stats: [
     { value: "12,344+", label: "anti-rabies vaccinations", confirm: false },
@@ -308,32 +328,43 @@ export const PAWSITIVE_PROTECTORS_IMPACT = {
     { value: "1,584", label: "supporters here", confirm: false },
   ] as const,
   gallery: {
+    layout: "equal" as const,
     featured: {
-      label: "Vaccination drive · Gurugram",
+      label: "Anti-rabies vaccination, Gurugram",
+      date: "14 Jan 2026",
+      body: "Protecting Gurugram's community dogs through on-ground anti-rabies vaccination drives.",
       src: "/images/causes/pawsitive-protectors/pawsitive-impact-featured.jpg" as string | null,
       alt: "Animal Care team vaccinating a street dog in Gurugram",
       featured: true,
     },
     items: [
       {
-        label: "Vaccination drive",
-        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-1.jpg" as string | null,
-        alt: "Animal Care volunteers with street dogs during a vaccination drive",
+        label: "Feeder and Paravet at work",
+        date: "23 Feb 2026",
+        body: "A feeder and a trained paravet hold a street dog steady for its shot and deworming.",
+        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-3.jpg" as string | null,
+        alt: "A feeder and paravet holding a street dog during vaccination",
       },
       {
-        label: "Awareness drive",
+        label: "Rabies Awareness with Residents",
+        date: "9 Apr 2026",
+        body: "Residents and the Animal Care team are educated on how to keep rabies out of their colony.",
         src: "/images/causes/pawsitive-protectors/pawsitive-impact-awareness.jpg" as string | null,
         alt: "Residents and the Animal Care team with the anti-rabies campaign banner",
       },
       {
-        label: "Vaccination drive",
-        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-2.jpg" as string | null,
-        alt: "Animal Care team member with a street dog during a neighbourhood drive",
+        label: "Street Dog Vaccination Camp",
+        date: "2 Jun 2026",
+        body: "Preventing disease and building a safer, rabies-free environment for street dogs and people alike.",
+        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-1.jpg" as string | null,
+        alt: "Animal Care volunteers with street dogs during a vaccination drive",
       },
       {
-        label: "Vaccination drive",
-        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-3.jpg" as string | null,
-        alt: "A feeder and paravet holding a street dog during vaccination",
+        label: "Community Animal Care Drive",
+        date: "18 Oct 2026",
+        body: "Essential anti-rabies shots keeping street dogs healthy and neighborhoods safer.",
+        src: "/images/causes/pawsitive-protectors/pawsitive-impact-drive-2.jpg" as string | null,
+        alt: "Animal Care team member with a street dog during a neighbourhood drive",
       },
     ] as const,
   },
@@ -418,33 +449,40 @@ export const PAWSITIVE_PROTECTORS_LEARN = {
   videos: [] as const,
 } as const;
 
-export const PAWSITIVE_PROTECTORS_ADDON = {
-  title: "[Add-on title]",
-  body: "[Add-on body copy.]",
-  left: {
-    src: null as string | null,
-    alt: "[Problem image description]",
-    caption: "The problem",
-  },
-  right: {
-    src: null as string | null,
-    alt: "[Solution image description]",
-    caption: "The solution",
-  },
-} as const;
-
 export const PAWSITIVE_PROTECTORS_PARTNER_ABOUT = {
-  title: "About Animal Care",
-  eyebrow: "",
-  paragraphs: ["[About Animal Care paragraph.]"] as const,
-  imageSrc: null as string | null,
-  imageAlt: "[Founder portrait description]",
+  eyebrow: "The organisation behind Pawsitive Protectors",
+  title: "Animal Care: an animal welfare NGO working to protect street dogs",
+  paragraphs: [
+    "Animal Care is a Delhi-based animal welfare NGO working since 2022 across rescue, treatment, sterilisation, adoption and preventive care. Their shelter is located in Sultanpur and cares for animals that need a long recovery, while field teams run vaccination and deworming drives in surrounding colonies.",
+  ] as const,
+  imageSrc: "/images/causes/pawsitive-protectors/pawsitive-founder.jpg" as string | null,
+  imageAlt: "Vikas Singh, founder of Animal Care, holding a puppy",
+  imageCaption: "Vikas Singh · Founder, Animal Care",
   imageSide: "left" as const,
+  quote:
+    "Street dogs are part of every neighbourhood, whether we notice them or not. When a colony's dogs are vaccinated and easy to see at night, the fear goes away and people start looking out for them. That change is what keeps both the dogs and the families safe.",
+  name: "Vikas Singh",
+  role: "Founder, Animal Care",
+  social: [] as const,
+  links: [
+    {
+      label: "Visit Animal Care's website",
+      href: "https://animalcareindia.org.in/",
+    },
+    {
+      label: "Report An Injured Animal",
+      href: "https://www.animalcareindia.org.in/emergency",
+    },
+    {
+      label: "Adopt A Pet",
+      href: "https://www.animalcareindia.org.in/adopt",
+    },
+  ] as const,
 } as const;
 
 export const PAWSITIVE_PROTECTORS_MOMENTS = {
   eyebrow: "",
-  title: "Turn Special Moments Into Lasting Change",
+  title: "Donating as a gift?",
   subtitle:
     "Celebrate a milestone, honour a memory, or mark a special day by making a difference that lasts.",
 } as const;
@@ -476,15 +514,14 @@ export const PAWSITIVE_PROTECTORS_EXPLORE = {
 } as const;
 
 export const PAWSITIVE_PROTECTORS_CTA = {
-  title: "Ready to Lead Your Circle?",
-  body: "Become a Cause Champion for Pawsitive Protectors, bring your circle together, and help build rabies-free neighbourhoods.",
-  layout: "stack" as const,
+  title: "Your Community Can Make a Difference!",
+  body: "Start your fundraiser for Pawsitive Protectors and inspire others to support street animal welfare.",
   primary: {
-    label: "Be a Cause Champion",
+    label: "Raise Funds Now",
     href: "/become-a-cause-champion/",
   },
   secondary: {
-    label: "Donate Instead",
-    href: "#support",
+    label: "Impact Stories",
+    href: "/impact-stories/",
   },
 } as const;

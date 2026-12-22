@@ -2,7 +2,9 @@ import Link from "next/link";
 import {
   BadgePercent,
   Building2,
+  Calendar,
   ClipboardCheck,
+  Dog,
   FileCheck2,
   FileText,
   Globe2,
@@ -28,6 +30,8 @@ const TRUST_ICONS = {
   csr: Building2,
   fcra: Globe2,
   darpan: ClipboardCheck,
+  calendar: Calendar,
+  dog: Dog,
 } as const;
 
 function InstagramGlyph({ className = "" }: { className?: string }) {

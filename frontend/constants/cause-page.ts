@@ -14,7 +14,6 @@ import {
 } from "./guardians-of-the-green";
 import {
   PAWSITIVE_PROTECTORS_ABOUT,
-  PAWSITIVE_PROTECTORS_ADDON,
   PAWSITIVE_PROTECTORS_CTA,
   PAWSITIVE_PROTECTORS_EXPLORE,
   PAWSITIVE_PROTECTORS_FAQS,
@@ -127,7 +126,9 @@ export type CausePageHeroContent = {
       | "file"
       | "csr"
       | "fcra"
-      | "darpan";
+      | "darpan"
+      | "calendar"
+      | "dog";
     title: string;
     href?: string;
   }[];
@@ -264,6 +265,10 @@ export type CausePagePartnerAboutContent = {
   social?: readonly {
     label: string;
     handle: string;
+    href: string;
+  }[];
+  links?: readonly {
+    label: string;
     href: string;
   }[];
 };
@@ -986,7 +991,6 @@ const PAWSITIVE_PAGE: CausePageContent = {
     campaignLogo: { src: PAWSITIVE_PROTECTORS_HERO.campaignLogo.src },
     media: { ...PAWSITIVE_PROTECTORS_HERO.media },
   },
-  addon: PAWSITIVE_PROTECTORS_ADDON,
   about: PAWSITIVE_PROTECTORS_ABOUT,
   theory: PAWSITIVE_PROTECTORS_THEORY,
   how: PAWSITIVE_PROTECTORS_HOW,
