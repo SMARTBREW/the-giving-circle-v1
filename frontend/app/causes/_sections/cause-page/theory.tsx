@@ -2,6 +2,7 @@ import PageSection from "@/components/page-section";
 import type { CausePageTheoryContent } from "@/constants/cause-page";
 import { CAUSE_SECTION, SEGOE_UI_CLASS } from "@/constants";
 import TheoryBeats from "./theory-beats";
+import TheoryPillars from "./theory-pillars";
 
 const DOT_RED = "bg-giving-red";
 const DOT_SKY = "bg-[#7ec8e3]";
@@ -16,6 +17,9 @@ export default function CausePageTheory({
 }) {
   if (content.layout === "beats") {
     return <TheoryBeats content={content} tone={tone} />;
+  }
+  if (content.layout === "pillars") {
+    return <TheoryPillars content={content} tone={tone} />;
   }
 
   const { eyebrow, titleLine1, titleLine2, body, steps, footer } = content;

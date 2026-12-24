@@ -100,7 +100,7 @@ export default function TheoryBeats({
   content: CausePageTheoryContent;
   tone?: "white" | "alternate";
 }) {
-  const { eyebrow, titleLine1, titleLine2, body, steps, footer } = content;
+  const { eyebrow, titleLine1, titleLine2, body, steps, footer, proofTitle, proofBody } = content;
   const listRef = useRef<HTMLOListElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -140,6 +140,16 @@ export default function TheoryBeats({
           ) : null}
           {footer ? (
             <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body} !max-w-none`}>{footer}</p>
+          ) : null}
+          {proofTitle ? (
+            <h3
+              className={`${SEGOE_UI_CLASS} mt-6 text-[1.0625rem] font-bold leading-6 tracking-normal text-heading sm:mt-8 sm:text-[1.125rem] sm:leading-7`}
+            >
+              {proofTitle}
+            </h3>
+          ) : null}
+          {proofBody ? (
+            <p className={`${SEGOE_UI_CLASS} ${CAUSE_SECTION.body} !max-w-none`}>{proofBody}</p>
           ) : null}
         </div>
         <ol ref={listRef} className="relative flex min-w-0 flex-col gap-4">

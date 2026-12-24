@@ -1,26 +1,21 @@
 /** Guardians of the Green (community-forest-governance) cause detail copy. */
 
 export const GUARDIANS_OF_THE_GREEN_HERO = {
-  category: "Forest Protection · Tree Planting · Education",
-  title: "Tree Plantation NGO in India: Plant Native Trees with ICFG",
+  category: "Guardians of the Green · ICFG, Jharkhand",
+  title: "Guardians of the Green: Tree Plantation NGO Campaign by ICFG",
   orgLine: "A campaign by",
   orgName: "Institute of Community Forest Governance (ICFG)",
-  tagline: "One child. Twenty native trees. Three years.",
+  tagline: "Plant Native Trees with the Institute of Community Forest Governance",
   pitch:
-    "In Jharkhand, young Adivasi guardians plant native trees on their village's forest land and care for them for three years. Every ₹1,000 plants one tree and helps a child grow into its guardian.",
-  vetting: {
-    title: "Verified NGO.",
-    body: "Vetted by The Giving Circle team: documents, office visit and leadership.",
-    ctaLabel: "See what we checked",
-    href: "#vetting",
-  },
-  chips: ["Tax Benefits · 80G", "Working Since 2006", "Jharkhand"] as const,
+    "Guardians of the Green is a tree-planting campaign by the Institute of Community Forest Governance (ICFG), supported by The Giving Circle. The drive brings together young Adivasi children in Jharkhand to plant native trees on community forest land and protect them for three years. With a ₹1,000 contribution, you can support planting and long-term care for one native tree.",
+  vetting: null,
+  chips: [] as const,
   primaryCta: {
-    label: "Donate to Guardians of the Green",
+    label: "Support the Tree Planting Drive",
     href: "#support",
   },
   secondaryCta: {
-    label: "Be a Cause Champion",
+    label: "Become a Cause Champion",
     href: "/become-a-cause-champion/",
   },
   instagram: {
@@ -37,75 +32,149 @@ export const GUARDIANS_OF_THE_GREEN_HERO = {
     caption: "Photo: ICFG, Jharkhand",
   },
   stickyDonate: {
-    label: "Donate to Guardians of the Green",
+    label: "Support the Tree Planting Drive",
     href: "#support",
   },
+  trustStrip: [
+    {
+      icon: "tax" as const,
+      title: "80G tax benefit",
+      href: "/docs/icfg/icfg-80g.pdf",
+    },
+    {
+      icon: "csr" as const,
+      title: "CSR-1",
+      href: "/docs/icfg/icfg-csr1.pdf",
+    },
+    {
+      icon: "fcra" as const,
+      title: "FCRA",
+      href: "/docs/icfg/icfg-fcra.pdf",
+    },
+    {
+      icon: "verified" as const,
+      title: "Verified by The Giving Circle",
+      href: "#vetting",
+    },
+  ] as const,
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_ABOUT = {
-  eyebrow: "About This Cause",
-  title: "A Forest Needs More Than Planting",
-  body: 'Jharkhand means "the land of forests". For the Adivasi families who live there, the forest is home, food, income and culture. Bringing it back takes more than a planting day. It takes people who stay.',
+  eyebrow: "How it works",
+  title: "How does the Guardians of the Green programme work?",
+  body: "Before a young tree becomes a healthy forest, it needs water, protection, and regular attention. Bal Akhra is an initiative of the ICFG that trains Adivasi children aged 14-17 through Guardians of the Green. Each village guardian plants 20 native saplings on the village's community forest land and cares for them for three years. Four important steps are involved in the program.",
   cards: [
     {
-      label: "Land",
-      title: "Forests Worn Thin",
-      body: "By ICFG's account, close to 90% of Jharkhand's forest land was left badly degraded over two centuries of felling.",
+      imageSrc: "/images/causes/guardians-of-the-green/gotg-how-bal-akhra.jpg",
+      imageAlt: "Young guardians holding certificates after Bal Akhra training in Jharkhand",
+      title: "01. Educate young forest guardians",
+      body: "Every year, young Adivasi participants attend three-day residential Bal Akhra training camps. They also learn about native trees, medicinal plants, forest mapping, nurseries, and forest management in communities.",
     },
     {
-      label: "Care",
-      title: "Saplings Need Someone",
-      body: "Dry summers, grazing cattle and forest fires are hard on a young tree. Without daily care, many never grow up.",
+      imageSrc: "/images/causes/guardians-of-the-green/gotg-how-native-groves.jpg",
+      imageAlt: "Community members planting native saplings on forest land",
+      title: "02. Plant 20 native trees",
+      body: "There are 20 native saplings planted by each guardian, suitable for the local environment. There are species such as Sal, Mahua, Jamun, Amla, and Kusum among these. In the community forest, those tree guards protect the young plants.",
     },
     {
-      label: "Knowledge",
-      title: "Wisdom That Must Pass On",
-      body: "Which plant heals, which tree feeds, which song marks the season. It lives on only if the young learn it.",
+      imageSrc: "/images/causes/guardians-of-the-green/gotg-how-three-years.jpg",
+      imageAlt: "Young women tending saplings in a community forest grove",
+      title: "03. Protect and Nurture the Saplings",
+      body: "Young guardians and their village groups water, protect, and monitor the saplings, particularly during dry summers. If a sapling fails, it is replanted.",
     },
     {
-      label: "Community",
-      title: "Rights Need Ready Hands",
-      body: "Since the Forest Rights Act 2006, villages can govern their own forests. That needs a trained next generation.",
+      imageSrc: "/images/causes/guardians-of-the-green/gotg-impact-sal.jpg",
+      imageAlt: "Young guardians measuring a sal tree in the forest",
+      title: "04. Grow a community forest.",
+      body: "A village forest is developed over three years by children gaining practical knowledge and becoming responsible for it. This programme aims to build native groves and prepare the next generation to be involved in the conservation of community forests.",
     },
   ] as const,
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_THEORY = {
-  eyebrow: "Our Theory of Change",
-  titleLine1: "Raise a Guardian. Grow a Forest.",
+  eyebrow: "The importance of forest protection",
+  layout: "pillars" as const,
+  titleLine1: "Why Does Jharkhand Need Community Forest Protection?",
   titleLine2: "",
-  body: "A tree planted by a child who lives beside it, on land the village looks after, is a tree that survives. So every grove in this campaign has a young guardian from that village.",
+  body: "For many Adivasi and forest-dwelling families in Jharkhand, the forest is part of everyday life. They depend on it for food, medicinal plants, and their livelihood. It is also closely tied to their traditions and way of life. But with forests shrinking and native plants disappearing, protecting these resources has become increasingly important. In community forest management, villagers can actively participate in caring for their forests. Community forest rights are also recognized by the Forest Rights Act, 2006, giving forest-dwelling communities the right to manage and protect their traditional forest resources. Forest rights are protected and understood with ICFG's help to these communities.",
   steps: [
     {
-      label: "When We Train",
-      title: "Adivasi Children in the Bal Akhra",
-      body: "A three-day residential camp every year, for all three years, for 14 to 17 year olds in ICFG's youth assembly.",
+      label: "01",
+      title: "Protecting native species",
+      body: "Planting indigenous trees is one of the ways through which it is possible to restore local vegetation.",
       outcome: false,
     },
     {
-      label: "And Plant",
-      title: "20 Native Saplings Each",
-      body: "Sal, mahua, jamun, amla and kusum, with tree guards, on community forest land.",
+      label: "02",
+      title: "Traditional knowledge must be maintained",
+      body: "Teaching children about medicinal plants, forest resources, and local wildlife helps them learn about nature and pass this knowledge on to future generations.",
       outcome: false,
     },
     {
-      label: "And Care for Them",
-      title: "Three Full Years",
-      body: "Watering through dry summers, and replanting any sapling that fails.",
+      label: "03",
+      title: "Cultivating a Sense of Local Responsibility",
+      body: "Forests are protected by village groups and young guardians who depend on them for their livelihoods.",
       outcome: false,
     },
     {
-      label: "Then",
-      title: "A Living Grove, and Its Next Steward",
-      body: "Guardians graduate at Sarhul, ready to look after their village forest.",
-      outcome: true,
+      label: "04",
+      title: "Supporting future livelihoods",
+      body: "Healthy forests contribute to resources that forest-dependent communities use for their everyday needs.",
+      outcome: false,
     },
   ] as const,
   footer:
-    "How we know it's working: every sapling is geotagged, and ICFG's field coordinators check on each grove through the three years.",
+    "Community forest conservation is not just about increasing the number of trees. It is about enabling the people who live alongside forests to protect and manage them.",
+  proofTitle: "How we know it works",
+  proofBody:
+    "Geotagged sapling records and field checks are used by ICFG field coordinators to monitor the groves.",
+} as const;
+
+export const GUARDIANS_OF_THE_GREEN_APPROACH = {
+  eyebrow: "Our Approach",
+  layout: "beats" as const,
+  titleLine1:
+    "How do young guardians plant, care for, and protect the village forests?",
+  titleLine2: "",
+  body: "The most successful tree planting campaigns require people to understand why trees matter and how to care for them. Through ICFG's Bal Akhra initiative, children learn forest conservation skills alongside their communities' traditional knowledge.",
+  steps: [
+    {
+      label: "01",
+      title: "Mapping of forests",
+      body: "Understanding the boundaries of the village forest, how the local vegetation grows, and how the community manages the land.",
+      outcome: false,
+    },
+    {
+      label: "02",
+      title: "Knowledge of native plants",
+      body: "Knowledge of indigenous tree species as well as medicinal plants and their uses in everyday life is essential.",
+      outcome: false,
+    },
+    {
+      label: "03",
+      title: "Nursery and Seed Preparation",
+      body: "You will learn about seed balls, nurseries, and the early stages of native plants.",
+      outcome: false,
+    },
+    {
+      label: "04",
+      title: "Forest Rights Awareness",
+      body: "A better understanding of how Gram Sabhas and community participation can protect forests.",
+      outcome: false,
+    },
+    {
+      label: "05",
+      title: "Practical protection",
+      body: "Monitoring the growth of young trees, planting saplings, using tree guards, and watering them.",
+      outcome: false,
+    },
+  ] as const,
+  footer:
+    "As part of the agenda, environmental education is connected to real responsibility in the real world. A workshop is not simply something that children attend and then return home to do. After the trees are planted, they remain involved in maintaining and caring for them in the long term.",
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_HOW = {
+  muted: true,
   eyebrow: "How This Cause Works",
   title: "Learn. Plant. Protect.",
   body: "Three things every Guardian of the Green does, with ICFG beside them.",
@@ -178,7 +247,10 @@ export const GUARDIANS_OF_THE_GREEN_VOICES = {
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_SUPPORT = {
-  eyebrow: "What Your Support Funds",
+  heading: "Donate for Tree Plantation and Support Native Tree Planting",
+  intro:
+    "A tree planting donation can make a difference when it supports the entire process, from planting to long-term care.",
+  eyebrow: "",
   impactSuffix:
     "plants one native tree in Jharkhand, and helps a young guardian care for it for three years.",
   amounts: [
@@ -188,6 +260,7 @@ export const GUARDIANS_OF_THE_GREEN_SUPPORT = {
   ] as const,
   donateHref:
     "https://give.icfgindia.org/donate/raise-guardians-of-th-ublrmceg?source=TGC",
+  donateLabel: "Donate Now",
   benefits: [
     {
       icon: "sprout" as const,
@@ -205,33 +278,49 @@ export const GUARDIANS_OF_THE_GREEN_SUPPORT = {
       body: "Upkeep by the village Bal Akhra, replanting, and geotagged field checks.",
     },
   ] as const,
-  footer:
-    "Every contribution goes directly to ICFG, through its own payment gateway and into its own bank account. ICFG sends your 80G receipt.",
+  notes: [
+    {
+      title: "The 80G benefit",
+      body: "ICFG is registered under Section 80G, so your gift qualifies for a 50% deduction within Income Tax Act limits (old tax regime only). Enter your PAN so ICFG can issue the receipt.",
+    },
+    {
+      title: "Where the money goes",
+      body: "Goes straight to ICFG, through its own payment gateway and into its own bank account. The Giving Circle never holds it.",
+    },
+  ] as const,
+  footer: "",
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_VETTING = {
   eyebrow: "Verified NGO",
-  title: "Vetted by The Giving Circle",
-  body: "We only list NGOs our own team has checked, and not every organisation that applies makes it. Here is what we checked for ICFG before this campaign went live.",
+  layout: "icons" as const,
+  checksHeading: "What we verified.",
+  title: "Verified By The Giving Circle",
+  body: "The Giving Circle has independently vetted ICFG before listing Guardians of the Green. The verification includes checking registration and tax documents, visiting its office, meeting its leadership, and reviewing its fieldwork.",
   lastReviewed: "",
   checks: [
     {
-      title: "Registration and tax documents checked, genuine and current",
-      body: "Listed below with numbers you can check yourself",
+      icon: "file" as const,
+      title: "Registration and tax documents",
+      body: "Checked, genuine and current, listed below with numbers you can verify",
     },
     {
+      icon: "pin" as const,
       title: "Office visited by our team",
       body: "Simdega Bhawan, Kantatoli, Ranchi",
     },
     {
+      icon: "users" as const,
       title: "Leadership interviewed",
       body: "The people who run the programme, in person",
     },
     {
+      icon: "sprout" as const,
       title: "Field work seen",
       body: "We see the work on the ground wherever we can",
     },
     {
+      icon: "megaphone" as const,
       title: "Written commitment to share updates",
       body: "Grove photos and progress, posted on this page",
     },
@@ -291,31 +380,67 @@ export const GUARDIANS_OF_THE_GREEN_VETTING = {
     "vetting is not a financial audit, and we don't examine the NGO's accounts. It confirms the organisation is real, legally compliant, and run by people we have met.",
 } as const;
 
+export const GUARDIANS_OF_THE_GREEN_PARTNER_ABOUT = {
+  eyebrow: "Verified",
+  title: "Verified Tree Plantation NGO: Meet ICFG",
+  paragraphs: [
+    "Established in 2006, the Institute of Community Forest Governance (ICFG) is a Jharkhand-based organization working with forest-dwelling communities on community forest rights, governance, conservation and sustainable livelihoods. ICFG works alongside village institutions, Gram Sabhas and community groups to strengthen local participation in forest protection.",
+  ] as const,
+  bulletsHeading: "The organization's work includes:",
+  bullets: [
+    "Educating and empowering communities about forest rights.",
+    "Participating in community forest governance committees at the village level.",
+    "Educating young people on the importance of protecting forest biodiversity and native species.",
+    "Encouraging sustainable livelihoods through community initiatives.",
+    "Promoting the participation of women and young people in forest conservation.",
+  ] as const,
+  imageSrc: "/images/causes/guardians-of-the-green/gotg-founder.jpg" as string | null,
+  imageAlt:
+    "Samar (Sanjay) Bosu Mullick, Founder of Institute of Community Forest Governance",
+  imageSide: "right" as const,
+  quoteBelowImage: true,
+  quote: "Drink the milk of Mother Earth; don't suck her blood.",
+  name: "Samar (Sanjay) Bosu Mullick",
+  role: "Founder, Jharkhand Jangal Bachao Andolan and Institute of Community Forest Governance",
+  social: [] as const,
+  links: [
+    {
+      label: "Explore ICFG's Work",
+      href: "https://icfgindia.org/",
+    },
+    {
+      label: "View Verification Documents",
+      href: "#vetting",
+    },
+  ] as const,
+} as const;
+
+export const GUARDIANS_OF_THE_GREEN_MOMENTS = {
+  eyebrow: "",
+  title: "Gift a Tree on a Birthday or Plant One in Memory of Someone",
+  subtitle:
+    "Looking for a meaningful alternative to a conventional birthday or anniversary gift? You can gift a tree on someone's birthday in India or plant a tree in memory of someone special through Guardians of the Green. Your contribution can be dedicated to a birthday, anniversary, or someone you would like to remember. This is a thoughtful way to honor someone while supporting communities working to protect their forests.",
+} as const;
+
 export const GUARDIANS_OF_THE_GREEN_IMPACT = {
-  founder: {
-    eyebrow: "Meet the Founder",
-    initials: "SB",
-    portraitLabel: "Portrait from ICFG",
-    quote: "Drink the milk of Mother Earth, don't suck her blood.",
-    name: "Samar (Sanjay) Bosu Mullick",
-    role: "Founder, Jharkhand Jangal Bachao Andolan and Institute of Community Forest Governance",
-    photoSrc: "/images/causes/guardians-of-the-green/gotg-founder.jpg" as string | null,
-    photoAlt:
-      "Samar (Sanjay) Bosu Mullick, Founder of Institute of Community Forest Governance",
-    social: [] as const,
-  },
-  eyebrow: "Impact So Far",
-  title: "Real Groves. Real Guardians.",
-  body: "Updates from the field, shared with every circle.",
+  eyebrow: "Impact Stories",
+  title: "Real impact: Forest Guardians Growing Native Groves",
+  body: "The impact of a tree planting campaign should be measured beyond the number of saplings planted.",
   stats: [
     { value: "18,000+", label: "young people trained in Bal Akhras", confirm: false },
     { value: "2,000+", label: "village organisations", confirm: false },
     { value: "10,000+", label: "hectares", confirm: false },
     { value: "50,000+", label: "saplings planted", confirm: false },
   ] as const,
+  afterStats: [
+    "Guardians of the Green brings together tree planting, environmental education and community participation. Every young guardian learns to recognise native species and takes responsibility for caring for a grove in their village. ICFG's wider work also supports community forest governance and the participation of forest-dwelling communities in protecting their natural resources.",
+    "Through this campaign, young people are encouraged to develop a lasting connection with their local forests. It is not just about planting trees, but also about helping communities to develop the knowledge and commitment they need to protect them.",
+  ] as const,
   gallery: {
+    layout: "equal" as const,
     featured: {
       label: "World Environment Day · Ranchi",
+      date: "5 Jun 2026",
       src: "/images/causes/guardians-of-the-green/gotg-impact-wed.jpg" as string | null,
       alt: "Young people holding saplings at a World Environment Day planting in Ranchi",
       featured: true,
@@ -323,21 +448,25 @@ export const GUARDIANS_OF_THE_GREEN_IMPACT = {
     items: [
       {
         label: "With the sal",
+        date: "18 Jul 2026",
         src: "/images/causes/guardians-of-the-green/gotg-impact-sal.jpg" as string | null,
         alt: "Young guardians measuring a sal tree in the forest",
       },
       {
         label: "Gram Sabha meeting",
+        date: "12 Aug 2026",
         src: "/images/causes/guardians-of-the-green/gotg-impact-gram-sabha.jpg" as string | null,
         alt: "Women seated in a Gram Sabha meeting outdoors",
       },
       {
         label: "Celebration",
+        date: "27 Sep 2026",
         src: "/images/causes/guardians-of-the-green/gotg-impact-celebration.jpg" as string | null,
         alt: "Community celebration with traditional drums",
       },
       {
         label: "Women's collective",
+        date: "14 Nov 2026",
         src: "/images/causes/guardians-of-the-green/gotg-impact-women.jpg" as string | null,
         alt: "Women from a village collective holding harvested forest produce",
       },
@@ -346,7 +475,7 @@ export const GUARDIANS_OF_THE_GREEN_IMPACT = {
   instagram: {
     handle: "@guardians.of.green",
     href: "https://www.instagram.com/guardians.of.green/",
-    body: "Follow the groves as they grow, in photos and reels.",
+    body: "For photos, updates, and progress, follow the campaign.",
     cta: "Follow on Instagram",
     logoSrc: "/images/causes/guardians-of-the-green/gotg-logo-roundel.png" as string | null,
   },
@@ -425,21 +554,21 @@ export const GUARDIANS_OF_THE_GREEN_FAQS = {
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_CTA = {
-  title: "Ready to Lead Your Circle?",
-  body: "Become a Cause Champion for Guardians of the Green, bring your circle together, and help a young guardian grow a forest.",
+  title: "Don't Just Plant a Tree. Inspire Others to Plant a Forest.",
+  body: "Become a Cause Champion and invite your friends, family, and colleagues to support Guardians of the Green. Create your own fundraising effort, share why this cause matters to you, and bring more people into the movement.",
   primary: {
-    label: "Be a Cause Champion",
+    label: "Become a Cause Champion",
     href: "/become-a-cause-champion/",
   },
   secondary: {
-    label: "Donate Instead",
-    href: "#support",
+    label: "Become a Volunteer",
+    href: "/volunteer/",
   },
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_EXPLORE = {
   eyebrow: "More Live Causes",
-  title: "Keep Exploring",
+  title: "Find an Alternative Cause to Support or Raise Funds for a Better Tomorrow",
   body: "Other verified campaigns your circle can champion next.",
   causes: [
     {

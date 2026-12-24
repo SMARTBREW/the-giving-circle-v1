@@ -64,6 +64,12 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
         content={content.theory}
         tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
       />
+      {content.approach ? (
+        <CausePageTheory
+          content={content.approach}
+          tone={pehliBand ? "white" : howMuted ? "alternate" : "white"}
+        />
+      ) : null}
       <CausePageSupport
         content={content.support}
         tone={pehliBand ? "white" : howMuted ? "alternate" : "white"}

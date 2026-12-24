@@ -1,5 +1,6 @@
 import {
   GUARDIANS_OF_THE_GREEN_ABOUT,
+  GUARDIANS_OF_THE_GREEN_APPROACH,
   GUARDIANS_OF_THE_GREEN_CTA,
   GUARDIANS_OF_THE_GREEN_EXPLORE,
   GUARDIANS_OF_THE_GREEN_FAQS,
@@ -7,6 +8,8 @@ import {
   GUARDIANS_OF_THE_GREEN_HOW,
   GUARDIANS_OF_THE_GREEN_IMPACT,
   GUARDIANS_OF_THE_GREEN_LEARN,
+  GUARDIANS_OF_THE_GREEN_MOMENTS,
+  GUARDIANS_OF_THE_GREEN_PARTNER_ABOUT,
   GUARDIANS_OF_THE_GREEN_SUPPORT,
   GUARDIANS_OF_THE_GREEN_THEORY,
   GUARDIANS_OF_THE_GREEN_VETTING,
@@ -154,8 +157,8 @@ export type CausePageAboutContent = {
 export type CausePageTheoryContent = {
   /** Omit or leave empty to hide the red eyebrow. */
   eyebrow?: string;
-  /** `beats` is the short three-tile infographic. Default is the dark timeline. */
-  layout?: "timeline" | "beats";
+  /** `beats` is the short three-tile infographic, `pillars` is intro + callout over numbered cards. Default is the dark timeline. */
+  layout?: "timeline" | "beats" | "pillars";
   titleLine1: string;
   titleLine2: string;
   body: string;
@@ -166,6 +169,9 @@ export type CausePageTheoryContent = {
     outcome: boolean;
   }[];
   footer: string;
+  /** Optional heading + copy rendered below `footer`. */
+  proofTitle?: string;
+  proofBody?: string;
 };
 
 export type CausePageHowContent = {
@@ -254,11 +260,15 @@ export type CausePagePartnerAboutContent = {
   eyebrow: string;
   title?: string;
   paragraphs: readonly string[];
+  bulletsHeading?: string;
+  bullets?: readonly string[];
   imageSrc: string | null;
   imageAlt: string;
   imageCaption?: string;
   /** Portrait placement. Defaults to `"right"` (Wings). */
   imageSide?: "left" | "right";
+  /** Render the founder quote and attribution beneath the portrait instead of the copy column. */
+  quoteBelowImage?: boolean;
   quote?: string;
   name?: string;
   role?: string;
@@ -432,6 +442,8 @@ export type CausePageContent = {
   addon?: CausePageAddonContent;
   about: CausePageAboutContent;
   theory: CausePageTheoryContent;
+  /** Optional second beats/timeline band rendered directly after `theory`. */
+  approach?: CausePageTheoryContent;
   how: CausePageHowContent;
   voices: CausePageVoicesContent;
   /** When true, voices render after impact instead of after moments. */
@@ -950,10 +962,15 @@ const GUARDIANS_PAGE: CausePageContent = {
   hero: GUARDIANS_OF_THE_GREEN_HERO,
   about: GUARDIANS_OF_THE_GREEN_ABOUT,
   theory: GUARDIANS_OF_THE_GREEN_THEORY,
+  approach: GUARDIANS_OF_THE_GREEN_APPROACH,
   how: GUARDIANS_OF_THE_GREEN_HOW,
   voices: GUARDIANS_OF_THE_GREEN_VOICES,
+  voicesAfterImpact: true,
+  ctaAfterVoices: true,
   support: GUARDIANS_OF_THE_GREEN_SUPPORT,
+  partnerAbout: GUARDIANS_OF_THE_GREEN_PARTNER_ABOUT,
   vetting: GUARDIANS_OF_THE_GREEN_VETTING,
+  moments: GUARDIANS_OF_THE_GREEN_MOMENTS,
   impact: GUARDIANS_OF_THE_GREEN_IMPACT,
   learn: GUARDIANS_OF_THE_GREEN_LEARN,
   faqs: GUARDIANS_OF_THE_GREEN_FAQS,

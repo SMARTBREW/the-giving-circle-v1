@@ -319,7 +319,11 @@ export default function CausePageHero({
           <div className="mx-auto w-full max-w-[90rem] px-4 pb-8 sm:px-8 sm:pb-10 md:px-10 min-[56.25rem]:px-10 min-[56.25rem]:pb-12 lg:px-12 lg:pb-14 min-[90rem]:px-[7rem] min-[90rem]:pb-16">
             <ul
               className={`mx-auto grid w-full max-w-[84rem] grid-cols-1 overflow-hidden rounded-[0.875rem] border border-line bg-white sm:grid-cols-2 sm:rounded-[1rem] ${
-                strip.length >= 6 ? "lg:grid-cols-6" : "lg:grid-cols-5"
+                strip.length >= 6
+                  ? "lg:grid-cols-6"
+                  : strip.length === 4
+                    ? "lg:grid-cols-4"
+                    : "lg:grid-cols-5"
               }`}
             >
               {strip.map((item, index) => {
