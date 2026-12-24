@@ -17,7 +17,7 @@ const ctaWrapClass =
   "relative z-10 mt-6 w-full min-w-0 sm:mt-7 min-[70rem]:mt-auto min-[70rem]:pt-5 min-[90rem]:mt-auto min-[90rem]:pt-6";
 
 const ctaClass =
-  "h-12 w-full max-w-full shrink-0 bg-white px-2.5 py-3 text-[0.8125rem] sm:h-14 sm:px-4 sm:text-[1rem] min-[70rem]:h-14 min-[70rem]:px-3 min-[70rem]:text-[1rem] min-[90rem]:h-[4rem] min-[90rem]:px-6 min-[90rem]:py-5 min-[90rem]:text-[1.125rem]";
+  "min-h-12 h-auto w-full max-w-full shrink-0 bg-white px-3 py-2.5 text-[0.8125rem] sm:h-14 sm:px-4 sm:py-3 sm:text-[1rem] min-[70rem]:h-14 min-[70rem]:px-3 min-[70rem]:text-[1rem] min-[90rem]:h-[4rem] min-[90rem]:px-6 min-[90rem]:py-5 min-[90rem]:text-[1.125rem]";
 
 export default function MomentCard({
   iconSrc,
@@ -58,7 +58,7 @@ export default function MomentCard({
             variant="outline"
             hoverFill
             className={ctaClass}
-            labelClassName="max-w-full shrink-0 !whitespace-nowrap"
+            labelClassName="max-w-full text-center whitespace-normal sm:whitespace-nowrap"
           >
             {ctaLabel}
             <CtaArrow className="shrink-0" />

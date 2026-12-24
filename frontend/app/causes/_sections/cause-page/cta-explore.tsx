@@ -75,7 +75,7 @@ function CtaCard({ cta }: { cta: CausePageCtaContent }) {
       {...(primaryExternal
         ? { target: "_blank", rel: "noopener noreferrer" }
         : {})}
-      className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center gap-2 rounded-full bg-giving-red px-5 text-center text-[0.875rem] font-bold leading-none text-white transition-opacity hover:opacity-90 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
+      className={`${SEGOE_UI_CLASS} inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-giving-red px-5 py-2.5 text-center text-[0.875rem] font-bold leading-snug text-white transition-opacity hover:opacity-90 sm:min-h-12 sm:px-6 sm:py-3 sm:text-[0.9375rem]`}
     >
       <Star className="h-3.5 w-3.5 shrink-0 fill-current" aria-hidden />
       {cta.primary.label}
@@ -88,7 +88,7 @@ function CtaCard({ cta }: { cta: CausePageCtaContent }) {
       {...(secondaryExternal
         ? { target: "_blank", rel: "noopener noreferrer" }
         : {})}
-      className={`${SEGOE_UI_CLASS} inline-flex h-11 items-center justify-center rounded-full border border-[#FFFFFF] bg-transparent px-5 text-[0.875rem] font-bold leading-none text-white transition-colors hover:bg-white/10 sm:h-12 sm:px-6 sm:text-[0.9375rem]`}
+      className={`${SEGOE_UI_CLASS} inline-flex min-h-11 items-center justify-center rounded-full border border-[#FFFFFF] bg-transparent px-5 py-2.5 text-center text-[0.875rem] font-bold leading-snug text-white transition-colors hover:bg-white/10 sm:min-h-12 sm:px-6 sm:py-3 sm:text-[0.9375rem]`}
     >
       {cta.secondary.label}
     </Link>

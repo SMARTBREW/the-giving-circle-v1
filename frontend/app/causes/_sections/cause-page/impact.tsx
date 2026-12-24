@@ -128,10 +128,63 @@ function EqualGallery({
   const [active, setActive] = useState(0);
 
   return (
-    <ul
-      className="flex h-[28rem] w-full gap-2 sm:h-[32rem] sm:gap-2.5 lg:h-[26rem] lg:gap-3"
-      onMouseLeave={() => setActive(0)}
-    >
+    <>
+      {/* Phone / small tablet: clean photo cards with text below the image */}
+      <ul className="grid w-full grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 md:hidden">
+        {panels.map((item, index) => (
+          <li
+            key={item.src ?? `${item.label}-${index}`}
+            className="tgc-card flex min-w-0 flex-col overflow-hidden"
+          >
+            <div className="relative aspect-[16/10] w-full overflow-hidden">
+              {item.src ? (
+                <CldImage
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 639px) 92vw, 46vw"
+                  className="object-cover object-center"
+                />
+              ) : (
+                <span
+                  className={`${SEGOE_UI_CLASS} absolute inset-0 flex items-center justify-center bg-[repeating-linear-gradient(-45deg,#e8f4f8,#e8f4f8_8px,#eef2f2_8px,#eef2f2_16px)] px-3 text-center text-[0.75rem] font-semibold text-subhead`}
+                >
+                  Photo
+                </span>
+              )}
+            </div>
+            <div className="flex flex-1 flex-col p-3.5 sm:p-4">
+              {item.date ? (
+                <p
+                  className={`${SEGOE_UI_CLASS} text-[0.6875rem] font-semibold leading-4 tracking-[0.04em] text-circle uppercase`}
+                >
+                  {item.date}
+                </p>
+              ) : null}
+              <p
+                className={`${SEGOE_UI_CLASS} text-[0.9375rem] font-bold leading-5 tracking-normal text-heading ${
+                  item.date ? "mt-1" : ""
+                }`}
+              >
+                {item.label}
+              </p>
+              {item.body ? (
+                <p
+                  className={`${SEGOE_UI_CLASS} mt-1.5 text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead`}
+                >
+                  {item.body}
+                </p>
+              ) : null}
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      {/* Tablet / desktop: expanding horizontal accordion */}
+      <ul
+        className="hidden h-[24rem] w-full gap-2.5 md:flex lg:h-[26rem] lg:gap-3"
+        onMouseLeave={() => setActive(0)}
+      >
       {panels.map((item, index) => {
         const open = index === active;
 
@@ -206,7 +259,8 @@ function EqualGallery({
           </li>
         );
       })}
-    </ul>
+      </ul>
+    </>
   );
 }
 
