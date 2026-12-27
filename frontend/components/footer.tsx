@@ -126,7 +126,7 @@ function FooterLinkList({
 }) {
   return (
     <div className="min-w-0">
-      <p className={FOOTER_HEADING_CLASS}>{heading}</p>
+      <h2 className={FOOTER_HEADING_CLASS}>{heading}</h2>
       <ul className="mt-3 flex flex-col gap-2.5 sm:mt-4 sm:gap-3">
         {links.map((link) => (
           <li key={link.href}>
@@ -183,7 +183,7 @@ export default function Footer() {
             <FooterLinkList heading="Quick Links" links={FOOTER_QUICK_LINKS} />
 
             <div className="min-w-0">
-              <p className={FOOTER_HEADING_CLASS}>Contact</p>
+              <h2 className={FOOTER_HEADING_CLASS}>Contact</h2>
               <ul className="mt-3 flex flex-col gap-2.5 sm:mt-4 sm:gap-3">
                 {FOOTER_CONTACT.map((item) => (
                   <li key={item.label} className="flex min-w-0 items-start gap-3">

@@ -338,11 +338,11 @@ export default function CausePageHero({
                         aria-hidden
                       />
                     </span>
-                    <span
+                    <h3
                       className={`${SEGOE_UI_CLASS} min-w-0 text-balance text-center text-[0.8125rem] font-bold leading-5 tracking-normal text-heading sm:text-[0.875rem] sm:leading-5 lg:text-[0.9375rem]`}
                     >
                       {item.title}
-                    </span>
+                    </h3>
                   </>
                 );
 

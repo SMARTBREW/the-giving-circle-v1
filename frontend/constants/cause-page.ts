@@ -404,8 +404,11 @@ export type CausePageCtaContent = {
   body: string;
   primary: { label: string; href: string };
   secondary?: { label: string; href: string };
-  /** `stack` = full-width copy with the primary button centered below. Default is side-by-side. */
-  layout?: "split" | "stack";
+  /**
+   * `stack` = full-width copy with the buttons centered below.
+   * `center` = title, copy, and buttons all centered. Default is side-by-side.
+   */
+  layout?: "split" | "stack" | "center";
 };
 
 export type CausePageExploreContent = {
@@ -448,6 +451,8 @@ export type CausePageContent = {
   voices: CausePageVoicesContent;
   /** When true, voices render after impact instead of after moments. */
   voicesAfterImpact?: boolean;
+  /** When true, theory renders straight after the hero and about follows it. */
+  theoryBeforeAbout?: boolean;
   /** When true, the green CTA banner renders right after voices; explore stays at the end. */
   ctaAfterVoices?: boolean;
   support: CausePageSupportContent;
@@ -953,6 +958,7 @@ const WINGS_PAGE: CausePageContent = {
     },
   },
   learn: WINGS_OF_HOPE_LEARN,
+  ctaAfterVoices: true,
   faqs: WINGS_OF_HOPE_FAQS,
   cta: WINGS_OF_HOPE_CTA,
   explore: visibleExplore(WINGS_OF_HOPE_EXPLORE),
@@ -966,6 +972,7 @@ const GUARDIANS_PAGE: CausePageContent = {
   how: GUARDIANS_OF_THE_GREEN_HOW,
   voices: GUARDIANS_OF_THE_GREEN_VOICES,
   voicesAfterImpact: true,
+  theoryBeforeAbout: true,
   ctaAfterVoices: true,
   support: GUARDIANS_OF_THE_GREEN_SUPPORT,
   partnerAbout: GUARDIANS_OF_THE_GREEN_PARTNER_ABOUT,

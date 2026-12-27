@@ -564,6 +564,7 @@ export const GUARDIANS_OF_THE_GREEN_CTA = {
     label: "Become a Volunteer",
     href: "/volunteer/",
   },
+  layout: "center" as const,
 } as const;
 
 export const GUARDIANS_OF_THE_GREEN_EXPLORE = {

@@ -250,6 +250,7 @@ export const WINGS_OF_HOPE_PARTNER_ABOUT = {
   imageSrc: "/images/volunteer/jyotsna-chatterji-jwp.jpg" as string | null,
   imageAlt: "Dr. Jyotsna Chatterji, Founder and Director of Joint Women's Programme",
   imageCaption: "Dr. Jyotsna Chatterji · Founder & Director, JWP",
+  imageSide: "left" as const,
 } as const;
 
 export const WINGS_OF_HOPE_VETTING = {
@@ -461,7 +462,7 @@ export const WINGS_OF_HOPE_FAQS = {
   title: "Frequently Asked Questions",
   body: "Clarity on where your gift goes, how the programme works, and how your circle can champion it.",
   note: {
-    title: "Sanitary pad donation",
+    title: "Support the Sanitary Pad Donation Drive",
     body: "Still Unsure? Call or WhatsApp +91 98103 53603, or email hello@thegivingcircle.in",
     links: [
       { label: "+91 98103 53603", href: "tel:+919810353603" },
@@ -539,16 +540,17 @@ export const WINGS_OF_HOPE_FAQS = {
 } as const;
 
 export const WINGS_OF_HOPE_CTA = {
-  title: "Ready to Lead Your Circle?",
-  body: "Become a Cause Champion for Wings of Hope, bring your circle together, and help keep girls in school.",
+  title: "Help Girls Stay in Class and Step Into a Brighter Future",
+  body: "₹1500 gives one girl a year of pads and an awareness session. Donate for menstrual hygiene today.",
   primary: {
     label: "Be a Cause Champion",
     href: "/become-a-cause-champion/",
   },
   secondary: {
-    label: "Donate Instead",
+    label: "Donate to Wings of Hope",
     href: "#support",
   },
+  layout: "center" as const,
 } as const;
 
 export const WINGS_OF_HOPE_EXPLORE = {

@@ -112,11 +112,11 @@ export default function CausePagePartnerAbout({
         />
       </div>
       {imageCaption ? (
-        <p
+        <h3
           className={`${SEGOE_UI_CLASS} mt-2.5 text-center text-[0.8125rem] font-semibold leading-5 tracking-normal text-heading sm:mt-3 sm:text-[0.875rem]`}
         >
           {imageCaption}
-        </p>
+        </h3>
       ) : null}
       {quoteBelowImage ? attributionBlock : null}
     </aside>
@@ -127,7 +127,7 @@ export default function CausePagePartnerAbout({
       <div
         className={`flex w-full flex-col gap-6 sm:gap-8 ${
           showPortrait
-            ? "lg:flex-row lg:items-start lg:gap-12 min-[90rem]:gap-16"
+            ? "lg:flex-row lg:items-start lg:gap-8 min-[90rem]:gap-10"
             : ""
         }`}
       >

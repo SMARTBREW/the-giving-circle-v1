@@ -32,6 +32,8 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
    */
   const pehliBand = voicesAfterImpact;
   const momentsAfterVoices = Boolean(content.moments) && pehliBand;
+  const firstBandTone = pehliBand ? "white" : howMuted ? "alternate" : "white";
+  const secondBandTone = pehliBand ? "alternate" : howMuted ? "white" : "alternate";
   const voices = hasVoices ? (
     <CausePageVoices
       content={content.voices}
@@ -56,14 +58,17 @@ export default function CauseDetailTemplate({ content }: CauseDetailTemplateProp
           tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
         />
       ) : null}
-      <CausePageAbout
-        content={content.about}
-        tone={pehliBand ? "white" : howMuted ? "alternate" : "white"}
-      />
-      <CausePageTheory
-        content={content.theory}
-        tone={pehliBand ? "alternate" : howMuted ? "white" : "alternate"}
-      />
+      {content.theoryBeforeAbout ? (
+        <>
+          <CausePageTheory content={content.theory} tone={firstBandTone} />
+          <CausePageAbout content={content.about} tone={secondBandTone} />
+        </>
+      ) : (
+        <>
+          <CausePageAbout content={content.about} tone={firstBandTone} />
+          <CausePageTheory content={content.theory} tone={secondBandTone} />
+        </>
+      )}
       {content.approach ? (
         <CausePageTheory
           content={content.approach}

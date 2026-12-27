@@ -161,11 +161,11 @@ export default function CausePageVetting({
             {iconLayout ? (
               <div className="mt-6 sm:mt-8">
                 {checksHeading ? (
-                  <p
+                  <h2
                     className={`${SEGOE_UI_CLASS} mb-4 text-[0.9375rem] font-bold leading-5 tracking-normal text-heading sm:mb-5 sm:text-[1rem] sm:leading-6`}
                   >
                     {checksHeading}
-                  </p>
+                  </h2>
                 ) : null}
                 <ul
                   className={`${checksHeading ? "" : "border-t border-line lg:border-t-0"} lg:grid lg:grid-cols-5`}
@@ -179,11 +179,11 @@ export default function CausePageVetting({
                         <VettingGlyph icon={check.icon} />
                       </span>
                       <div className="min-w-0">
-                        <p
+                        <h3
                           className={`${SEGOE_UI_CLASS} text-balance text-[0.9375rem] font-bold leading-5 tracking-[-0.01em] text-heading`}
                         >
                           {check.title}
-                        </p>
+                        </h3>
                         <p
                           className={`${SEGOE_UI_CLASS} mt-1 text-balance text-[0.8125rem] font-normal leading-5 tracking-normal text-subhead`}
                         >

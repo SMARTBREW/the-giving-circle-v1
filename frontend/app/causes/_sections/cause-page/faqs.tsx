@@ -33,9 +33,9 @@ export default function CausePageFaqs({
 
       {note ? (
         <div className="tgc-card mt-6 w-full p-5 sm:mt-8 sm:p-6 lg:mt-10">
-          <h3 className="font-georgia text-[1.25rem] font-bold leading-7 tracking-normal text-heading sm:text-[1.375rem] sm:leading-8">
+          <h2 className="font-georgia text-[1.25rem] font-bold leading-7 tracking-normal text-heading sm:text-[1.375rem] sm:leading-8">
             {note.title}
-          </h3>
+          </h2>
           <FaqAnswerText
             text={note.body}
             links={note.links}

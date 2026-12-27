@@ -9,7 +9,11 @@ export const PEHLI_CLASS_HERO = {
   pitch:
     "PehliClass, an initiative by Joint Women's Programme, helps out-of-school children in Noida get admission into regular schools. A monthly donation of ₹1,600 covers bridge classes at the Mera Sahara centre, school documents and admission support. In 2025-26, the initiative enrolled 147 children in school. Your donation also comes with 80G tax benefits.",
   vetting: null,
-  chips: [] as const,
+  chips: [
+    "₹4,800 for three months",
+    "₹9,600 for six",
+    "₹19,000 for a full year",
+  ] as const,
   primaryCta: {
     label: "Put a child back in school.",
     href: "#support",
@@ -534,8 +538,8 @@ export const PEHLI_CLASS_LEARN = {
 
 export const PEHLI_CLASS_EXPLORE = {
   eyebrow: "More Live Causes",
-  title: "Become a Champion for a Meaningful Cause and Make a Lasting Difference",
-  body: "Other social causes you would like to support to drive positive change",
+  title: "Other social causes you would like to support to drive positive change",
+  body: "",
   causes: [
     {
       id: "wings-of-hope",
