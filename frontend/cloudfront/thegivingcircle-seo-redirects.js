@@ -60,6 +60,54 @@ function handler(event) {
     path = path.slice(0, -1);
   }
 
+  function gone() {
+    return {
+      statusCode: 410,
+      statusDescription: 'Gone',
+      headers: {
+        'cache-control': { value: 'private, max-age=0, must-revalidate' },
+      },
+    };
+  }
+
+  // Permanently removed old-site URLs.
+  if (
+    path === '/&' ||
+    path === '/$' ||
+    path === '/animal-welfare' ||
+    path.indexOf('/animal-welfare/') === 0 ||
+    path === '/animal-emergency' ||
+    path === '/animal-emergency.html' ||
+    path === '/india-philanthropy-report-2026' ||
+    path === '/how-to-accept-donations-online-indian-ngo' ||
+    path === '/about-champion' ||
+    path === '/ngo-registration-verification-guide-india-2026'
+  ) {
+    if (path === '/&' || path === '/$') return redirect('/');
+    return gone();
+  }
+
+  if (path === '/causes/bricks-by-bricks') {
+    return redirect('/causes/brick-by-brick/');
+  }
+
+  // Old SPA hashes such as /causes-223-0 and /volunteer-41-0.
+  if (path.indexOf('/become-a-cause-champion-') === 0) {
+    return redirect('/become-a-cause-champion/');
+  }
+  if (path.indexOf('/champion/apply-') === 0) {
+    return redirect('/champion/apply/');
+  }
+  if (path.indexOf('/volunteer-') === 0) {
+    return redirect('/volunteer/');
+  }
+  if (path.indexOf('/partner-') === 0) {
+    return redirect('/partner/');
+  }
+  if (path.indexOf('/causes-') === 0) {
+    return redirect('/causes/');
+  }
+
   // /local-seo/{slug} → canonical city page
   function localSeoTarget(path) {
     if (path.indexOf('/local-seo/') !== 0) return null;
@@ -158,7 +206,6 @@ function handler(event) {
     '/ngo-in-gurugram': '/ngos/best-ngo-in-gurugram/',
     '/ngos/ngo-in-noida': '/ngos/best-ngo-in-noida/',
     '/ngos/ngo-in-gurugram': '/ngos/best-ngo-in-gurugram/',
-    '/animal-emergency': '/animal-emergency.html',
     '/ngos/top-ngo-in-delhi': '/ngos/best-ngo-in-delhi/',
     '/ngos/trusted-ngo-in-delhi': '/ngos/best-ngo-in-delhi/',
     '/ngos/leading-ngo-in-delhi': '/ngos/best-ngo-in-delhi/',

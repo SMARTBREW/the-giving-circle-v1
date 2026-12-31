@@ -6,6 +6,13 @@
 function handler(event) {
   var response = event.response;
   var headers = response.headers;
+  var request = event.request;
+  var qs = request && request.querystring ? request.querystring : {};
+
+  // Filter URLs share /causes/ HTML, so noindex has to be a response header.
+  if (qs.category) {
+    headers['x-robots-tag'] = { value: 'noindex, follow' };
+  }
 
   headers['strict-transport-security'] = {
     value: 'max-age=63072000; includeSubdomains; preload',

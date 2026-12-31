@@ -63,7 +63,7 @@ type CauseSeo = {
 /** Per-cause SEO from Sachin’s sheet — meta ≠ H1 ≠ OG/Twitter where provided. */
 const CAUSE_SEO: Record<string, CauseSeo> = {
   "wings-of-hope": {
-    title: "Sanitary Pad Donation: Keep Girls in School | Wings of Hope",
+    title: "Sanitary Pad Donation Drive for Girls | Support with ₹1,500",
     description:
       "Support a sanitary pad donation or become a Cause Champion with Wings of Hope. ₹1,500 gives a girl reusable pads & menstrual health workshops. 80G tax benefits.",
     keywords:
@@ -136,7 +136,7 @@ const CAUSE_SEO: Record<string, CauseSeo> = {
     },
   },
   "pawsitive-protectors": {
-    title: "Donate to Pawsitive Protectors | Verified animal welfare NGO",
+    title: "Donate to Street Animal Welfare NGO | Pawsitive Protectors",
     description:
       "Support Pawsitive Protectors, a dedicated animal welfare NGO working for street animal welfare and dog rescue. Donate to our animal shelter today.",
     keywords:
@@ -292,16 +292,28 @@ export async function generateMetadata({
       description: seo.twitter.description,
       images: [twImage],
     },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-snippet": -1,
-        "max-image-preview": "large",
-      },
-    },
+    robots:
+      process.env.NEXT_PUBLIC_SITE_ENV === "staging"
+        ? {
+            index: false,
+            follow: false,
+            nocache: true,
+            googleBot: {
+              index: false,
+              follow: false,
+              noimageindex: true,
+            },
+          }
+        : {
+            index: true,
+            follow: true,
+            googleBot: {
+              index: true,
+              follow: true,
+              "max-snippet": -1,
+              "max-image-preview": "large",
+            },
+          },
   };
 }
 

@@ -4,6 +4,7 @@ import Link from "next/link";
 import CtaButton from "@/components/cta-button";
 import { notFound } from "next/navigation";
 import FadeInSection from "@/components/fade-in-section";
+import JsonLd from "@/components/json-ld";
 import PhotoCtaBand from "@/components/photo-cta-band";
 import CtaArrow from "@/components/cta-arrow";
 import FaqsAccordion from "@/components/faqs-accordion";
@@ -134,16 +135,28 @@ export async function generateMetadata({
       description: metaDescription,
       images: [ogImageUrl],
     },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-snippet": -1,
-        "max-image-preview": "large",
-      },
-    },
+    robots:
+      process.env.NEXT_PUBLIC_SITE_ENV === "staging"
+        ? {
+            index: false,
+            follow: false,
+            nocache: true,
+            googleBot: {
+              index: false,
+              follow: false,
+              noimageindex: true,
+            },
+          }
+        : {
+            index: true,
+            follow: true,
+            googleBot: {
+              index: true,
+              follow: true,
+              "max-snippet": -1,
+              "max-image-preview": "large",
+            },
+          },
   };
 }
 
@@ -255,10 +268,7 @@ export default async function BlogArticlePage({
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <section className="w-full bg-gray-100">
         <div className="tgc-page pt-8 pb-10 sm:pt-10 sm:pb-12 md:pt-12 md:pb-14 lg:pt-14 lg:pb-16 min-[90rem]:pt-[4rem] min-[90rem]:pb-[4.5rem]">
